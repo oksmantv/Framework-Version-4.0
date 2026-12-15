@@ -31,12 +31,21 @@ switch (_case) do {
 		[15,getMarkerPos "marker_14", independent, [], 250] spawn OKS_fnc_Garrison_Rooftops;
 		[15,getMarkerPos "marker_12", independent, [], 250] spawn OKS_fnc_Garrison_Rooftops;
 		[10,getMarkerPos "marker_5", independent, [], 250] spawn OKS_fnc_Garrison_Rooftops;
+
+		// HMGs.
+		[[],[
+			["UK3CB_ADE_O_DSHKM",[3008.86,5225.21,10.1325],165,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_ADE_O_DSHKM",[2980.73,5230.31,10.1325],258,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_ADE_O_DSHKM",[2798.36,5145.11,3.87184],159,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_ADE_O_DSHKM",[2855.48,5209.48,12.8922],172,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_ADE_O_DSHKM",[3145.1,5329.38,6.74637],230,[["gunner",-1,[0]]],[[351,false]]]
+		],[],east] call GW_Common_fnc_spawnGroup;
 	};
 
 	case 1: {
 		// Spawner
 		{
-			[getpos _X,"rush",2,east,1500,[]] spawn OKS_fnc_Lambs_Spawner; sleep 10;
+			[getpos _X,"rush",2,east,1500,[],SpawnTrigger_6, 180] spawn OKS_fnc_Lambs_Spawner; sleep 10;
 		} foreach [spawner_1,spawner_10,spawner_11,spawner_12,spawner_13,spawner_2,spawner_3,spawner_4,spawner_5,spawner_6,spawner_7,spawner_8,spawner_9];	
 	};
 
