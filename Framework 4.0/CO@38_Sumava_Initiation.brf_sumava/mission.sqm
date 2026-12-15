@@ -20,18 +20,18 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=7358;
+		nextID=7389;
 	};
 	class Camera
 	{
-		pos[]={3125.3105,192.51244,889.11206};
-		dir[]={0.63063055,-0.3110522,-0.7110216};
-		up[]={0.20639783,0.95039284,-0.23270887};
-		aside[]={-0.74813443,-1.4901161e-08,-0.66354728};
+		pos[]={3104.6248,192.51244,910.07324};
+		dir[]={0.64148343,-0.40868872,-0.64920986};
+		up[]={0.28725165,0.91267413,-0.29071116};
+		aside[]={-0.71132672,-7.6834112e-09,-0.70286202};
 	};
 };
 binarizationWanted=0;
-sourceName="co@38_sumava_initiation";
+sourceName="CO@38_Sumava_Initiation";
 addons[]=
 {
 	"A3_Characters_F",
@@ -51,7 +51,6 @@ addons[]=
 	"BettIR_NVG",
 	"ace_nightvision",
 	"ace_attach",
-	"Chemlight_WeightReduction",
 	"ace_chemlights",
 	"A3_Weapons_F_Items",
 	"ace_medical_treatment",
@@ -627,7 +626,7 @@ randomSeed=15706391;
 class ScenarioData
 {
 	author="Oksman";
-	overviewText="Framework Version 4.0.0.101026";
+	overviewText="Framework Version 4.0.0.151226";
 	overViewPicture="\OKS_GOL_Misc\data\images\loadImage.jpg";
 	overViewPictureLocked="\OKS_GOL_Misc\data\images\loadImage.jpg";
 	loadScreen="\OKS_GOL_Misc\data\images\loadImage.jpg";
@@ -690,7 +689,7 @@ class CustomAttributes
 		};
 		nAttributes=3;
 	};
-	class Category2
+	class Category3
 	{
 		name="Multiplayer";
 		class Attribute0
@@ -865,7 +864,7 @@ class CustomAttributes
 		};
 		nAttributes=4;
 	};
-	class Category3
+	class Category4
 	{
 		name="Scenario";
 		class Attribute0
@@ -31463,7 +31462,7 @@ class Mission
 	class Intel
 	{
 		briefingName="Sumava Initiation";
-		overviewText="Framework Version 4.0.0.101026";
+		overviewText="Framework Version 4.0.0.151226";
 		resistanceWest=0;
 		timeOfChanges=1800.0002;
 		startWeather=0.55083036;
@@ -33793,7 +33792,7 @@ class Mission
 									class PositionInfo
 									{
 										position[]={3130.2234,171.8553,869.08997};
-										angles[]={-0,0.13611738,0};
+										angles[]={0,0.13611738,0};
 									};
 									side="Empty";
 									flags=4;
@@ -35642,7 +35641,7 @@ class Mission
 									class PositionInfo
 									{
 										position[]={3117.1072,173.67429,895.92242};
-										angles[]={-0,1.6832136,0};
+										angles[]={0,1.6832136,0};
 									};
 									side="Empty";
 									flags=4;
@@ -36067,7 +36066,7 @@ class Mission
 					class PositionInfo
 					{
 						position[]={3140.0691,171.21342,867.05798};
-						angles[]={-0,3.1847517,0.0016194459};
+						angles[]={0,3.1847517,0.0016194459};
 					};
 					side="Empty";
 					flags=4;
@@ -36210,7 +36209,7 @@ class Mission
 				{
 					dataType="Trigger";
 					position[]={3174.9451,197.86906,845.39099};
-					angle=3.1804426;
+					angle=3.1804423;
 					class Attributes
 					{
 						text="Spawn Trigger 0";
@@ -43587,7 +43586,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={3113.7451,173.50784,875.1322};
-				angles[]={-0,0.23137541,6.1736255};
+				angles[]={0,0.23137541,6.1736255};
 			};
 			side="Empty";
 			flags=4;
@@ -43604,7 +43603,7 @@ class Mission
 			class PositionInfo
 			{
 				position[]={3111.7344,173.74796,866.711};
-				angles[]={-0,0.23137541,6.1719799};
+				angles[]={0,0.23137541,6.1719799};
 			};
 			side="Empty";
 			flags=4;
