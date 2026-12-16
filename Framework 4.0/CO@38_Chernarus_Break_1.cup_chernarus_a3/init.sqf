@@ -75,12 +75,12 @@ if(isServer) then {
 	// HVT.
 	[Group officer_1,[9169.74,3844.94,0.00143433],west,false,"Sub2",false] spawn OKS_fnc_Evacuate_HVT;
 
-	[] spawn {
-		// Recon Drone Marker Update
-		while {alive recondrone_1} do {
-			"reconmarker" setMarkerPos (getPos recondrone_1);
-			sleep 1;
-		};	
-		deleteMarker "reconmarker";
-	};
+	// [] spawn {
+	// 	// Recon Drone Marker Update
+	// 	while {alive recondrone_1} do {
+	// 		"reconmarker" setMarkerPos (getPos recondrone_1);
+	// 		sleep 1;
+	// 	};	
+	// 	deleteMarker "reconmarker";
+	// };
 };
