@@ -1,5 +1,0 @@
-﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
-"2026-12-16 00:19:08","Apply","CO@38_Operation_Aegean_Shield.Altis","mission.sqm","32390","DELETE","<unnamed> (id 2541)  DAPS_AssignAPS (no vanilla equivalent)","","2541","DAPS_AssignAPS","","Template Modules","[14178, 17472]",""
-"2026-12-16 00:19:08","Apply","CO@38_Operation_Aegean_Shield.Altis","mission.sqm","32418","DELETE","<unnamed> (id 2540)  DAPS_Options (no vanilla equivalent)","","2540","DAPS_Options","","Template Modules","[14178, 17484]",""
-"2026-12-16 00:19:08","Apply","CO@38_Operation_Aegean_Shield.Altis","mission.sqm","42","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
-"2026-12-16 00:19:08","Apply","CO@38_Operation_Aegean_Shield.Altis","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261216_001907\CO@38_Operation_Aegean_Shield.Altis\mission.sqm"
