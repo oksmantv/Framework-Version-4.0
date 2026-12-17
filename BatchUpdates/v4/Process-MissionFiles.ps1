@@ -321,89 +321,6 @@ function Convert-LegacyServiceHelipads {
     return @{ Content = $Content; Count = $convertedCount }
 }
 
-function Remove-ObsoleteEdenModules {
-    param([string]$Content)
-
-    $obsoleteModuleTypes = @("DAPS_AssignAPS", "DAPS_Options")
-    $itemMatches = [regex]::Matches($Content, '(?m)class\s+Item\d+\s*\{')
-    $removedCount = 0
-
-    # Process from the end so removing an item never invalidates earlier offsets.
-    for ($matchIndex = $itemMatches.Count - 1; $matchIndex -ge 0; $matchIndex--) {
-        $itemMatch = $itemMatches[$matchIndex]
-        $openingBraceIndex = $Content.IndexOf('{', $itemMatch.Index)
-        $depth = 0
-        $closingBraceIndex = -1
-        for ($charIndex = $openingBraceIndex; $charIndex -lt $Content.Length; $charIndex++) {
-            if ($Content[$charIndex] -eq '{') { $depth++ }
-            if ($Content[$charIndex] -eq '}') {
-                $depth--
-                if ($depth -eq 0) {
-                    $closingBraceIndex = $charIndex
-                    break
-                }
-            }
-        }
-        if ($closingBraceIndex -lt 0) { continue }
-
-        $itemBlock = $Content.Substring($itemMatch.Index, $closingBraceIndex - $itemMatch.Index + 1)
-        $isObsolete = $obsoleteModuleTypes | Where-Object {
-            $itemBlock -match ('(?m)^\s*type\s*=\s*"' + [regex]::Escape($_) + '"\s*;')
-        }
-        if ($isObsolete) {
-            $Content = $Content.Remove($itemMatch.Index, $itemBlock.Length)
-            $removedCount++
-        }
-    }
-
-    if ($removedCount -eq 0) {
-        return @{ Content = $Content; Count = 0 }
-    }
-
-    # DAPS modules are placed directly in `class Entities` or legacy `class
-    # Items` containers. Recount direct Item children and reindex their headers
-    # to keep mission.sqm valid.
-    $itemsMatches = [regex]::Matches($Content, '(?m)class\s+(?:Entities|Items)\s*\{')
-    for ($matchIndex = $itemsMatches.Count - 1; $matchIndex -ge 0; $matchIndex--) {
-        $itemsMatch = $itemsMatches[$matchIndex]
-        $openingBraceIndex = $Content.IndexOf('{', $itemsMatch.Index)
-        $depth = 0
-        $closingBraceIndex = -1
-        for ($charIndex = $openingBraceIndex; $charIndex -lt $Content.Length; $charIndex++) {
-            if ($Content[$charIndex] -eq '{') { $depth++ }
-            if ($Content[$charIndex] -eq '}') {
-                $depth--
-                if ($depth -eq 0) {
-                    $closingBraceIndex = $charIndex
-                    break
-                }
-            }
-        }
-        if ($closingBraceIndex -lt 0) { continue }
-
-        $itemsBlock = $Content.Substring($itemsMatch.Index, $closingBraceIndex - $itemsMatch.Index + 1)
-        $directItems = New-Object System.Collections.Generic.List[System.Text.RegularExpressions.Match]
-        $itemHeaders = [regex]::Matches($itemsBlock, '(?m)class\s+Item\d+\s*\{')
-        foreach ($header in $itemHeaders) {
-            $depthAtHeader = 0
-            for ($index = $itemsBlock.IndexOf('{') + 1; $index -lt $header.Index; $index++) {
-                if ($itemsBlock[$index] -eq '{') { $depthAtHeader++ }
-                if ($itemsBlock[$index] -eq '}') { $depthAtHeader-- }
-            }
-            if ($depthAtHeader -eq 0) { $directItems.Add($header) }
-        }
-
-        for ($index = $directItems.Count - 1; $index -ge 0; $index--) {
-            $header = $directItems[$index]
-            $itemsBlock = $itemsBlock.Remove($header.Index, $header.Length).Insert($header.Index, "class Item$index`n`t`t{")
-        }
-        $itemsBlock = [regex]::Replace($itemsBlock, '(?m)(^\s*items\s*=\s*)\d+;', ('${1}' + $directItems.Count + ';'), 1)
-        $Content = $Content.Substring(0, $itemsMatch.Index) + $itemsBlock + $Content.Substring($closingBraceIndex + 1)
-    }
-
-    return @{ Content = $Content; Count = $removedCount }
-}
-
 function Remove-ObsoleteAddonDependencies {
     param([string]$Content)
 
@@ -810,11 +727,8 @@ $missionContent = $helipadConversion.Content
 if ($helipadConversion.Count -gt 0) {
     Log-Message "Converted $($helipadConversion.Count) Land_HelipadCivil_F object(s) to GOL_Helipad and cleared their init fields."
 }
-$moduleCleanup = Remove-ObsoleteEdenModules -Content $missionContent
-$missionContent = $moduleCleanup.Content
-if ($moduleCleanup.Count -gt 0) {
-    Log-Message "Removed $($moduleCleanup.Count) obsolete DAPS 3DEN module(s)."
-}
+# DAPS modules are deleted by the obsolete mod sweep (DAPS_ prefix), which
+# also renumbers items and removes sync links safely.
 $missionContent = Apply-StructuredLegacyRewrites $missionContent
 Log-Message "mission.sqm: structured rewrites done"
 

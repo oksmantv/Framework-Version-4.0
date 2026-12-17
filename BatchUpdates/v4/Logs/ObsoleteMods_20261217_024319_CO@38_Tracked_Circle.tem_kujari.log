@@ -1,0 +1,54 @@
+﻿[2026-12-17 02:44:08] =====================================================================
+[2026-12-17 02:44:08]  GOL Framework - Obsolete mod cleanup
+[2026-12-17 02:44:08] =====================================================================
+[2026-12-17 02:44:08] Removed mods : LHA, Milsim Structures, RHICC, USAF Mod - Fighters, FPV Drone Crocus Enhanced,
+[2026-12-17 02:44:08]                AI Paths, Chemlight Weight Reduction, Munitions Armoury (AltMun_ / _AltMun), Drongo's APS,
+[2026-12-17 02:44:08]                JSRS 2025, Blastcore VEP
+[2026-12-17 02:44:08] Data set     : ObsoleteClassnames.psd1 (29 replacements, 23 delete classes + 6 prefixes + 1 suffixes, 34 addons + 1 prefixes + 1 suffixes)
+[2026-12-17 02:44:08] Started      : 2026-12-17 02:44:08
+[2026-12-17 02:44:08] 
+[2026-12-17 02:44:08] Target       : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\CO@38_Tracked_Circle.tem_kujari
+[2026-12-17 02:44:08] Missions     : 1 found
+[2026-12-17 02:44:08]   - CO@38_Tracked_Circle.tem_kujari
+[2026-12-17 02:44:08] 
+[2026-12-17 02:44:08] Mode         : APPLY (changed files are backed up first)
+[2026-12-17 02:44:08] Log file     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\Logs\ObsoleteMods_20261217_024319_CO@38_Tracked_Circle.tem_kujari.log
+[2026-12-17 02:44:08] 
+[2026-12-17 02:44:08] Legend: REPLACE      placed object swapped to its vanilla equivalent
+[2026-12-17 02:44:08]         DELETE       placed object removed (no vanilla equivalent)
+[2026-12-17 02:44:08]         UNLINK       sync / crew link to a deleted object removed
+[2026-12-17 02:44:08]         ADDON        mod dependency removed from mission.sqm
+[2026-12-17 02:44:08]         TEXT-REPLACE classname replaced inside text (inventory, init, scripts)
+[2026-12-17 02:44:08]         LIST-DELETE  entry removed from a script array (e.g. spawnList.sqf)
+[2026-12-17 02:44:08]         MANUAL       obsolete reference left in place - check it by hand
+[2026-12-17 02:44:08]         SAVED        file written (original kept in Backups)
+[2026-12-17 02:44:08] 
+[2026-12-17 02:44:08] === [1/1] CO@38_Tracked_Circle.tem_kujari ===
+[2026-12-17 02:44:08]     C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\CO@38_Tracked_Circle.tem_kujari
+[2026-12-17 02:44:08]   REPLACE      mission.sqm:50952    <unnamed> (id 3708)  USAF_A10 -> B_Plane_CAS_01_dynamicLoadout_F  | in BLUFOR PLAYER | pos [4106, 3840] | custom pylon loadout cleared (vanilla default loadout)
+[2026-12-17 02:44:08]   REPLACE      mission.sqm:50970    <unnamed> (id 3709)  USAF_A10 -> B_Plane_CAS_01_dynamicLoadout_F  | in BLUFOR PLAYER | pos [4083, 3840] | custom pylon loadout cleared (vanilla default loadout)
+[2026-12-17 02:44:08]   REPLACE      mission.sqm:50988    <unnamed> (id 3828)  USAF_A10 -> B_Plane_CAS_01_dynamicLoadout_F  | in BLUFOR PLAYER | pos [4125, 3838] | custom pylon loadout cleared (vanilla default loadout)
+[2026-12-17 02:44:08]   REPLACE      mission.sqm:51006    <unnamed> (id 3829)  USAF_A10 -> B_Plane_CAS_01_dynamicLoadout_F  | in BLUFOR PLAYER | pos [4144, 3833] | custom pylon loadout cleared (vanilla default loadout)
+[2026-12-17 02:44:08]   ADDON        mission.sqm:91       dependency '40mmAA_Armour_AltMun' removed from addons[]
+[2026-12-17 02:44:08]   ADDON        mission.sqm:95       dependency 'USAF_A10_C' removed from addons[] + AddonsMetaData  | mod: USAF_A10_C by USAF Mod Team
+[2026-12-17 02:44:09]   SAVED        mission.sqm          file updated  | original backed up to Backups\20261217_024408\CO@38_Tracked_Circle.tem_kujari\mission.sqm
+[2026-12-17 02:44:15]   Result: 4 replaced, 0 deleted, 0 link(s) removed, 2 addon(s) removed, 0 text edit(s), 0 manual check(s) -> updated
+[2026-12-17 02:44:15] 
+[2026-12-17 02:44:15] === Summary per mission ===
+[2026-12-17 02:44:16] Mission                         Replaced Deleted Links Addons TextEdits Manual Status 
+[2026-12-17 02:44:16] -------                         -------- ------- ----- ------ --------- ------ ------ 
+[2026-12-17 02:44:16] CO@38_Tracked_Circle.tem_kujari        4       0     0      2         0      0 updated
+[2026-12-17 02:44:16] === Totals ===
+[2026-12-17 02:44:16] Missions scanned       : 1
+[2026-12-17 02:44:16] Objects replaced       : 4
+[2026-12-17 02:44:16] Objects deleted        : 0
+[2026-12-17 02:44:16] Links removed          : 0
+[2026-12-17 02:44:16] Addon deps removed     : 2
+[2026-12-17 02:44:16] Text / script edits    : 0
+[2026-12-17 02:44:16] Files changed          : 1
+[2026-12-17 02:44:16] Manual checks          : 0 line(s)
+[2026-12-17 02:44:16] Backups                : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\ObsoleteMods\Backups\20261217_024408
+[2026-12-17 02:44:16] Log                    : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\Logs\ObsoleteMods_20261217_024319_CO@38_Tracked_Circle.tem_kujari.log
+[2026-12-17 02:44:16] CSV (Excel)            : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\Logs\ObsoleteMods_20261217_024319_CO@38_Tracked_Circle.tem_kujari.csv
+[2026-12-17 02:44:16] 
+[2026-12-17 02:44:16] Next step: open each updated mission in 3DEN and save once to refresh its addon list.

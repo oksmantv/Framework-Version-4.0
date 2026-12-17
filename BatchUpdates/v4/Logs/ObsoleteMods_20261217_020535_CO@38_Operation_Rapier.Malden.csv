@@ -1,4 +1,0 @@
-﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
-"2026-12-17 02:06:11","Apply","CO@38_Operation_Rapier.Malden","mission.sqm","41543","DELETE","<unnamed> (id 4677)  Peral_LHA (no vanilla equivalent)","","4677","Peral_LHA","","BLUFOR PLAYER > MHQ / Vehicles / Base > Carrier","[12161, 6577]",""
-"2026-12-17 02:06:11","Apply","CO@38_Operation_Rapier.Malden","mission.sqm","77","ADDON","dependency 'Peral_LHA' removed from addons[] + AddonsMetaData","","","Peral_LHA","","","","mod: LHA by Peral"
-"2026-12-17 02:06:11","Apply","CO@38_Operation_Rapier.Malden","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261217_020611\CO@38_Operation_Rapier.Malden\mission.sqm"

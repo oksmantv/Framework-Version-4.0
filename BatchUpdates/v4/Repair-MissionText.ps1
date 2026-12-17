@@ -6,6 +6,8 @@
 #   - names hit by the old OKS_X -> OKS_fnc_X rename although they were only
 #     prefixed with it, e.g. CBA setting 'oks_airstrike_bombcount' became
 #     'OKS_fnc_AirStrike_bombcount'.
+#   - lone ';' lines and wrong items= counts / ItemN names in mission.sqm left
+#     by the old DAPS module remover.
 param(
     [string]$LogFile,
     [string]$MissionDir
@@ -15,6 +17,7 @@ $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Definition
 $MissionDir = (Resolve-Path -LiteralPath $MissionDir).Path
 
 . (Join-Path $ScriptDir 'Common.ps1')
+. (Join-Path $ScriptDir 'ObsoleteMods\SqmParser.ps1')
 
 # Base names of the OKS_X -> OKS_fnc_X renames in Process-MissionFiles.ps1.
 $renamedBases = @('Evacuate_HVT', 'ArtyFire', 'AI_Battle', 'AirSpawn', 'AirStrike', 'AirCargoDrop', 'Helicopter_Attack',
@@ -38,6 +41,33 @@ function Repair-RenamedNames {
     [pscustomobject]@{ Text = $Text; Count = $hits.Value }
 }
 
+# Every class with items=N must have exactly the children Item0..Item(N-1).
+# Fixes counts and names that do not match the real children.
+function Repair-ItemCounts {
+    param([string]$Text)
+    $rxItems = [regex]'\bitems\s*=\s*(\d+)\s*;'
+    $nodes = [GolSqm.Parser]::Parse($Text)
+    $edits = [System.Collections.Generic.List[object]]::new()
+    $fixed = 0
+    for ($i = 0; $i -lt $nodes.Count; $i++) {
+        $m = [GolSqm.Parser]::FindDirect($Text, $nodes, $i, $rxItems)
+        if (-not $m) { continue }
+        $k = 0; $wrong = $false
+        foreach ($c in $nodes[$i].Children) {
+            $ch = $nodes[$c]
+            if ($ch.Name -notmatch '^Item\d+$') { continue }
+            if ($ch.Name -cne "Item$k") { $edits.Add(@{ S = $ch.NameStart; L = $ch.Name.Length; T = "Item$k" }); $wrong = $true }
+            $k++
+        }
+        if ($m.Groups[1].Value -ne [string]$k) { $edits.Add(@{ S = $m.Groups[1].Index; L = $m.Groups[1].Length; T = [string]$k }); $wrong = $true }
+        if ($wrong) { $fixed++ }
+    }
+    if ($fixed -eq 0) { return [pscustomobject]@{ Text = $Text; Count = 0 } }
+    $sb = [System.Text.StringBuilder]::new($Text)
+    foreach ($e in ($edits | Sort-Object { $_.S } -Descending)) { [void]$sb.Remove($e.S, $e.L).Insert($e.S, $e.T) }
+    [pscustomobject]@{ Text = $sb.ToString(); Count = $fixed }
+}
+
 $extensions = @('.sqm', '.sqf', '.hpp', '.ext', '.h', '.inc')
 $fixedFiles = 0
 Get-ChildItem -LiteralPath $MissionDir -Recurse -File |
@@ -49,11 +79,23 @@ Get-ChildItem -LiteralPath $MissionDir -Recurse -File |
             if ($null -eq $file.Text -or $file.Text.StartsWith("`0raP")) { return }
             $chars = Repair-GolMojibake $file.Text
             $names = Repair-RenamedNames $chars.Text
-            if ($chars.Count -eq 0 -and $names.Count -eq 0) { return }
-            Write-GolText $_.FullName $names.Text $file.Bom
+            $text = $names.Text
+            # Old DAPS module remover left lone ';' lines in mission.sqm, which Arma
+            # rejects ("';' encountered instead of '='").
+            $strays = 0; $counts = 0
+            if ($_.Extension -ieq '.sqm') {
+                $strays = [regex]::Matches($text, '(?m)^[ \t]*;[ \t]*\r?\n').Count
+                if ($strays) { $text = [regex]::Replace($text, '(?m)^[ \t]*;[ \t]*\r?\n', '') }
+                $recount = Repair-ItemCounts $text
+                $text = $recount.Text; $counts = $recount.Count
+            }
+            if ($chars.Count -eq 0 -and $names.Count -eq 0 -and $strays -eq 0 -and $counts -eq 0) { return }
+            Write-GolText $_.FullName $text $file.Bom
             $details = @()
             if ($chars.Count) { $details += '{0} broken special character(s)' -f $chars.Count }
             if ($names.Count) { $details += '{0} wrongly renamed name(s), e.g. OKS_fnc_AirStrike_bombcount' -f $names.Count }
+            if ($strays) { $details += '{0} stray '';'' line(s)' -f $strays }
+            if ($counts) { $details += '{0} wrong item count(s)' -f $counts }
             Write-Action 'UPDATE' $relative (($details -join ', ') + ' repaired')
             $fixedFiles++
         } catch {

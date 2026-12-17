@@ -5,7 +5,7 @@
 #   Addons         CfgPatches names stripped from mission.sqm addons[] and AddonsMetaData.
 #   AddonPrefixes  Same as Addons, but matched by CfgPatches name prefix.
 #   AddonSuffixes  Same as Addons, but matched by CfgPatches name suffix.
-#   Replace        Old classname = Vanilla classname. Applied to mission.sqm objects
+#   Replace        Old classname = New classname (vanilla, or a kept mod for wrong names). Applied to mission.sqm objects
 #                  (type=, inventory, init strings) and all script files (*.sqf, *.hpp, *.ext ...).
 #                  Pylon loadouts are cleared on replaced mission.sqm objects (vanilla defaults are used).
 #   RemoveClasses  Exact classnames with no vanilla equivalent. mission.sqm objects are DELETED,
@@ -88,6 +88,13 @@
         'I_Crocus_AT_Bag'   = 'I_UAV_01_backpack_F'
         'I_Crocus_AP_Bag'   = 'I_UAV_01_backpack_F'
         'FPV_Retranslator'  = 'Land_SatelliteAntenna_01_F'
+
+        # JCA P226 magazines (wrong 9x21 names -> real 9x19 classes)
+        'JCA_15Rnd_9x21_P226_Mag'        = 'JCA_15Rnd_9x19_P226_Mag'
+        'JCA_15Rnd_9x21_P226_Green_Mag'  = 'JCA_15Rnd_9x19_P226_Green_Mag'
+        'JCA_15Rnd_9x21_P226_IR_Mag'     = 'JCA_15Rnd_9x19_P226_IR_Mag'
+        'JCA_15Rnd_9x21_P226_Red_Mag'    = 'JCA_15Rnd_9x19_P226_Red_Mag'
+        'JCA_15Rnd_9x21_P226_Yellow_Mag' = 'JCA_15Rnd_9x19_P226_Yellow_Mag'
     }
 
     RemoveClasses = @(

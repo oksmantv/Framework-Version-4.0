@@ -1,0 +1,49 @@
+﻿[2026-12-17 02:55:24] =====================================================================
+[2026-12-17 02:55:24]  GOL Framework - Obsolete mod cleanup
+[2026-12-17 02:55:24] =====================================================================
+[2026-12-17 02:55:24] Removed mods : LHA, Milsim Structures, RHICC, USAF Mod - Fighters, FPV Drone Crocus Enhanced,
+[2026-12-17 02:55:24]                AI Paths, Chemlight Weight Reduction, Munitions Armoury (AltMun_ / _AltMun), Drongo's APS,
+[2026-12-17 02:55:24]                JSRS 2025, Blastcore VEP
+[2026-12-17 02:55:24] Data set     : ObsoleteClassnames.psd1 (29 replacements, 23 delete classes + 6 prefixes + 1 suffixes, 35 addons + 1 prefixes + 1 suffixes)
+[2026-12-17 02:55:24] Started      : 2026-12-17 02:55:24
+[2026-12-17 02:55:24] 
+[2026-12-17 02:55:24] Target       : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\CO@38_Rasman_Down.Takistan
+[2026-12-17 02:55:24] Missions     : 1 found
+[2026-12-17 02:55:24]   - CO@38_Rasman_Down.Takistan
+[2026-12-17 02:55:24] 
+[2026-12-17 02:55:24] Mode         : APPLY (changed files are backed up first)
+[2026-12-17 02:55:24] Log file     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\CO@38_Rasman_Down.Takistan\v4\Logs\ObsoleteMods_20261217_025520.log
+[2026-12-17 02:55:24] 
+[2026-12-17 02:55:24] Legend: REPLACE      placed object swapped to its vanilla equivalent
+[2026-12-17 02:55:24]         DELETE       placed object removed (no vanilla equivalent)
+[2026-12-17 02:55:24]         UNLINK       sync / crew link to a deleted object removed
+[2026-12-17 02:55:24]         ADDON        mod dependency removed from mission.sqm
+[2026-12-17 02:55:24]         TEXT-REPLACE classname replaced inside text (inventory, init, scripts)
+[2026-12-17 02:55:24]         LIST-DELETE  entry removed from a script array (e.g. spawnList.sqf)
+[2026-12-17 02:55:24]         MANUAL       obsolete reference left in place - check it by hand
+[2026-12-17 02:55:24]         SAVED        file written (original kept in Backups)
+[2026-12-17 02:55:24] 
+[2026-12-17 02:55:24] === [1/1] CO@38_Rasman_Down.Takistan ===
+[2026-12-17 02:55:24]     C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\CO@38_Rasman_Down.Takistan
+[2026-12-17 02:55:24]   ADDON        mission.sqm:79       dependency 'WNZ_Spear_Static_B' removed from addons[]
+[2026-12-17 02:55:25]   SAVED        mission.sqm          file updated  | original backed up to Backups\20261217_025524\CO@38_Rasman_Down.Takistan\mission.sqm
+[2026-12-17 02:55:26]   Result: 0 replaced, 0 deleted, 0 link(s) removed, 1 addon(s) removed, 0 text edit(s), 0 manual check(s) -> updated
+[2026-12-17 02:55:26] 
+[2026-12-17 02:55:26] === Summary per mission ===
+[2026-12-17 02:55:26] Mission                    Replaced Deleted Links Addons TextEdits Manual Status 
+[2026-12-17 02:55:26] -------                    -------- ------- ----- ------ --------- ------ ------ 
+[2026-12-17 02:55:26] CO@38_Rasman_Down.Takistan        0       0     0      1         0      0 updated
+[2026-12-17 02:55:26] === Totals ===
+[2026-12-17 02:55:26] Missions scanned       : 1
+[2026-12-17 02:55:26] Objects replaced       : 0
+[2026-12-17 02:55:26] Objects deleted        : 0
+[2026-12-17 02:55:26] Links removed          : 0
+[2026-12-17 02:55:26] Addon deps removed     : 1
+[2026-12-17 02:55:26] Text / script edits    : 0
+[2026-12-17 02:55:26] Files changed          : 1
+[2026-12-17 02:55:26] Manual checks          : 0 line(s)
+[2026-12-17 02:55:26] Backups                : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\CO@38_Rasman_Down.Takistan\v4\ObsoleteMods\Backups\20261217_025524
+[2026-12-17 02:55:26] Log                    : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\CO@38_Rasman_Down.Takistan\v4\Logs\ObsoleteMods_20261217_025520.log
+[2026-12-17 02:55:26] CSV (Excel)            : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\CO@38_Rasman_Down.Takistan\v4\Logs\ObsoleteMods_20261217_025520.csv
+[2026-12-17 02:55:26] 
+[2026-12-17 02:55:26] Next step: open each updated mission in 3DEN and save once to refresh its addon list.

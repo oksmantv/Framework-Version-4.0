@@ -1,0 +1,3 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-17 02:55:24","Apply","CO@38_Rasman_Down.Takistan","mission.sqm","79","ADDON","dependency 'WNZ_Spear_Static_B' removed from addons[]","","","WNZ_Spear_Static_B","","","",""
+"2026-12-17 02:55:25","Apply","CO@38_Rasman_Down.Takistan","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261217_025524\CO@38_Rasman_Down.Takistan\mission.sqm"

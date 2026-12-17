@@ -1,5 +1,0 @@
-﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
-"2026-12-17 02:05:51","Apply","CO@38_Operation_Pathfinder.vt7","mission.sqm","40620","REPLACE","'Jet_4' (id 4686)  USAF_A10 -> B_Plane_CAS_01_dynamicLoadout_F","Jet_4","4686","USAF_A10","B_Plane_CAS_01_dynamicLoadout_F","BLUFOR PLAYER > BLUFOR FARP","[15402, 16766]",""
-"2026-12-17 02:05:51","Apply","CO@38_Operation_Pathfinder.vt7","mission.sqm","40637","REPLACE","'Jet_1' (id 4687)  USAF_A10 -> B_Plane_CAS_01_dynamicLoadout_F","Jet_1","4687","USAF_A10","B_Plane_CAS_01_dynamicLoadout_F","BLUFOR PLAYER > BLUFOR FARP","[15412, 16748]",""
-"2026-12-17 02:05:51","Apply","CO@38_Operation_Pathfinder.vt7","mission.sqm","71","ADDON","dependency 'USAF_A10_C' removed from addons[] + AddonsMetaData","","","USAF_A10_C","","","","mod: USAF_A10_C by USAF Mod Team"
-"2026-12-17 02:05:51","Apply","CO@38_Operation_Pathfinder.vt7","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261217_020550\CO@38_Operation_Pathfinder.vt7\mission.sqm"
