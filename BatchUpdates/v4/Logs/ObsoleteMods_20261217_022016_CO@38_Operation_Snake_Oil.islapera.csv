@@ -1,0 +1,4 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-17 02:20:27","Apply","CO@38_Operation_Snake_Oil.islapera","mission.sqm","40145","DELETE","<unnamed> (id 4673)  Peral_LHA (no vanilla equivalent)","","4673","Peral_LHA","","BLUFOR PLAYER > MHQ / Vehicles / Base","[8742, 878]",""
+"2026-12-17 02:20:27","Apply","CO@38_Operation_Snake_Oil.islapera","mission.sqm","75","ADDON","dependency 'Peral_LHA' removed from addons[] + AddonsMetaData","","","Peral_LHA","","","","mod: LHA by Peral"
+"2026-12-17 02:20:28","Apply","CO@38_Operation_Snake_Oil.islapera","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261217_022027\CO@38_Operation_Snake_Oil.islapera\mission.sqm"

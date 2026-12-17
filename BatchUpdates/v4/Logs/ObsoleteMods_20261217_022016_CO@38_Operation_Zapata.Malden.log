@@ -1,0 +1,55 @@
+﻿[2026-12-17 02:21:07] =====================================================================
+[2026-12-17 02:21:07]  GOL Framework - Obsolete mod cleanup
+[2026-12-17 02:21:07] =====================================================================
+[2026-12-17 02:21:07] Removed mods : LHA, Milsim Structures, RHICC, USAF Mod - Fighters, FPV Drone Crocus Enhanced,
+[2026-12-17 02:21:07]                AI Paths, Chemlight Weight Reduction, Munitions Armoury (AltMun_ / _AltMun), Drongo's APS,
+[2026-12-17 02:21:07]                JSRS 2025, Blastcore VEP
+[2026-12-17 02:21:07] Data set     : ObsoleteClassnames.psd1 (24 replacements, 23 delete classes + 6 prefixes + 1 suffixes, 34 addons + 1 prefixes + 1 suffixes)
+[2026-12-17 02:21:07] Started      : 2026-12-17 02:21:07
+[2026-12-17 02:21:07] 
+[2026-12-17 02:21:07] Target       : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\CO@38_Operation_Zapata.Malden
+[2026-12-17 02:21:07] Missions     : 1 found
+[2026-12-17 02:21:07]   - CO@38_Operation_Zapata.Malden
+[2026-12-17 02:21:08] 
+[2026-12-17 02:21:08] Mode         : APPLY (changed files are backed up first)
+[2026-12-17 02:21:08] Log file     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\Logs\ObsoleteMods_20261217_022016_CO@38_Operation_Zapata.Malden.log
+[2026-12-17 02:21:08] 
+[2026-12-17 02:21:08] Legend: REPLACE      placed object swapped to its vanilla equivalent
+[2026-12-17 02:21:08]         DELETE       placed object removed (no vanilla equivalent)
+[2026-12-17 02:21:08]         UNLINK       sync / crew link to a deleted object removed
+[2026-12-17 02:21:08]         ADDON        mod dependency removed from mission.sqm
+[2026-12-17 02:21:08]         TEXT-REPLACE classname replaced inside text (inventory, init, scripts)
+[2026-12-17 02:21:08]         LIST-DELETE  entry removed from a script array (e.g. spawnList.sqf)
+[2026-12-17 02:21:08]         MANUAL       obsolete reference left in place - check it by hand
+[2026-12-17 02:21:08]         SAVED        file written (original kept in Backups)
+[2026-12-17 02:21:08] 
+[2026-12-17 02:21:08] === [1/1] CO@38_Operation_Zapata.Malden ===
+[2026-12-17 02:21:08]     C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\CO@38_Operation_Zapata.Malden
+[2026-12-17 02:21:08]   REPLACE      mission.sqm:37107    <unnamed> (id 2896)  RHICC_GREY -> B_Boat_Armed_01_minigun_F  | in Template Modules > BLUFOR PLAYER > USS Liberty | pos [3006, 10994]
+[2026-12-17 02:21:08]   REPLACE      mission.sqm:37140    <unnamed> (id 2897)  RHICC_GREY -> B_Boat_Armed_01_minigun_F  | in Template Modules > BLUFOR PLAYER > USS Liberty | pos [3003, 10989]
+[2026-12-17 02:21:08]   REPLACE      mission.sqm:37173    <unnamed> (id 2898)  RHICC_GREY -> B_Boat_Armed_01_minigun_F  | in Template Modules > BLUFOR PLAYER > USS Liberty | pos [3022, 10973]
+[2026-12-17 02:21:08]   REPLACE      mission.sqm:37206    <unnamed> (id 2899)  RHICC_GREY -> B_Boat_Armed_01_minigun_F  | in Template Modules > BLUFOR PLAYER > USS Liberty | pos [3026, 10978]
+[2026-12-17 02:21:08]   REPLACE      mission.sqm:37434    <unnamed> (id 4418)  USAF_A10 -> B_Plane_CAS_01_dynamicLoadout_F  | in Template Modules > BLUFOR PLAYER | pos [677, 12162] | custom pylon loadout cleared (vanilla default loadout)
+[2026-12-17 02:21:08]   ADDON        mission.sqm:84       dependency 'RHICC' removed from addons[] + AddonsMetaData  | mod: RHICC
+[2026-12-17 02:21:08]   ADDON        mission.sqm:86       dependency 'USAF_A10_C' removed from addons[] + AddonsMetaData  | mod: USAF_A10_C by USAF Mod Team
+[2026-12-17 02:21:08]   SAVED        mission.sqm          file updated  | original backed up to Backups\20261217_022107\CO@38_Operation_Zapata.Malden\mission.sqm
+[2026-12-17 02:21:09]   Result: 5 replaced, 0 deleted, 0 link(s) removed, 2 addon(s) removed, 0 text edit(s), 0 manual check(s) -> updated
+[2026-12-17 02:21:09] 
+[2026-12-17 02:21:09] === Summary per mission ===
+[2026-12-17 02:21:09] Mission                       Replaced Deleted Links Addons TextEdits Manual Status 
+[2026-12-17 02:21:09] -------                       -------- ------- ----- ------ --------- ------ ------ 
+[2026-12-17 02:21:09] CO@38_Operation_Zapata.Malden        5       0     0      2         0      0 updated
+[2026-12-17 02:21:09] === Totals ===
+[2026-12-17 02:21:09] Missions scanned       : 1
+[2026-12-17 02:21:09] Objects replaced       : 5
+[2026-12-17 02:21:09] Objects deleted        : 0
+[2026-12-17 02:21:09] Links removed          : 0
+[2026-12-17 02:21:09] Addon deps removed     : 2
+[2026-12-17 02:21:09] Text / script edits    : 0
+[2026-12-17 02:21:09] Files changed          : 1
+[2026-12-17 02:21:09] Manual checks          : 0 line(s)
+[2026-12-17 02:21:09] Backups                : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\ObsoleteMods\Backups\20261217_022107
+[2026-12-17 02:21:09] Log                    : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\Logs\ObsoleteMods_20261217_022016_CO@38_Operation_Zapata.Malden.log
+[2026-12-17 02:21:09] CSV (Excel)            : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\Logs\ObsoleteMods_20261217_022016_CO@38_Operation_Zapata.Malden.csv
+[2026-12-17 02:21:09] 
+[2026-12-17 02:21:09] Next step: open each updated mission in 3DEN and save once to refresh its addon list.

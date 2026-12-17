@@ -1,0 +1,42 @@
+﻿[2026-12-17 02:20:19] ====================================================================
+[2026-12-17 02:20:19]  GOL Framework 4 - Batch mission update
+[2026-12-17 02:20:19] ====================================================================
+[2026-12-17 02:20:19] Folder       : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates
+[2026-12-17 02:20:19] Template     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\GOL_FRAMEWORK_2021\GOL_Framework_2021.VR  (Framework 4.0.0.151226) (saved setting)
+[2026-12-17 02:20:19] Backup       : none (skipped by user)
+[2026-12-17 02:20:19] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\Logs\Batch_20261217_022016.log
+[2026-12-17 02:20:19] 
+[2026-12-17 02:20:19] Missions ([x] = will be updated):
+[2026-12-17 02:20:19]    1. [x] CO@38_Operation_Snake_Oil.islapera            Migrate (FW3)
+[2026-12-17 02:20:19]    2. [x] CO@38_Operation_Swedish_Tiger.stubbhult       Migrate (FW3)
+[2026-12-17 02:20:19]    3. [x] CO@38_Operation_Volodymyr.swu_public_novogorsk_map Migrate (FW3)
+[2026-12-17 02:20:19]    4. [x] CO@38_Operation_Warmane.swu_public_novogorsk_map Migrate (FW3)
+[2026-12-17 02:20:19]    5. [x] CO@38_Operation_Zapata.Malden                 Migrate (FW3)
+[2026-12-17 02:20:19]    6. [x] CO@38_Penetrate_Bypass_Secure.Kunduz_valley   Migrate (FW3)
+[2026-12-17 02:20:22] 
+[2026-12-17 02:20:22] ######## Mission 1/6: CO@38_Operation_Snake_Oil.islapera ########
+[2026-12-17 02:20:28] 
+[2026-12-17 02:20:28] ######## Mission 2/6: CO@38_Operation_Swedish_Tiger.stubbhult ########
+[2026-12-17 02:20:38] 
+[2026-12-17 02:20:38] ######## Mission 3/6: CO@38_Operation_Volodymyr.swu_public_novogorsk_map ########
+[2026-12-17 02:20:50] 
+[2026-12-17 02:20:50] ######## Mission 4/6: CO@38_Operation_Warmane.swu_public_novogorsk_map ########
+[2026-12-17 02:21:02] 
+[2026-12-17 02:21:02] ######## Mission 5/6: CO@38_Operation_Zapata.Malden ########
+[2026-12-17 02:21:09] 
+[2026-12-17 02:21:09] ######## Mission 6/6: CO@38_Penetrate_Bypass_Secure.Kunduz_valley ########
+[2026-12-17 02:21:52] 
+[2026-12-17 02:21:52] === Batch summary ===
+[2026-12-17 02:21:52] Mission                                            Mode          Errors Warnings Status Log                                                                          
+[2026-12-17 02:21:52] -------                                            ----          ------ -------- ------ ---                                                                          
+[2026-12-17 02:21:52] CO@38_Operation_Snake_Oil.islapera                 Migrate (FW3)      0        0 ok     Update_20261217_022016_CO@38_Operation_Snake_Oil.islapera.log                
+[2026-12-17 02:21:52] CO@38_Operation_Swedish_Tiger.stubbhult            Migrate (FW3)      0        0 ok     Update_20261217_022016_CO@38_Operation_Swedish_Tiger.stubbhult.log           
+[2026-12-17 02:21:52] CO@38_Operation_Volodymyr.swu_public_novogorsk_map Migrate (FW3)      0        0 ok     Update_20261217_022016_CO@38_Operation_Volodymyr.swu_public_novogorsk_map.log
+[2026-12-17 02:21:52] CO@38_Operation_Warmane.swu_public_novogorsk_map   Migrate (FW3)      0        0 ok     Update_20261217_022016_CO@38_Operation_Warmane.swu_public_novogorsk_map.log  
+[2026-12-17 02:21:52] CO@38_Operation_Zapata.Malden                      Migrate (FW3)      0        0 ok     Update_20261217_022016_CO@38_Operation_Zapata.Malden.log                     
+[2026-12-17 02:21:52] CO@38_Penetrate_Bypass_Secure.Kunduz_valley        Migrate (FW3)      0        0 ok     Update_20261217_022016_CO@38_Penetrate_Bypass_Secure.Kunduz_valley.log       
+[2026-12-17 02:21:52] Missions     : 6 updated, 0 with errors, 0 skipped
+[2026-12-17 02:21:52] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\Logs\Batch_20261217_022016.log
+[2026-12-17 02:21:52] CSV (Excel)  : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\Logs\Batch_20261217_022016.csv
+[2026-12-17 02:21:52] 
+[2026-12-17 02:21:52] Next: open each updated mission in 3DEN and save once (after a FW3 migration also run Configure Mission).
