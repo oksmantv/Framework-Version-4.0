@@ -64,11 +64,11 @@ switch (_case) do {
 
 
 		// Hunters.
-		[HuntBase_1, HuntSpawn_1, HuntTrigger_1, 5, 900, east, 4, 120] spawn OKS_fnc_HuntBase;
-		[HuntBase_2, HuntSpawn_2, HuntTrigger_2, 5, 900, east, 4, 120] spawn OKS_fnc_HuntBase;
-		[HuntBase_3, HuntSpawn_3, HuntTrigger_3, 5, 900, east, 4, 120] spawn OKS_fnc_HuntBase;
-		[HuntBase_4, HuntSpawn_4, HuntTrigger_4, 5, 900, east, 4, 120] spawn OKS_fnc_HuntBase;
-		[HuntBase_5, HuntSpawn_5, HuntTrigger_5, 5, 900, east, 4, 120] spawn OKS_fnc_HuntBase;
+		[HuntBase_1, HuntSpawn_1, HuntTrigger_1, 5, 900, east, 4, 300] spawn OKS_fnc_HuntBase;
+		[HuntBase_2, HuntSpawn_2, HuntTrigger_1, 5, 900, east, 4, 300] spawn OKS_fnc_HuntBase;
+		[HuntBase_3, HuntSpawn_3, HuntTrigger_1, 5, 900, east, 4, 300] spawn OKS_fnc_HuntBase;
+		[HuntBase_4, HuntSpawn_4, HuntTrigger_1, 5, 900, east, 4, 300] spawn OKS_fnc_HuntBase;
+		[HuntBase_5, HuntSpawn_5, HuntTrigger_1, 5, 900, east, 4, 300] spawn OKS_fnc_HuntBase;
 
 	};
 
