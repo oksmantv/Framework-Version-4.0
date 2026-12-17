@@ -1,5 +1,0 @@
-﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
-"2026-12-17 02:43:58","Apply","CO@38_Tiny_Steel.ruha","mission.sqm","38314","REPLACE","<unnamed> (id 4496)  USAF_A10 -> B_Plane_CAS_01_dynamicLoadout_F","","4496","USAF_A10","B_Plane_CAS_01_dynamicLoadout_F","BLUFOR PLAYER","[6595, 1225]","custom pylon loadout cleared (vanilla default loadout)"
-"2026-12-17 02:43:58","Apply","CO@38_Tiny_Steel.ruha","mission.sqm","38348","REPLACE","<unnamed> (id 4497)  USAF_A10 -> B_Plane_CAS_01_dynamicLoadout_F","","4497","USAF_A10","B_Plane_CAS_01_dynamicLoadout_F","BLUFOR PLAYER","[6567, 1225]","custom pylon loadout cleared (vanilla default loadout)"
-"2026-12-17 02:43:58","Apply","CO@38_Tiny_Steel.ruha","mission.sqm","77","ADDON","dependency 'USAF_A10_C' removed from addons[] + AddonsMetaData","","","USAF_A10_C","","","","mod: USAF_A10_C by USAF Mod Team"
-"2026-12-17 02:43:58","Apply","CO@38_Tiny_Steel.ruha","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261217_024358\CO@38_Tiny_Steel.ruha\mission.sqm"
