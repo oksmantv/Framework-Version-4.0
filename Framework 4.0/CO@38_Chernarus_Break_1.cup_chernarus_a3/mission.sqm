@@ -20,14 +20,14 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=9873;
+		nextID=9953;
 	};
 	class Camera
 	{
 		pos[]={4814.0005,374.7023,10158.693};
-		dir[]={0.57748204,-0.34592751,-0.73949224};
-		up[]={0.21291183,0.93826121,-0.27264339};
-		aside[]={-0.78815174,-2.9802322e-08,-0.61548102};
+		dir[]={0.57748222,-0.34592751,-0.73949212};
+		up[]={0.2129119,0.93826121,-0.27264336};
+		aside[]={-0.78815156,-2.9802322e-08,-0.61548126};
 	};
 };
 binarizationWanted=0;
@@ -32626,7 +32626,7 @@ class Mission
 						{
 							dataType="Trigger";
 							position[]={6552.6211,321.75192,6073.77};
-							angle=3.5493882;
+							angle=3.5493879;
 							class Attributes
 							{
 								name="reinforceComplete_2";
@@ -37793,7 +37793,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={4545.4819,339.75018,10593.388};
-								angles[]={0,5.7673531,-0};
+								angles[]={0,5.7673531,0};
 							};
 							side="Empty";
 							class Attributes
@@ -37809,7 +37809,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={4978.7256,339.81018,9843.1562};
-								angles[]={0,2.5891421,-0};
+								angles[]={0,2.5891421,0};
 							};
 							side="Empty";
 							class Attributes
@@ -37825,7 +37825,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={4668.5449,339,10380.878};
-								angles[]={-0,5.7658792,0};
+								angles[]={0,5.7658792,0};
 							};
 							side="Empty";
 							flags=4;
@@ -37841,7 +37841,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={4842.4365,341.38046,10146.748};
-								angles[]={-0,4.1982322,0};
+								angles[]={0,4.1982322,0};
 							};
 							side="Empty";
 							flags=4;
@@ -37908,7 +37908,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={4838.6787,339,10158.67};
-								angles[]={-0,4.1849155,0};
+								angles[]={0,4.1849155,0};
 							};
 							side="Empty";
 							class Attributes
@@ -43187,7 +43187,7 @@ class Mission
 					colorName="ColorEAST";
 					a=0.5;
 					b=0.5;
-					angle=197.60759;
+					angle=197.60756;
 					id=3314;
 				};
 				class Item40
@@ -46814,7 +46814,7 @@ class Mission
 					colorName="ColorEAST";
 					a=0.5;
 					b=0.5;
-					angle=168.51801;
+					angle=168.51799;
 					id=11526;
 					atlOffset=2.1547241;
 					class CustomAttributes

@@ -20,7 +20,7 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=16003;
+		nextID=16033;
 	};
 	class Camera
 	{
@@ -31,7 +31,7 @@ class EditorData
 	};
 };
 binarizationWanted=0;
-sourceName="CO@38_Chernarus_Break_3";
+sourceName="CO@38_Chernarus_Break_4";
 addons[]=
 {
 	"A3_Characters_F",
@@ -44,13 +44,16 @@ addons[]=
 	"A3_Weapons_F_Acc",
 	"ace_realisticnames",
 	"ace_scopes",
+	"BettIR_Attachments_Compat_Core",
 	"ace_laserpointer",
+	"BettIR_Attachments_Compat_ACE",
 	"A3_Weapons_F",
 	"ace_smallarms",
 	"ace_ballistics",
 	"A3_Weapons_F_Pistols_P07",
 	"ace_optics",
 	"ace_goggles",
+	"BettIR_NVG",
 	"ace_nightvision",
 	"ace_attach",
 	"ace_chemlights",
@@ -84,7 +87,7 @@ class AddonsMetaData
 {
 	class List
 	{
-		items=37;
+		items=39;
 		class Item0
 		{
 			className="A3_Characters_F";
@@ -139,188 +142,200 @@ class AddonsMetaData
 		};
 		class Item8
 		{
+			className="BettIR_Attachments";
+			name="BettIR Attachments";
+			author="Vestarr";
+		};
+		class Item9
+		{
 			className="ace_laserpointer";
 			name="ACE3 - Laser Pointer";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item9
+		class Item10
 		{
 			className="ace_smallarms";
 			name="ACE3 - Small Arms";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item10
+		class Item11
 		{
 			className="ace_ballistics";
 			name="ACE3 - Ballistics";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item11
+		class Item12
 		{
 			className="ace_optics";
 			name="ACE3 - Optics";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item12
+		class Item13
 		{
 			className="ace_goggles";
 			name="ACE3 - Goggles";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item13
+		class Item14
+		{
+			className="BettIR_NVG";
+			name="BettIR NVG Module";
+			author="Vestarr";
+		};
+		class Item15
 		{
 			className="ace_nightvision";
 			name="ACE3 - Night Vision";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item14
+		class Item16
 		{
 			className="ace_attach";
 			name="ACE3 - Attach";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item15
+		class Item17
 		{
 			className="ace_chemlights";
 			name="ACE3 - Chemlights";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item16
+		class Item18
 		{
 			className="ace_medical_treatment";
 			name="ACE3 - Medical Treatment";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item17
+		class Item19
 		{
 			className="A3_Characters_F_Mark";
 			name="Arma 3 Marksmen - Characters and Clothing";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item18
+		class Item20
 		{
 			className="J3FF_foxHoles";
 			name="J3FF_foxHoles";
 		};
-		class Item19
+		class Item21
 		{
 			className="realistic_mine_detector";
 			name="realistic_mine_detector";
 			author="FraggerNut";
 		};
-		class Item20
+		class Item22
 		{
 			className="A3_Weapons_F_Orange";
 			name="Arma 3 Orange - Weapons and Accessories";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item21
+		class Item23
 		{
 			className="ace_arsenal";
 			name="ACE3 - Arsenal";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item22
+		class Item24
 		{
 			className="FIR_PilotCrewPack_US";
 			name="FIR_PilotCrewPack_US";
 		};
-		class Item23
+		class Item25
 		{
 			className="ace_parachute";
 			name="ACE3 - Parachute";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item24
+		class Item26
 		{
 			className="A3_Structures_F_Mil";
 			name="Arma 3 - Military Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item25
+		class Item27
 		{
 			className="GOL_MISC_ADDON";
 			name="GOL Misc Addon";
 			author="OksmanTV";
 			url="https://gol-clan.com/";
 		};
-		class Item26
+		class Item28
 		{
 			className="GOL_melber";
 			name="GOL_melber";
 		};
-		class Item27
+		class Item29
 		{
 			className="UK3CB_Factions_Vehicles_Osprey";
 			name="UK3CB_Factions_Vehicles_Osprey";
 		};
-		class Item28
+		class Item30
 		{
 			className="A3_Air_F_Beta";
 			name="Arma 3 Beta - Aircraft";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item29
+		class Item31
 		{
 			className="Kimi_HMDs_Helos";
 			name="Kimi_HMDs_Helos";
 		};
-		class Item30
+		class Item32
 		{
 			className="Kimi_Weapons_Helos";
 			name="Kimi_Weapons_Helos";
 		};
-		class Item31
+		class Item33
 		{
 			className="ace_repair";
 			name="ACE3 - Repair";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item32
+		class Item34
 		{
 			className="A3_Air_F_EPB";
 			name="Arma 3 Adapt Episode - Aircraft";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item33
+		class Item35
 		{
 			className="UK3CB_Factions_CHD";
 			name="3CB Factions - CHD";
 			author="3 Commando Brigade";
 			url="www.3commandobrigade.com";
 		};
-		class Item34
+		class Item36
 		{
 			className="UK3CB_Factions_CHC";
 			name="3CB Factions - CHC";
 			author="3 Commando Brigade";
 			url="www.3commandobrigade.com";
 		};
-		class Item35
+		class Item37
 		{
 			className="A3_Ui_F_Enoch";
-			name="Arma 3 Enoch - User Interface";
+			name="Arma 3 Contact Platform - User Interface";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item36
+		class Item38
 		{
 			className="ace_map";
 			name="ACE3 - Map";
@@ -522,7 +537,7 @@ class CustomAttributes
 		class Attribute1
 		{
 			property="ENH_saveLoadout";
-			expression="if (!isMultiplayer || !_value || is3DEN || !hasInterface) exitWith {};        0 spawn        {            waitUntil {sleep 1; !isNull player};            player setVariable ['ENH_savedLoadout', getUnitloadout player];            player addMPEventHandler ['MPRespawn',            {                params ['_unit'];                private _loadout = _unit getVariable ['ENH_savedLoadout', []];                if (_loadout isNotEqualTo []) then {_unit setUnitLoadout _loadout};            }];        };";
+			expression="_value = [0, 1, 2, 3] select _value;    if (!isMultiplayer || _value == 0 || is3DEN || !hasInterface) exitWith {};    _value spawn    {        params ['_value'];        waitUntil [{!isNull player}, -1, 1];        switch _value do        {            case 1:            {                player setVariable ['ENH_SavedLoadout', getUnitloadout player];                player addEventHandler ['Respawn',                {                    private _loadout = player getVariable ['ENH_SavedLoadout', []];                    if (_loadout isNotEqualTo []) then {player setUnitLoadout _loadout};                }];            };            case 2:            {                player addEventHandler ['Killed',  {player setVariable ['ENH_SavedLoadout', getUnitLoadout player]}];                player addEventHandler ['Respawn',                {                    private _loadout = player getVariable ['ENH_SavedLoadout', []];                    if (_loadout isNotEqualTo []) then {player setUnitLoadout _loadout};                }];            };            case 3:            {" \n "                player setVariable ['ENH_SavedLoadout', getUnitloadout player];                player addEventHandler ['Respawn',                {                    private _loadout = player getVariable ['ENH_SavedLoadout', []];                    if (_loadout isNotEqualTo []) then {player setUnitLoadout _loadout};                }];                                [missionNamespace, 'arsenalClosed', {player setVariable ['ENH_SavedLoadout', getUnitloadout player]}] call BIS_fnc_addScriptedEventHandler;            };" \n "            default {};        };    };";
 			class Value
 			{
 				class data
@@ -535,7 +550,7 @@ class CustomAttributes
 		class Attribute2
 		{
 			property="ENH_dynamicGroups";
-			expression="                if (!is3DEN && isMultiplayer && _value) then                {                    if (isServer) then {['Initialize'] call BIS_fnc_dynamicGroups};                    if (hasInterface) then                    {                        0 spawn                        {                            scriptName 'ENH_Attribute_DynamicGroups';                            waitUntil {!isNull player};                            ['InitializePlayer', [player]] call BIS_fnc_dynamicGroups;                        };                    };                };            ";
+			expression="                if (!is3DEN && isMultiplayer && _value) then                {                    if (isServer) then {['Initialize'] call BIS_fnc_dynamicGroups};                    if (hasInterface) then                    {                        spawn                        {                            scriptName 'ENH_Attribute_DynamicGroups';                            waitUntil [{!isNull player}, -1, 1];                            ['InitializePlayer', [player]] call BIS_fnc_dynamicGroups;                        };                    };                };            ";
 			class Value
 			{
 				class data
@@ -35631,7 +35646,7 @@ class CustomAttributes
 		class Attribute1
 		{
 			property="ENH_SPR";
-			expression="if (!is3DEN && _value # 0 > 0 && !isMultiplayer) then            {                ENH_SPR_Ruleset = _value param [0, 0];                ENH_SPR_Delay = _value param [1, 20];                ENH_SPR_CanDie = _value param [2, false];                ENH_SPR_RestoreLoadout = _value param [3, false];                ENH_SPR_OnRespawnCode = compile (_value param [4, '']);                ENH_SPR_Positions =                [                    allMapMarkers select {'respawn_east' in toLower _x} apply {getMarkerPos _x},                    allMapMarkers select {'respawn_west' in toLower _x} apply {getMarkerPos _x},                    allMapMarkers select {'respawn_guerilla' in toLower _x} apply {getMarkerPos _x},                    allMapMarkers select {'respawn_civilian' in toLower _x} apply {getMarkerPos _x}                ];                {                    _x setVariable ['ENH_SPR_OriginalSide', side group _x];                    _x setVariable ['ENH_SPR_OriginalLoadout', getUnitLoadout _x];                    _x addEventHandler ['handleDamage',                    {                        params ['_unit', '', '_damage', '', '', '_index'];                        if (!alive _unit || lifeState _unit isEqualTo 'INCAPACITATED') exitWith {0};                        if (_unit getVariable ['ENH_SPR_Tickets', 0] == 0) then                        {                            _unit removeEventHandler ['handleDamage', _thisEventHandler];                            _damage;                        };                        if (ENH_SPR_CanDie && _index in [1, 2] && _damage >= 1) exitWith                        {                            _unit removeEventHandler ['handleDamage', _thisEventHandler];                            1;                        };                        if (_index < 8 && (_damage min 0.95) == 0.95) then                        {                            setAccTime 1;                            _unit allowDamage false;                            _unit setCaptive true;                            _unit setUnconscious true;                            _unit setVariable ['ENH_SPR_Tickets', (_unit getVariable ['ENH_SPR_Tickets', 0]) - 1];                            if (isPlayer _unit) then {enableTeamSwitch false} else {removeSwitchableUnit _unit};                            moveOut _unit;                            _unit spawn ENH_fnc_SPR_respawnTimer;                        };                        _damage min 0.95;                    }];                } forEach (allUnits select {_x getVariable ['ENH_SPR_Tickets', 0] > 0});                                ENH_fnc_SPR_respawn =                {                    scriptName 'ENH_Attribute_SPR_Respawn';                    params ['_unit'];                    if (isPlayer _unit) then {enableTeamSwitch true} else {addSwitchableUnit _unit};                    if (ENH_SPR_RestoreLoadout) then {_unit setUnitLoadout (_unit getVariable 'ENH_SPR_OriginalLoadout')};                    private _sideID = (_unit getVariable 'ENH_SPR_OriginalSide') call BIS_fnc_sideID;                    private _positions = ENH_SPR_Positions select _sideID;                    if (_positions isNotEqualTo []) then                    {                        switch (ENH_SPR_Ruleset) do                        {                            case 3:                            {                                _unit setPos (([_positions, [], {_unit distance _x}, 'ASCEND'] call BIS_fnc_sortBy) select 0);                            };                            case 2:                            {                                _unit setPos selectRandom _positions;                            };                        };                    };                    _unit setUnconscious false;                    _unit allowDamage true;                    _unit setDamage 0;                    _unit switchMove '';                    _unit call ENH_SPR_OnRespawnCode;                    _unit spawn                    {                        sleep 8;                        _this setCaptive false;                    };                };                                ENH_fnc_SPR_respawnTimer =                {                    scriptName 'ENH_Attribute_SPR_RespawnTimer';                    params ['_unit'];                    private _respawnTime = time + ENH_SPR_Delay;                    if (isPlayer _unit) then                    {                        private _ctrlRespawnTimer = (call BIS_fnc_displayMission) ctrlCreate ['RscStructuredText',-1];                        _ctrlRespawnTimer ctrlSetPosition [0.25, 0, 0.5, 0.06];                        _ctrlRespawnTimer ctrlSetBackgroundColor [0, 0, 0, 0.1];                        _ctrlRespawnTimer ctrlCommit 0;                        ENH_SPR_OriginalVolume = [soundVolume, musicVolume, radioVolume, speechVolume, environmentVolume];                        0 cutText ['', 'BLACK OUT', 0.3];                        0.3 fadeSound 0;                        0.3 fadeMusic 0;                        0.3 fadeRadio 0;                        0.3 fadeSpeech 0;                        0.3 fadeEnvironment 0;                        showChat false;                        while {time < _respawnTime} do                        {                            _ctrlRespawnTimer ctrlSetStructuredText parseText format ['<t size=''1.25'' color=''#218a36'' align=''center''>%1</t>', [(_respawnTime - time), 'HH:MM'] call BIS_fnc_timeToString];                            sleep 0.1;                        };                        ctrlDelete _ctrlRespawnTimer;                        0 cutText ['', 'BLACK IN', 8];                        8 fadeSound (ENH_SPR_OriginalVolume # 0);                        8 fadeMusic (ENH_SPR_OriginalVolume # 1);                        8 fadeRadio (ENH_SPR_OriginalVolume # 2);                        8 fadeSpeech (ENH_SPR_OriginalVolume # 3);                        8 fadeEnvironment (ENH_SPR_OriginalVolume # 4);                        showChat true;                        [                            ['Respawned'],                            [format ['GRID: %1', mapGridPosition _unit]],                            [format ['Tickets left: %1', _unit getVariable 'ENH_SPR_Tickets']]                        ] spawn BIS_fnc_EXP_camp_SITREP;                    }                    else                    {                        private _respawnEH = -1;                        if ((side player getFriend (_unit getVariable 'ENH_SPR_OriginalSide')) >= 0.6) then                        {                            _respawnEH = addMissionEventHandler                            [                                'draw3D',                                {                                    drawIcon3D ['\a3\Modules_f\data\portraitRespawn_ca.paa', [0.13, 0.54, 0.21, 0.8], ASLToAGL ((_thisArgs # 0) modelToWorldVisualWorld [0, 0, 1]), 1, 1, 0, str round ((_thisArgs # 1) - time), 2];                                },                                [_unit, _respawnTime]                            ];                        };                        sleep ENH_SPR_Delay;                        removeMissionEventHandler ['draw3D', _respawnEH];                        [str _unit, 'onEachFrame'] call BIS_fnc_removeStackedEventHandler;                    };                    _unit call ENH_fnc_SPR_respawn;                };            }";
+			expression="if (!is3DEN && _value # 0 > 0 && !isMultiplayer) then            {                ENH_SPR_Ruleset = _value param [0, 0];                ENH_SPR_Delay = _value param [1, 20];                ENH_SPR_CanDie = _value param [2, false];                ENH_SPR_RestoreLoadout = _value param [3, false];                ENH_SPR_OnRespawnCode = compileFinal (_value param [4, '']);                ENH_SPR_Positions =                [                    allMapMarkers select {'respawn_east' in toLower _x} apply {getMarkerPos _x},                    allMapMarkers select {'respawn_west' in toLower _x} apply {getMarkerPos _x},                    allMapMarkers select {'respawn_guerilla' in toLower _x} apply {getMarkerPos _x},                    allMapMarkers select {'respawn_civilian' in toLower _x} apply {getMarkerPos _x}                ];                {                    _x setVariable ['ENH_SPR_OriginalSide', side group _x];                    _x setVariable ['ENH_SPR_OriginalLoadout', getUnitLoadout _x];                    _x addEventHandler ['HandleDamage',                    {                        params ['_unit', '', '_damage', '', '', '_index'];                        if (!alive _unit || lifeState _unit isEqualTo 'INCAPACITATED') exitWith {0};                        if (_unit getVariable ['ENH_SPR_Tickets', 0] == 0) then                        {                            _unit removeEventHandler ['handleDamage', _thisEventHandler];                            _damage;                        };                        if (ENH_SPR_CanDie && _index in [1, 2] && _damage >= 1) exitWith                        {                            _unit removeEventHandler ['handleDamage', _thisEventHandler];                            1;                        };                        if (_index < 8 && (_damage min 0.95) == 0.95) then                        {                            setAccTime 1;                            _unit allowDamage false;                            _unit setCaptive true;                            _unit setUnconscious true;                            _unit setVariable ['ENH_SPR_Tickets', (_unit getVariable ['ENH_SPR_Tickets', 0]) - 1];                            if (isPlayer _unit) then {enableTeamSwitch false} else {removeSwitchableUnit _unit};                            moveOut _unit;                            _unit spawn ENH_fnc_SPR_respawnTimer;                        };                        _damage min 0.95;                    }];                } forEach (allUnits select {_x getVariable ['ENH_SPR_Tickets', 0] > 0});                                if (isNil 'ENH_fnc_SPR_respawn') then                {                    ENH_fnc_SPR_respawn = compileFinal                    {                        scriptName 'ENH_Attribute_SPR_Respawn';                        params ['_unit'];                        if (isPlayer _unit) then {enableTeamSwitch true} else {addSwitchableUnit _unit};                        if (ENH_SPR_RestoreLoadout) then {_unit setUnitLoadout (_unit getVariable 'ENH_SPR_OriginalLoadout')};                        private _sideID = (_unit getVariable 'ENH_SPR_OriginalSide') call BIS_fnc_sideID;                        private _positions = ENH_SPR_Positions select _sideID;                        if (_positions isNotEqualTo []) then                        {                            switch (ENH_SPR_Ruleset) do                            {                                case 3:                                {                                    _unit setPos (([_positions, [], {_unit distance _x}, 'ASCEND'] call BIS_fnc_sortBy) select 0);                                };                                case 2:                                {                                    _unit setPos selectRandom _positions;                                };                            };                        };                        _unit setUnconscious false;                        _unit allowDamage true;                        _unit setDamage 0;                        _unit switchMove '';                        _unit call ENH_SPR_OnRespawnCode;                        _unit spawn                        {                            sleep 8;                            _this setCaptive false;                        };                    };                                        ENH_fnc_SPR_respawnTimer = compileFinal                    {                        scriptName 'ENH_Attribute_SPR_RespawnTimer';                        params ['_unit'];                        private _respawnTime = time + ENH_SPR_Delay;                        if (isPlayer _unit) then                        {                            private _ctrlRespawnTimer = (call BIS_fnc_displayMission) ctrlCreate ['RscStructuredText',-1];                            _ctrlRespawnTimer ctrlSetPosition [0.25, 0, 0.5, 0.06];                            _ctrlRespawnTimer ctrlSetBackgroundColor [0, 0, 0, 0.1];                            _ctrlRespawnTimer ctrlCommit 0;                            ENH_SPR_OriginalVolume = [soundVolume, musicVolume, radioVolume, speechVolume, environmentVolume];                            0 cutText ['', 'BLACK OUT', 0.3];                            0.3 fadeSound 0;                            0.3 fadeMusic 0;                            0.3 fadeRadio 0;                            0.3 fadeSpeech 0;                            0.3 fadeEnvironment 0;                            showChat false;                            while {time < _respawnTime} do                            {                                _ctrlRespawnTimer ctrlSetStructuredText parseText format ['<t size=''1.25'' color=''#218a36'' align=''center''>%1</t>', [(_respawnTime - time), 'HH:MM'] call BIS_fnc_timeToString];                                sleep 0.1;                            };                            ctrlDelete _ctrlRespawnTimer;                            0 cutText ['', 'BLACK IN', 8];                            8 fadeSound (ENH_SPR_OriginalVolume # 0);                            8 fadeMusic (ENH_SPR_OriginalVolume # 1);                            8 fadeRadio (ENH_SPR_OriginalVolume # 2);                            8 fadeSpeech (ENH_SPR_OriginalVolume # 3);                            8 fadeEnvironment (ENH_SPR_OriginalVolume # 4);                            showChat true;                            [                                ['Respawned'],                                [format ['GRID: %1', mapGridPosition _unit]],                                [format ['Tickets left: %1', _unit getVariable 'ENH_SPR_Tickets']]                            ] spawn BIS_fnc_EXP_camp_SITREP;                        }                        else                        {                            private _respawnEH = -1;                            if ((side player getFriend (_unit getVariable 'ENH_SPR_OriginalSide')) >= 0.6) then                            {                                _respawnEH = addMissionEventHandler                                [                                    'draw3D',                                    {                                        drawIcon3D ['\a3\Modules_f\data\portraitRespawn_ca.paa', [0.13, 0.54, 0.21, 0.8], ASLToAGL ((_thisArgs # 0) modelToWorldVisualWorld [0, 0, 1]), 1, 1, 0, str round ((_thisArgs # 1) - time), 2];                                    },                                    [_unit, _respawnTime]                                ];                            };                            sleep ENH_SPR_Delay;                            removeMissionEventHandler ['draw3D', _respawnEH];                        };                        _unit call ENH_fnc_SPR_respawn;                    };                };            }";
 			class Value
 			{
 				class data
@@ -35914,6 +35929,7 @@ class Mission
 					title="Vehicle 1";
 					description="This vehicle is setup with Oks Vehicles, meaning it has Toolkits and MSS available inside the cargo. Tracks & Wheels are also loaded depending on the vehicle type. Thermals are also disabled and driver has a smokegenerator. 3CB Requires this to get their magazines preloaded into the vehicles";
 					id=3143;
+					atlOffset=137.97562;
 				};
 				class Item11
 				{
@@ -35926,6 +35942,7 @@ class Mission
 					title="Tent MHQ";
 					description="This is a tent MHQ, you can use this MHQ for small scale missions that you don't want to use the other scripted solutions for respawn. This tent can be moved by leaders with self-interaction, the missionSetting ""GOL_OKS_TentMHQ"" must be set to 1 to be used.";
 					id=3144;
+					atlOffset=138.24266;
 				};
 				class Item12
 				{
@@ -35938,6 +35955,7 @@ class Mission
 					title="Vehicle 1";
 					description="This vehicle is setup with Oks Vehicles, meaning it has Toolkits and MSS available inside the cargo. Tracks & Wheels are also loaded depending on the vehicle type. Thermals are also disabled and driver has a smokegenerator. 3CB Requires this to get their magazines preloaded into the vehicles";
 					id=4980;
+					atlOffset=137.76364;
 				};
 			};
 			id=2584;
@@ -35968,6 +35986,7 @@ class Mission
 							title="MHQ 1";
 							description="This is a mobile headquarters, it also doubles as a mobile service station in this template." \n "Medium";
 							id=3150;
+							atlOffset=137.83862;
 						};
 						class Item1
 						{
@@ -35978,7 +35997,6 @@ class Mission
 								angles[]={0,1.5662441,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 								health=0.89999998;
@@ -35988,7 +36006,7 @@ class Mission
 							};
 							id=4976;
 							type="B_T_LSV_01_armed_F";
-							atlOffset=0.0032234192;
+							atlOffset=137.8757;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -36199,7 +36217,6 @@ class Mission
 								angles[]={0,1.5662441,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 								health=0.89999998;
@@ -36209,7 +36226,7 @@ class Mission
 							};
 							id=4978;
 							type="B_T_LSV_01_armed_F";
-							atlOffset=0.0032234192;
+							atlOffset=137.86801;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -36422,6 +36439,7 @@ class Mission
 							title="MHQ 1";
 							description="This is a mobile headquarters, it also doubles as a mobile service station in this template." \n "Medium";
 							id=4981;
+							atlOffset=137.82214;
 						};
 						class Item4
 						{
@@ -36432,7 +36450,6 @@ class Mission
 								angles[]={0,1.5662441,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 								health=0.89999998;
@@ -36442,7 +36459,7 @@ class Mission
 							};
 							id=4982;
 							type="B_T_LSV_01_armed_F";
-							atlOffset=0.0032234192;
+							atlOffset=137.85031;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -36646,7 +36663,7 @@ class Mission
 						};
 					};
 					id=411;
-					atlOffset=0.0022163391;
+					atlOffset=137.84665;
 				};
 				class Item1
 				{
@@ -36664,7 +36681,6 @@ class Mission
 								angles[]={0,1.5728416,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 								name="Vehicle_1";
@@ -36672,6 +36688,7 @@ class Mission
 							};
 							id=4977;
 							type="B_T_LSV_01_armed_F";
+							atlOffset=138.01782;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -36859,7 +36876,6 @@ class Mission
 								angles[]={0,1.5728416,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 								name="Vehicle_2";
@@ -36867,6 +36883,7 @@ class Mission
 							};
 							id=4979;
 							type="B_T_LSV_01_armed_F";
+							atlOffset=138.00813;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -37054,7 +37071,6 @@ class Mission
 								angles[]={0,1.5728416,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 								name="Vehicle_3";
@@ -37062,6 +37078,7 @@ class Mission
 							};
 							id=4983;
 							type="B_T_LSV_01_armed_F";
+							atlOffset=137.99265;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -37242,6 +37259,7 @@ class Mission
 						};
 					};
 					id=1660;
+					atlOffset=137.99783;
 				};
 				class Item2
 				{
@@ -37259,20 +37277,22 @@ class Mission
 								angles[]={0,1.5721959,0};
 							};
 							side="Empty";
-							flags=5;
+							flags=1;
 							class Attributes
 							{
 								name="Mobile_HQ";
 							};
 							id=3202;
 							type="RuggedTerminal_01_communications_F";
+							atlOffset=138.245;
 						};
 					};
 					id=3203;
+					atlOffset=138.245;
 				};
 			};
 			id=410;
-			atlOffset=0.00043487549;
+			atlOffset=138.09464;
 		};
 		class Item2
 		{
@@ -37451,7 +37471,7 @@ class Mission
 									};
 									id=1355;
 									type="B_Soldier_SL_F";
-									atlOffset=8.9251137;
+									atlOffset=137.90347;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -37539,13 +37559,13 @@ class Mission
 							{
 							};
 							id=1354;
-							atlOffset=8.9251137;
+							atlOffset=137.90347;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -37560,7 +37580,7 @@ class Mission
 						};
 					};
 					id=406;
-					atlOffset=8.9251137;
+					atlOffset=137.90347;
 				};
 				class Item1
 				{
@@ -37597,7 +37617,7 @@ class Mission
 									};
 									id=1358;
 									type="B_Soldier_SL_F";
-									atlOffset=8.9251118;
+									atlOffset=137.77306;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -37648,7 +37668,7 @@ class Mission
 									};
 									id=3044;
 									type="B_medic_F";
-									atlOffset=8.9251127;
+									atlOffset=137.83519;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -37685,13 +37705,13 @@ class Mission
 							{
 							};
 							id=1357;
-							atlOffset=8.9251118;
+							atlOffset=137.77306;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -37731,7 +37751,7 @@ class Mission
 									};
 									id=1361;
 									type="B_Soldier_TL_F";
-									atlOffset=8.9251108;
+									atlOffset=137.64304;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -37782,7 +37802,7 @@ class Mission
 									};
 									id=1362;
 									type="B_Soldier_F";
-									atlOffset=8.9251118;
+									atlOffset=137.70142;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -37834,7 +37854,7 @@ class Mission
 									};
 									id=1363;
 									type="B_Soldier_GL_F";
-									atlOffset=8.9251118;
+									atlOffset=137.76308;
 								};
 								class Item3
 								{
@@ -37854,7 +37874,7 @@ class Mission
 									};
 									id=3052;
 									type="B_soldier_AAR_F";
-									atlOffset=8.9251127;
+									atlOffset=137.83359;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -37906,7 +37926,7 @@ class Mission
 									};
 									id=3055;
 									type="B_soldier_AR_F";
-									atlOffset=8.9251137;
+									atlOffset=137.90265;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -37943,13 +37963,13 @@ class Mission
 							{
 							};
 							id=1360;
-							atlOffset=8.9251108;
+							atlOffset=137.64304;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -37989,7 +38009,7 @@ class Mission
 									};
 									id=1367;
 									type="B_Soldier_TL_F";
-									atlOffset=8.9251099;
+									atlOffset=137.63676;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38027,7 +38047,7 @@ class Mission
 									};
 									id=1368;
 									type="B_Soldier_F";
-									atlOffset=8.9251118;
+									atlOffset=137.69725;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38079,7 +38099,7 @@ class Mission
 									};
 									id=1369;
 									type="B_Soldier_GL_F";
-									atlOffset=8.9251118;
+									atlOffset=137.75861;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38116,7 +38136,7 @@ class Mission
 									};
 									id=3053;
 									type="B_soldier_AAR_F";
-									atlOffset=8.9251127;
+									atlOffset=137.82921;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38168,7 +38188,7 @@ class Mission
 									};
 									id=3057;
 									type="B_soldier_AR_F";
-									atlOffset=8.9251137;
+									atlOffset=137.89688;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38205,13 +38225,13 @@ class Mission
 							{
 							};
 							id=1366;
-							atlOffset=8.9251099;
+							atlOffset=137.63676;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -38251,7 +38271,7 @@ class Mission
 									};
 									id=2710;
 									type="B_crew_F";
-									atlOffset=8.9251118;
+									atlOffset=137.76611;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38302,7 +38322,7 @@ class Mission
 									};
 									id=2711;
 									type="B_crew_F";
-									atlOffset=8.9251127;
+									atlOffset=137.83635;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38353,7 +38373,7 @@ class Mission
 									};
 									id=2712;
 									type="B_crew_F";
-									atlOffset=8.9251137;
+									atlOffset=137.90372;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38390,13 +38410,13 @@ class Mission
 							{
 							};
 							id=1372;
-							atlOffset=8.9251118;
+							atlOffset=137.76611;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -38411,7 +38431,7 @@ class Mission
 						};
 					};
 					id=407;
-					atlOffset=8.9251118;
+					atlOffset=137.71947;
 				};
 				class Item2
 				{
@@ -38446,7 +38466,7 @@ class Mission
 									};
 									id=1379;
 									type="B_Soldier_SL_F";
-									atlOffset=8.9249649;
+									atlOffset=138.04469;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38484,7 +38504,7 @@ class Mission
 									};
 									id=3045;
 									type="B_medic_F";
-									atlOffset=8.9249649;
+									atlOffset=138.10341;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38521,13 +38541,13 @@ class Mission
 							{
 							};
 							id=1378;
-							atlOffset=8.9249649;
+							atlOffset=138.10341;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -38616,7 +38636,7 @@ class Mission
 									};
 									id=1383;
 									type="B_Soldier_F";
-									atlOffset=8.9249649;
+									atlOffset=138.03429;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38667,7 +38687,7 @@ class Mission
 									};
 									id=1384;
 									type="B_Soldier_GL_F";
-									atlOffset=8.9249649;
+									atlOffset=138.0881;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38716,7 +38736,7 @@ class Mission
 									};
 									id=3050;
 									type="B_soldier_AAR_F";
-									atlOffset=8.9249649;
+									atlOffset=138.16187;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38767,7 +38787,7 @@ class Mission
 									};
 									id=3059;
 									type="B_soldier_AR_F";
-									atlOffset=8.9249649;
+									atlOffset=138.22064;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38810,7 +38830,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -38899,7 +38919,7 @@ class Mission
 									};
 									id=1389;
 									type="B_Soldier_F";
-									atlOffset=8.9249649;
+									atlOffset=138.03122;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38950,7 +38970,7 @@ class Mission
 									};
 									id=1390;
 									type="B_Soldier_GL_F";
-									atlOffset=8.9249649;
+									atlOffset=138.08517;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -38999,7 +39019,7 @@ class Mission
 									};
 									id=3051;
 									type="B_soldier_AAR_F";
-									atlOffset=8.9249649;
+									atlOffset=138.15865;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -39050,7 +39070,7 @@ class Mission
 									};
 									id=3061;
 									type="B_soldier_AR_F";
-									atlOffset=8.9249649;
+									atlOffset=138.21852;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -39093,7 +39113,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -39182,7 +39202,7 @@ class Mission
 									};
 									id=2714;
 									type="B_crew_F";
-									atlOffset=8.9249649;
+									atlOffset=138.02673;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -39232,7 +39252,7 @@ class Mission
 									};
 									id=2715;
 									type="B_crew_F";
-									atlOffset=8.9249649;
+									atlOffset=138.08305;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -39275,7 +39295,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -39290,7 +39310,7 @@ class Mission
 						};
 					};
 					id=408;
-					atlOffset=8.9249649;
+					atlOffset=137.98351;
 				};
 				class Item3
 				{
@@ -39325,7 +39345,7 @@ class Mission
 									};
 									id=1404;
 									type="B_Pilot_F";
-									atlOffset=8.9251118;
+									atlOffset=137.77368;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -39362,13 +39382,13 @@ class Mission
 							{
 							};
 							id=1403;
-							atlOffset=8.9251118;
+							atlOffset=137.77368;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -39406,7 +39426,7 @@ class Mission
 									};
 									id=1406;
 									type="B_Pilot_F";
-									atlOffset=8.9251127;
+									atlOffset=137.83379;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -39443,13 +39463,13 @@ class Mission
 							{
 							};
 							id=1405;
-							atlOffset=8.9251127;
+							atlOffset=137.83379;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -39487,7 +39507,7 @@ class Mission
 									};
 									id=1408;
 									type="B_Pilot_F";
-									atlOffset=8.9251137;
+									atlOffset=137.89859;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -39524,13 +39544,13 @@ class Mission
 							{
 							};
 							id=1407;
-							atlOffset=8.9251137;
+							atlOffset=137.89859;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -39611,7 +39631,7 @@ class Mission
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -39649,7 +39669,7 @@ class Mission
 									};
 									id=1412;
 									type="B_Pilot_F";
-									atlOffset=8.9249649;
+									atlOffset=138.02107;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -39686,13 +39706,13 @@ class Mission
 							{
 							};
 							id=1411;
-							atlOffset=8.9249649;
+							atlOffset=138.02107;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -39730,7 +39750,7 @@ class Mission
 									};
 									id=1414;
 									type="B_Pilot_F";
-									atlOffset=8.9249649;
+									atlOffset=138.07596;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -39767,13 +39787,13 @@ class Mission
 							{
 							};
 							id=1413;
-							atlOffset=8.9249649;
+							atlOffset=138.07596;
 							class CustomAttributes
 							{
 								class Attribute0
 								{
 									property="groupID";
-									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupID [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
+									expression="                            if (isNil 'CBA_fnc_setCallsign') then {                                _this setGroupId [_value];                            } else {                                [_this, _value] call CBA_fnc_setCallsign;                            };";
 									class Value
 									{
 										class data
@@ -39788,7 +39808,7 @@ class Mission
 						};
 					};
 					id=409;
-					atlOffset=8.9249649;
+					atlOffset=138.01892;
 				};
 				class Item4
 				{
@@ -39808,7 +39828,7 @@ class Mission
 							a=0.69999999;
 							b=0.69999999;
 							id=436;
-							atlOffset=0.0002117157;
+							atlOffset=137.95168;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -39836,13 +39856,13 @@ class Mission
 								angles[]={0,4.7123575,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 								name="flag_west_1";
 							};
 							id=2546;
 							type="Flag_Blue_F";
+							atlOffset=137.93661;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -39872,6 +39892,7 @@ class Mission
 							init="this setVariable [""GW_isRespawnPos"", ""west""];";
 							id=1860;
 							type="LocationRespawnPoint_F";
+							atlOffset=137.92503;
 						};
 						class Item3
 						{
@@ -39882,13 +39903,12 @@ class Mission
 								angles[]={0,1.5721959,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 							};
 							id=3213;
 							type="GOL_GearBox_WEST";
-							atlOffset=0.00092697144;
+							atlOffset=138.09972;
 						};
 						class Item4
 						{
@@ -39901,7 +39921,7 @@ class Mission
 							title="Gearbox";
 							description="This box allows us to pick our preset kits and attachments.";
 							id=3215;
-							atlOffset=8.9224005;
+							atlOffset=138.10521;
 						};
 						class Item5
 						{
@@ -39914,7 +39934,7 @@ class Mission
 							title="Staging Area Flag";
 							description="Used to teleport to the FARP flag, named flag_west_2 for example.";
 							id=3220;
-							atlOffset=8.9255428;
+							atlOffset=137.93768;
 						};
 						class Item6
 						{
@@ -39925,13 +39945,12 @@ class Mission
 								angles[]={0,1.5721959,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 							};
 							id=3589;
 							type="GOL_SupportBox_WEST";
-							atlOffset=0.00019454956;
+							atlOffset=137.76544;
 						};
 						class Item7
 						{
@@ -39944,11 +39963,11 @@ class Mission
 							title="Support Box";
 							description="This box allows us to pick up extra support tools for mortars and drones for example.";
 							id=3593;
-							atlOffset=8.9255409;
+							atlOffset=137.76207;
 						};
 					};
 					id=413;
-					atlOffset=8.9256945;
+					atlOffset=137.82428;
 				};
 				class Item5
 				{
@@ -39966,13 +39985,13 @@ class Mission
 								angles[]={0,0.49826458,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 								name="flag_west_2";
 							};
 							id=2572;
 							type="Flag_Blue_F";
+							atlOffset=137.69611;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -40001,7 +40020,7 @@ class Mission
 							a=0.69999999;
 							b=0.69999999;
 							id=2659;
-							atlOffset=0.00031280518;
+							atlOffset=137.6998;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -40030,7 +40049,7 @@ class Mission
 							};
 							id=2727;
 							type="ModuleRespawnVehicle_F";
-							atlOffset=8.9251842;
+							atlOffset=137.52527;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -40191,12 +40210,12 @@ class Mission
 								angles[]={0,6.2822633,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 							};
 							id=3176;
 							type="GOL_Helipad";
+							atlOffset=138.42422;
 						};
 						class Item5
 						{
@@ -40241,7 +40260,7 @@ class Mission
 							title="Resupply Station";
 							description="This station allows pilots to create any resupply box and service stations.";
 							id=2603;
-							atlOffset=8.9251842;
+							atlOffset=137.53352;
 						};
 						class Item8
 						{
@@ -40254,6 +40273,7 @@ class Mission
 							title="FARP Flag";
 							description="Used to teleport to the staging area flag, named flag_west_1 for example.";
 							id=3217;
+							atlOffset=137.70206;
 						};
 						class Item9
 						{
@@ -40264,13 +40284,12 @@ class Mission
 								angles[]={0,1.5675006,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 							};
 							id=3305;
 							type="GOL_ResupplyStation_WEST_Small";
-							atlOffset=0.0018901825;
+							atlOffset=137.51971;
 						};
 						class Item10
 						{
@@ -40282,7 +40301,7 @@ class Mission
 							};
 							id=3301;
 							type="ModuleRespawnVehicle_F";
-							atlOffset=5.9973316;
+							atlOffset=137.62085;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -40427,7 +40446,6 @@ class Mission
 								angles[]={0,3.1415927,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 								name="helicopter_1";
@@ -40436,7 +40454,7 @@ class Mission
 							};
 							id=4631;
 							type="GOL_MELB_AH6M";
-							atlOffset=0.0024909973;
+							atlOffset=136.17609;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -40477,14 +40495,13 @@ class Mission
 								angles[]={0,1.5577761,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 								name="Jet_1";
 							};
 							id=4632;
 							type="UK3CB_B_Osprey_IDWS_HMG_USMC_WD";
-							atlOffset=0.0049133301;
+							atlOffset=136.73354;
 						};
 						class Item13
 						{
@@ -40492,16 +40509,16 @@ class Mission
 							class PositionInfo
 							{
 								position[]={9947.4639,21.311108,86.021332};
-								angles[]={0,3.1826551,-0};
+								angles[]={0,3.1826551,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 								name="Jet_2";
 							};
 							id=4985;
 							type="UK3CB_B_Osprey_VIV_Transport_USMC_WD";
+							atlOffset=138.35085;
 						};
 						class Item14
 						{
@@ -40512,7 +40529,6 @@ class Mission
 								angles[]={0,1.5721927,0};
 							};
 							side="Empty";
-							flags=4;
 							class Attributes
 							{
 								name="helicopter_3";
@@ -40521,7 +40537,7 @@ class Mission
 							};
 							id=4987;
 							type="I_Heli_Transport_02_F";
-							atlOffset=0.00022315979;
+							atlOffset=138.13309;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -40592,11 +40608,11 @@ class Mission
 						};
 					};
 					id=2721;
-					atlOffset=0.0059738159;
+					atlOffset=137.89101;
 				};
 			};
 			id=403;
-			atlOffset=0.0029277802;
+			atlOffset=137.89232;
 		};
 		class Item3
 		{
@@ -40710,10 +40726,9 @@ class Mission
 			class PositionInfo
 			{
 				position[]={10121.047,19.409809,96.188713};
-				angles[]={0,6.2662034,-0};
+				angles[]={0,6.2662034,0};
 			};
 			side="Empty";
-			flags=4;
 			class Attributes
 			{
 				name="helicopter_2";
@@ -40723,6 +40738,7 @@ class Mission
 			};
 			id=4611;
 			type="GOL_MELB_AH6M";
+			atlOffset=138.06056;
 			class CustomAttributes
 			{
 				class Attribute0
@@ -40856,7 +40872,7 @@ class Mission
 			};
 			id=4628;
 			type="I_Heli_light_03_dynamicLoadout_F";
-			atlOffset=138.0618;
+			atlOffset=138.06178;
 			class CustomAttributes
 			{
 				class Attribute0
@@ -40921,7 +40937,6 @@ class Mission
 				angles[]={0,6.2517095,0};
 			};
 			side="Empty";
-			flags=4;
 			class Attributes
 			{
 				name="helicopter_16";
@@ -40930,6 +40945,7 @@ class Mission
 			};
 			id=4629;
 			type="I_Heli_light_03_dynamicLoadout_F";
+			atlOffset=138.12898;
 			class CustomAttributes
 			{
 				class Attribute0
@@ -40994,7 +41010,6 @@ class Mission
 				angles[]={0,0.033671267,0};
 			};
 			side="Empty";
-			flags=4;
 			class Attributes
 			{
 				name="helicopter_17";
@@ -41003,6 +41018,7 @@ class Mission
 			};
 			id=4630;
 			type="I_Heli_light_03_dynamicLoadout_F";
+			atlOffset=138.15335;
 			class CustomAttributes
 			{
 				class Attribute0
@@ -41318,7 +41334,7 @@ class Mission
 					a=0.69999999;
 					b=0.69999999;
 					id=4652;
-					atlOffset=97.681404;
+					atlOffset=97.681396;
 				};
 				class Item17
 				{
@@ -41367,7 +41383,7 @@ class Mission
 				class Item21
 				{
 					dataType="Marker";
-					position[]={8514.4063,433.4595,8371.0527};
+					position[]={8514.4062,433.4595,8371.0527};
 					name="marker_5";
 					type="b_mech_inf";
 					a=0.69999999;
@@ -41584,7 +41600,7 @@ class Mission
 					a=0.69999999;
 					b=0.69999999;
 					id=4677;
-					atlOffset=97.681404;
+					atlOffset=97.681396;
 				};
 				class Item38
 				{
@@ -41926,7 +41942,7 @@ class Mission
 							fillName="SolidFull";
 							a=50;
 							b=510.69733;
-							angle=100.53933;
+							angle=100.53932;
 							id=4710;
 							atlOffset=82.255707;
 						};
@@ -42016,7 +42032,7 @@ class Mission
 							fillName="SolidFull";
 							a=50;
 							b=501.1618;
-							angle=99.49604;
+							angle=99.496033;
 							id=4717;
 							atlOffset=119.83264;
 						};
@@ -42061,7 +42077,7 @@ class Mission
 							fillName="SolidFull";
 							a=50;
 							b=240.54869;
-							angle=84.522652;
+							angle=84.522644;
 							id=4720;
 							atlOffset=144.17953;
 						};
@@ -42361,7 +42377,7 @@ class Mission
 							fillName="SolidFull";
 							a=50;
 							b=232.79019;
-							angle=121.13498;
+							angle=121.13497;
 							id=4751;
 							atlOffset=95.654297;
 						};
@@ -42370,7 +42386,7 @@ class Mission
 							dataType="Layer";
 							name="Reinforce";
 							id=4753;
-							atlOffset=37.881317;
+							atlOffset=51.599998;
 						};
 						class Item40
 						{
@@ -42428,7 +42444,7 @@ class Mission
 							fillName="SolidFull";
 							a=50;
 							b=232.79019;
-							angle=92.00071;
+							angle=92.000702;
 							id=4961;
 							atlOffset=4.265686;
 						};
@@ -42443,13 +42459,13 @@ class Mission
 							fillName="SolidFull";
 							a=50;
 							b=262.69339;
-							angle=83.853416;
+							angle=83.853409;
 							id=4962;
 							atlOffset=-0.14556885;
 						};
 					};
 					id=4697;
-					atlOffset=28.704529;
+					atlOffset=13.293701;
 				};
 				class Item56
 				{
@@ -42496,7 +42512,7 @@ class Mission
 					a=0.80000001;
 					b=0.80000001;
 					id=4797;
-					atlOffset=215.41139;
+					atlOffset=215.41141;
 				};
 				class Item60
 				{
@@ -42730,7 +42746,7 @@ class Mission
 							a=0.5;
 							b=0.5;
 							id=4838;
-							atlOffset=97.602913;
+							atlOffset=97.602905;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -42884,7 +42900,7 @@ class Mission
 							a=0.5;
 							b=0.5;
 							id=4850;
-							atlOffset=98.601234;
+							atlOffset=98.601227;
 						};
 						class Item26
 						{
@@ -43354,7 +43370,7 @@ class Mission
 							name="marker_230";
 							type="group_2";
 							id=4881;
-							atlOffset=97.681404;
+							atlOffset=97.681396;
 						};
 						class Item57
 						{
@@ -44693,7 +44709,7 @@ class Mission
 				};
 			};
 			id=4633;
-			atlOffset=1141.699;
+			atlOffset=1141.6947;
 		};
 		class Item19
 		{
@@ -44701,10 +44717,9 @@ class Mission
 			class PositionInfo
 			{
 				position[]={10095.682,21.097652,94.414917};
-				angles[]={0,1.6107174,-0};
+				angles[]={0,1.6107174,0};
 			};
 			side="Empty";
-			flags=4;
 			class Attributes
 			{
 				name="helicopter_13";
@@ -44713,6 +44728,7 @@ class Mission
 			};
 			id=4986;
 			type="I_Heli_Transport_02_F";
+			atlOffset=138.1561;
 			class CustomAttributes
 			{
 				class Attribute0

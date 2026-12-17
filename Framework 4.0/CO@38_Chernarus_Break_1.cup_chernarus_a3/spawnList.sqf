@@ -341,7 +341,7 @@ switch (_case) do {
 		// Reinforce Stary Sobor
 		["Secure1","SUCCEEDED"] call BIS_fnc_taskSetState;
 		"reinforceMarker_1" setMarkerAlpha 1; "enemy_1" setMarkerAlpha 0; "enemy_1_1" setMarkerAlpha 0;  
-		[reinforce_1,reinforce_2,reinforce_3,west,[2,["UK3CB_B_BTR40_M2_CDF","UK3CB_B_BTR40_M2_CDF"],60,50],[true,2],[],false,false,["defend"],false] spawn OKS_fnc_Convoy_Spawn;
+		[reinforce_1,reinforce_2,reinforce_3,west,[2,["UK3CB_B_BTR40_M2_CDF","UK3CB_B_BTR40_M2_CDF"],60,50],[true,2],[],false,false,["defend"],"convoystop"] spawn OKS_fnc_Convoy_Spawn;
 		//[reinforce_1,reinforce_2,reinforce_3,west,[2,["rhsgref_BRDM2_b"], 15, 30],[true,5], false, "Reinforced1"] spawn OKS_fnc_Convoy_Reinforce;
 		["Battalion HQ","side","1-1 be advised, we are inbound from the north-west to garrison the village of Stary Sobor, get clear of the MSR. 2-Actual out.","2nd Platoon"] remoteExec ["OKS_fnc_Chat",0];
 	
@@ -361,7 +361,7 @@ switch (_case) do {
 
 		// Reinforce Vyshnoye
 		"reinforceMarker_2" setMarkerAlpha 1; "enemy_2" setMarkerAlpha 0; "enemy_2_1" setMarkerAlpha 0;
-		[reinforce_4,reinforce_5,reinforce_6,west,[2,["UK3CB_B_BTR40_M2_CDF","UK3CB_B_BTR40_M2_CDF"],60,50],[true,3],[],false,false,["defend"],false] spawn OKS_fnc_Convoy_Spawn;
+		[reinforce_4,reinforce_5,reinforce_6,west,[2,["UK3CB_B_BTR40_M2_CDF","UK3CB_B_BTR40_M2_CDF"],60,50],[true,3],[],false,false,["defend"],"convoystop"] spawn OKS_fnc_Convoy_Spawn;
 
 		//[reinforce_4,reinforce_5,reinforce_6,west,[2,["rhsgref_BRDM2_b"], 15, 30],[true,5], false, "Reinforced2"] spawn OKS_fnc_Convoy_Reinforce;
 
@@ -372,7 +372,7 @@ switch (_case) do {
 
 		// Reinforce Mogilevka
 		"reinforceMarker_3" setMarkerAlpha 1; "enemy_3" setMarkerAlpha 0; "enemy_3_1" setMarkerAlpha 0;
-		[reinforce_7,reinforce_8,reinforce_9,west,[2,["UK3CB_B_BTR40_M2_CDF","UK3CB_B_BTR40_M2_CDF"],60,50],[true,4],[],false,false,["defend"],false] spawn OKS_fnc_Convoy_Spawn;
+		[reinforce_7,reinforce_8,reinforce_9,west,[2,["UK3CB_B_BTR40_M2_CDF","UK3CB_B_BTR40_M2_CDF"],60,50],[true,4],[],false,false,["defend"],"convoystop"] spawn OKS_fnc_Convoy_Spawn;
 
 		//[reinforce_7,reinforce_8,reinforce_9,west,[2,["rhsgref_BRDM2_b"], 15, 25],[true,5], false, "Reinforced3"] spawn OKS_fnc_Convoy_Reinforce;
 
@@ -383,7 +383,7 @@ switch (_case) do {
 
 		// Reinforce Pusta
 		["Secure4","SUCCEEDED"] call BIS_fnc_taskSetState;
-		[reinforce_10,reinforce_11,reinforce_12,west,[2,["UK3CB_B_BTR40_M2_CDF","UK3CB_B_BTR40_M2_CDF"],60,50],[true,6],[],false,false,["defend"],false] spawn OKS_fnc_Convoy_Spawn;
+		[reinforce_10,reinforce_11,reinforce_12,west,[2,["UK3CB_B_BTR40_M2_CDF","UK3CB_B_BTR40_M2_CDF"],60,50],[true,6],[],false,false,["defend"],"convoystop"] spawn OKS_fnc_Convoy_Spawn;
 		
 		//[reinforce_10,reinforce_11,reinforce_12,west,[2,["rhsgref_BRDM2_b"], 15, 25],[true,5], false, "Reinforced4","small",true,false] spawn OKS_fnc_Convoy_Reinforce;
 
