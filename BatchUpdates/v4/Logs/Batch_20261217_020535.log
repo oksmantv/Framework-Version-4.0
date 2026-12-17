@@ -1,0 +1,38 @@
+﻿[2026-12-17 02:05:37] ====================================================================
+[2026-12-17 02:05:37]  GOL Framework 4 - Batch mission update
+[2026-12-17 02:05:37] ====================================================================
+[2026-12-17 02:05:37] Folder       : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates
+[2026-12-17 02:05:37] Template     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\GOL_FRAMEWORK_2021\GOL_Framework_2021.VR  (Framework 4.0.0.151226) (saved setting)
+[2026-12-17 02:05:37] Backup       : none (skipped by user)
+[2026-12-17 02:05:37] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\Logs\Batch_20261217_020535.log
+[2026-12-17 02:05:37] 
+[2026-12-17 02:05:37] Missions ([x] = will be updated):
+[2026-12-17 02:05:37]    1. [x] CO@38_Operation_Null_Zone.islapera            Migrate (FW3)
+[2026-12-17 02:05:37]    2. [x] CO@38_Operation_Pathfinder.vt7                Migrate (FW3)
+[2026-12-17 02:05:37]    3. [x] CO@38_Operation_Petrakivskyi.swu_public_novogorsk_map Migrate (FW3)
+[2026-12-17 02:05:37]    4. [x] CO@38_Operation_Rapier.Malden                 Migrate (FW3)
+[2026-12-17 02:05:37]    5. [x] CO@38_Operation_Safari.tem_Kujari             Migrate (FW3)
+[2026-12-17 02:05:38] 
+[2026-12-17 02:05:38] ######## Mission 1/5: CO@38_Operation_Null_Zone.islapera ########
+[2026-12-17 02:05:46] 
+[2026-12-17 02:05:46] ######## Mission 2/5: CO@38_Operation_Pathfinder.vt7 ########
+[2026-12-17 02:05:51] 
+[2026-12-17 02:05:51] ######## Mission 3/5: CO@38_Operation_Petrakivskyi.swu_public_novogorsk_map ########
+[2026-12-17 02:06:05] 
+[2026-12-17 02:06:05] ######## Mission 4/5: CO@38_Operation_Rapier.Malden ########
+[2026-12-17 02:06:12] 
+[2026-12-17 02:06:12] ######## Mission 5/5: CO@38_Operation_Safari.tem_Kujari ########
+[2026-12-17 02:06:18] 
+[2026-12-17 02:06:18] === Batch summary ===
+[2026-12-17 02:06:18] Mission                                               Mode          Errors Warnings Status Log                                                                             
+[2026-12-17 02:06:18] -------                                               ----          ------ -------- ------ ---                                                                             
+[2026-12-17 02:06:18] CO@38_Operation_Null_Zone.islapera                    Migrate (FW3)      0        0 ok     Update_20261217_020535_CO@38_Operation_Null_Zone.islapera.log                   
+[2026-12-17 02:06:18] CO@38_Operation_Pathfinder.vt7                        Migrate (FW3)      0        0 ok     Update_20261217_020535_CO@38_Operation_Pathfinder.vt7.log                       
+[2026-12-17 02:06:18] CO@38_Operation_Petrakivskyi.swu_public_novogorsk_map Migrate (FW3)      0        0 ok     Update_20261217_020535_CO@38_Operation_Petrakivskyi.swu_public_novogorsk_map.log
+[2026-12-17 02:06:18] CO@38_Operation_Rapier.Malden                         Migrate (FW3)      0        0 ok     Update_20261217_020535_CO@38_Operation_Rapier.Malden.log                        
+[2026-12-17 02:06:18] CO@38_Operation_Safari.tem_Kujari                     Migrate (FW3)      0        0 ok     Update_20261217_020535_CO@38_Operation_Safari.tem_Kujari.log                    
+[2026-12-17 02:06:18] Missions     : 5 updated, 0 with errors, 0 skipped
+[2026-12-17 02:06:18] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\Logs\Batch_20261217_020535.log
+[2026-12-17 02:06:18] CSV (Excel)  : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\Logs\Batch_20261217_020535.csv
+[2026-12-17 02:06:18] 
+[2026-12-17 02:06:18] Next: open each updated mission in 3DEN and save once (after a FW3 migration also run Configure Mission).
