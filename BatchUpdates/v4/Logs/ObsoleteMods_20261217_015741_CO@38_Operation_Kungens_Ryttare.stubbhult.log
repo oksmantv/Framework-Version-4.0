@@ -1,0 +1,44 @@
+﻿[2026-12-17 01:58:10] =====================================================================
+[2026-12-17 01:58:10]  GOL Framework - Obsolete mod cleanup
+[2026-12-17 01:58:10] =====================================================================
+[2026-12-17 01:58:10] Removed mods : LHA, Milsim Structures, RHICC, USAF Mod - Fighters, FPV Drone Crocus Enhanced,
+[2026-12-17 01:58:10]                AI Paths, Chemlight Weight Reduction, Munitions Armoury (AltMun_ / _AltMun), Drongo's APS,
+[2026-12-17 01:58:10]                JSRS 2025, Blastcore VEP
+[2026-12-17 01:58:10] Data set     : ObsoleteClassnames.psd1 (24 replacements, 23 delete classes + 6 prefixes + 1 suffixes, 34 addons + 1 prefixes + 1 suffixes)
+[2026-12-17 01:58:10] Started      : 2026-12-17 01:58:10
+[2026-12-17 01:58:10] 
+[2026-12-17 01:58:10] Target       : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\CO@38_Operation_Kungens_Ryttare.stubbhult
+[2026-12-17 01:58:10] Missions     : 1 found
+[2026-12-17 01:58:10]   - CO@38_Operation_Kungens_Ryttare.stubbhult
+[2026-12-17 01:58:10] 
+[2026-12-17 01:58:10] Mode         : APPLY (changed files are backed up first)
+[2026-12-17 01:58:10] Log file     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\Logs\ObsoleteMods_20261217_015741_CO@38_Operation_Kungens_Ryttare.stubbhult.log
+[2026-12-17 01:58:10] 
+[2026-12-17 01:58:10] Legend: REPLACE      placed object swapped to its vanilla equivalent
+[2026-12-17 01:58:10]         DELETE       placed object removed (no vanilla equivalent)
+[2026-12-17 01:58:10]         UNLINK       sync / crew link to a deleted object removed
+[2026-12-17 01:58:10]         ADDON        mod dependency removed from mission.sqm
+[2026-12-17 01:58:10]         TEXT-REPLACE classname replaced inside text (inventory, init, scripts)
+[2026-12-17 01:58:10]         LIST-DELETE  entry removed from a script array (e.g. spawnList.sqf)
+[2026-12-17 01:58:10]         MANUAL       obsolete reference left in place - check it by hand
+[2026-12-17 01:58:10]         SAVED        file written (original kept in Backups)
+[2026-12-17 01:58:10] 
+[2026-12-17 01:58:10] === [1/1] CO@38_Operation_Kungens_Ryttare.stubbhult ===
+[2026-12-17 01:58:10]     C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\CO@38_Operation_Kungens_Ryttare.stubbhult
+[2026-12-17 01:58:11]   No obsolete content found - nothing to do.
+[2026-12-17 01:58:11] 
+[2026-12-17 01:58:11] === Summary per mission ===
+[2026-12-17 01:58:11] Mission                                   Replaced Deleted Links Addons TextEdits Manual Status
+[2026-12-17 01:58:11] -------                                   -------- ------- ----- ------ --------- ------ ------
+[2026-12-17 01:58:11] CO@38_Operation_Kungens_Ryttare.stubbhult        0       0     0      0         0      0 clean 
+[2026-12-17 01:58:11] === Totals ===
+[2026-12-17 01:58:11] Missions scanned       : 1
+[2026-12-17 01:58:11] Objects replaced       : 0
+[2026-12-17 01:58:11] Objects deleted        : 0
+[2026-12-17 01:58:11] Links removed          : 0
+[2026-12-17 01:58:11] Addon deps removed     : 0
+[2026-12-17 01:58:11] Text / script edits    : 0
+[2026-12-17 01:58:11] Files changed          : 0
+[2026-12-17 01:58:11] Manual checks          : 0 line(s)
+[2026-12-17 01:58:11] Log                    : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-3.0\BatchUpdates\v4\Logs\ObsoleteMods_20261217_015741_CO@38_Operation_Kungens_Ryttare.stubbhult.log
+[2026-12-17 01:58:11] 
