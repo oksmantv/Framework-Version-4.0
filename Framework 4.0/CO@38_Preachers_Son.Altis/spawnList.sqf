@@ -68,18 +68,18 @@ switch (_case) do {
 	case 2: {
 
 		_Vehicles = [
-			"UK3CB_CSAT_B_O_BRDM2", "UK3CB_CSAT_B_O_Tigr_FFV", "UK3CB_CSAT_B_O_GAZ_Vodnik_PKT", 
-			"UK3CB_CSAT_B_O_GAZ_Vodnik", "UK3CB_CSAT_B_O_Kamaz_Covered", "UK3CB_CSAT_B_O_Kamaz_Open", 
-			"UK3CB_CSAT_B_O_Gaz66_Covered", "UK3CB_CSAT_B_O_Gaz66_Open", "UK3CB_CSAT_B_O_Ural_Open", 
-			"UK3CB_CSAT_B_O_UAZ_Closed", "UK3CB_CSAT_B_O_UAZ_Open", "UK3CB_CSAT_B_O_Typhoon_transport", 
-			"UK3CB_CSAT_B_O_Typhoon_transport_covered", "UK3CB_CSAT_B_O_LSV_02", "UK3CB_CSAT_B_O_Offroad_HMG",
-			 "UK3CB_CSAT_B_O_Offroad_Unarmed", "UK3CB_CSAT_B_O_Offroad_Comms", "UK3CB_CSAT_B_O_Offroad_Covered"
+			["UK3CB_CSAT_B_O_BRDM2", "UK3CB_CSAT_B_O_Tigr_FFV", "UK3CB_CSAT_B_O_GAZ_Vodnik_PKT"], 
+			["UK3CB_CSAT_B_O_GAZ_Vodnik", "UK3CB_CSAT_B_O_Kamaz_Covered", "UK3CB_CSAT_B_O_Kamaz_Open"], 
+			["UK3CB_CSAT_B_O_Gaz66_Covered", "UK3CB_CSAT_B_O_Gaz66_Open", "UK3CB_CSAT_B_O_Ural_Open"], 
+			["UK3CB_CSAT_B_O_UAZ_Closed", "UK3CB_CSAT_B_O_UAZ_Open", "UK3CB_CSAT_B_O_Typhoon_transport"], 
+			["UK3CB_CSAT_B_O_Typhoon_transport_covered", "UK3CB_CSAT_B_O_LSV_02", "UK3CB_CSAT_B_O_Offroad_HMG"],
+			["UK3CB_CSAT_B_O_Offroad_Unarmed", "UK3CB_CSAT_B_O_Offroad_Comms", "UK3CB_CSAT_B_O_Offroad_Covered"]
 		];
 
-		[spawn_1, spawn_1, NEKY_Hunt_Trigger_1, 4,300,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
-		[spawn_2, spawn_2, NEKY_Hunt_Trigger_1, 4,300,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
-		[spawn_3, spawn_3, NEKY_Hunt_Trigger_1, 4,600,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
-		[spawn_4, spawn_4, NEKY_Hunt_Trigger_1, 4,600,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
+		[spawn_1, spawn_1, NEKY_Hunt_Trigger_1, 8,900,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
+		[spawn_2, spawn_2, NEKY_Hunt_Trigger_1, 8,900,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
+		[spawn_3, spawn_3, NEKY_Hunt_Trigger_1, 8,900,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
+		[spawn_4, spawn_4, NEKY_Hunt_Trigger_1, 8,900,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
 		[heli_1, heli_1, NEKY_Hunt_Trigger_1,EAST,"O_Heli_Transport_04_bench_F","Unload",[2,1]] spawn OKS_fnc_Airbase;
 	};
 
@@ -130,19 +130,19 @@ switch (_case) do {
 	case 4: {
 
 		_Vehicles = [
-			"UK3CB_CSAT_B_O_BRDM2", "UK3CB_CSAT_B_O_Tigr_FFV", "UK3CB_CSAT_B_O_GAZ_Vodnik_PKT", 
-			"UK3CB_CSAT_B_O_GAZ_Vodnik", "UK3CB_CSAT_B_O_Kamaz_Covered", "UK3CB_CSAT_B_O_Kamaz_Open", 
-			"UK3CB_CSAT_B_O_Gaz66_Covered", "UK3CB_CSAT_B_O_Gaz66_Open", "UK3CB_CSAT_B_O_Ural_Open", 
-			"UK3CB_CSAT_B_O_UAZ_Closed", "UK3CB_CSAT_B_O_UAZ_Open", "UK3CB_CSAT_B_O_Typhoon_transport", 
-			"UK3CB_CSAT_B_O_Typhoon_transport_covered", "UK3CB_CSAT_B_O_LSV_02", "UK3CB_CSAT_B_O_Offroad_HMG",
-			 "UK3CB_CSAT_B_O_Offroad_Unarmed", "UK3CB_CSAT_B_O_Offroad_Comms", "UK3CB_CSAT_B_O_Offroad_Covered"
+			["UK3CB_CSAT_B_O_BRDM2", "UK3CB_CSAT_B_O_Tigr_FFV", "UK3CB_CSAT_B_O_GAZ_Vodnik_PKT"], 
+			["UK3CB_CSAT_B_O_GAZ_Vodnik", "UK3CB_CSAT_B_O_Kamaz_Covered", "UK3CB_CSAT_B_O_Kamaz_Open"], 
+			["UK3CB_CSAT_B_O_Offroad_HMG", "UK3CB_CSAT_B_O_Gaz66_Open", "UK3CB_CSAT_B_O_Ural_Open"], 
+			["UK3CB_CSAT_B_O_Offroad_HMG", "UK3CB_CSAT_B_O_UAZ_Open", "UK3CB_CSAT_B_O_Typhoon_transport"], 
+			["UK3CB_CSAT_B_O_Offroad_HMG", "UK3CB_CSAT_B_O_LSV_02", "UK3CB_CSAT_B_O_Offroad_HMG"],
+			["UK3CB_CSAT_B_O_Offroad_HMG", "UK3CB_CSAT_B_O_Offroad_Comms", "UK3CB_CSAT_B_O_Offroad_Covered"]
 		];
 
-		[spawn_5, spawn_5, NEKY_Hunt_Trigger_2, 4,300,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
-		[spawn_6, spawn_6, NEKY_Hunt_Trigger_2, 4,300,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
-		[spawn_7, spawn_7, NEKY_Hunt_Trigger_2, 4,600,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
-		[spawn_8, spawn_8, NEKY_Hunt_Trigger_2, 4,600,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
-		[spawn_9, spawn_9, NEKY_Hunt_Trigger_2, 4,600,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
+		[spawn_5, spawn_5, NEKY_Hunt_Trigger_2, 4,900,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
+		[spawn_6, spawn_6, NEKY_Hunt_Trigger_2, 4,900,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
+		[spawn_7, spawn_7, NEKY_Hunt_Trigger_2, 4,900,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
+		[spawn_8, spawn_8, NEKY_Hunt_Trigger_2, 4,900,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
+		[spawn_9, spawn_9, NEKY_Hunt_Trigger_2, 4,900,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
 		[heli_2, heli_2, NEKY_Hunt_Trigger_2,EAST,"O_Heli_Transport_04_bench_F","Unload",[2,1]] spawn OKS_fnc_Airbase;
 
 	};
@@ -156,16 +156,16 @@ switch (_case) do {
 	case 6: {
 
 		_Vehicles = [
-			"UK3CB_CSAT_B_O_BRDM2", "UK3CB_CSAT_B_O_Tigr_FFV", "UK3CB_CSAT_B_O_GAZ_Vodnik_PKT", 
-			"UK3CB_CSAT_B_O_GAZ_Vodnik", "UK3CB_CSAT_B_O_Kamaz_Covered", "UK3CB_CSAT_B_O_Kamaz_Open", 
-			"UK3CB_CSAT_B_O_Gaz66_Covered", "UK3CB_CSAT_B_O_Gaz66_Open", "UK3CB_CSAT_B_O_Ural_Open", 
-			"UK3CB_CSAT_B_O_UAZ_Closed", "UK3CB_CSAT_B_O_UAZ_Open", "UK3CB_CSAT_B_O_Typhoon_transport", 
-			"UK3CB_CSAT_B_O_Typhoon_transport_covered", "UK3CB_CSAT_B_O_LSV_02", "UK3CB_CSAT_B_O_Offroad_HMG",
-			 "UK3CB_CSAT_B_O_Offroad_Unarmed", "UK3CB_CSAT_B_O_Offroad_Comms", "UK3CB_CSAT_B_O_Offroad_Covered"
+			["UK3CB_CSAT_B_O_BRDM2", "UK3CB_CSAT_B_O_Tigr_FFV", "UK3CB_CSAT_B_O_GAZ_Vodnik_PKT"], 
+			["UK3CB_CSAT_B_O_GAZ_Vodnik", "UK3CB_CSAT_B_O_Kamaz_Covered", "UK3CB_CSAT_B_O_Kamaz_Open"], 
+			["UK3CB_CSAT_B_O_Offroad_HMG", "UK3CB_CSAT_B_O_Gaz66_Open", "UK3CB_CSAT_B_O_Ural_Open"], 
+			["UK3CB_CSAT_B_O_Offroad_HMG", "UK3CB_CSAT_B_O_UAZ_Open", "UK3CB_CSAT_B_O_Typhoon_transport"], 
+			["UK3CB_CSAT_B_O_Offroad_HMG", "UK3CB_CSAT_B_O_LSV_02", "UK3CB_CSAT_B_O_Offroad_HMG"],
+			["UK3CB_CSAT_B_O_Offroad_HMG", "UK3CB_CSAT_B_O_Offroad_Comms", "UK3CB_CSAT_B_O_Offroad_Covered"]
 		];
 
-		[spawn_10, spawn_10, NEKY_Hunt_Trigger_3, 4,300,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
-		[spawn_11, spawn_11, NEKY_Hunt_Trigger_3, 4,300,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
+		[spawn_10, spawn_10, NEKY_Hunt_Trigger_3, 4,600,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
+		[spawn_11, spawn_11, NEKY_Hunt_Trigger_3, 4,600,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
 		[spawn_12, spawn_12, NEKY_Hunt_Trigger_3, 4,600,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
 		[spawn_13, spawn_13, NEKY_Hunt_Trigger_3, 4,600,east,_Vehicles,100] spawn OKS_fnc_Huntbase;	
 		[heli_3, heli_3, NEKY_Hunt_Trigger_3,EAST,"O_Heli_Transport_04_bench_F","Unload",[2,1]] spawn OKS_fnc_Airbase;	
