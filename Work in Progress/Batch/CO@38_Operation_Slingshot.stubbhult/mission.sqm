@@ -72,9 +72,7 @@ addons[]=
 	"A3_Modules_F_Multiplayer",
 	"rhsusf_c_melb",
 	"Vsqz_melber",
-	"USAF_F35A_C",
 	"A3_Air_F_Heli_Heli_Transport_03",
-	"GatlingSoundOverhaul_Helo",
 	"rhsusf_vehicles",
 	"A3_Props_F_Decade_Objectives",
 	"UK3CB_Factions_GAF_B",
@@ -92,7 +90,7 @@ class AddonsMetaData
 {
 	class List
 	{
-		items=43;
+		items=42;
 		class Item0
 		{
 			className="A3_Characters_F";
@@ -289,90 +287,83 @@ class AddonsMetaData
 		};
 		class Item29
 		{
-			className="USAF_F35A_C";
-			name="USAF_F35A_C";
-			author="USAF Mod Team";
-			url="https://gitlab.com/usaf-a3/usaf-mod";
-		};
-		class Item30
-		{
 			className="A3_Air_F_Heli";
 			name="Arma 3 Helicopters - Aircraft";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item31
+		class Item30
 		{
 			className="rhsusf_vehicles";
 			name="rhsusf_vehicles";
 		};
-		class Item32
+		class Item31
 		{
 			className="A3_Props_F_Decade_Objectives";
 			name="A3_Props_F_Decade_Objectives";
 		};
-		class Item33
+		class Item32
 		{
 			className="UK3CB_Factions_GAF";
 			name="3CB Factions - GAF";
 			author="3 Commando Brigade";
 			url="www.3commandobrigade.com";
 		};
-		class Item34
+		class Item33
 		{
 			className="A3_Structures_F_Exp";
 			name="Arma 3 Apex - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item35
+		class Item34
 		{
 			className="rhsusf_c_troops";
 			name="RHSUSF Infantry & Equipment";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item36
+		class Item35
 		{
 			className="ace_compat_rhs_usf3";
 			name="ACE3 - RHS USAF Compatibility";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item37
+		class Item36
 		{
 			className="UK3CB_Factions_Vehicles_Osprey";
 			name="UK3CB_Factions_Vehicles_Osprey";
 		};
-		class Item38
+		class Item37
 		{
 			className="UK3CB_Factions_CW_SOV";
 			name="3CB Factions - CW_SOV";
 			author="3 Commando Brigade";
 			url="www.3commandobrigade.com";
 		};
-		class Item39
+		class Item38
 		{
 			className="A3_Ui_F_Enoch";
 			name="Arma 3 Enoch - User Interface";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item40
+		class Item39
 		{
 			className="rhs_c_heavyweapons";
 			name="Heavy weapons pack";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item41
+		class Item40
 		{
 			className="rhs_c_a2port_armor";
 			name="A2 ported armor";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item42
+		class Item41
 		{
 			className="USP_Markers";
 			name="USP_Markers";
@@ -440,7 +431,7 @@ class CustomAttributes
 				class data
 				{
 					singleType="BOOL";
-					value=1;
+					value=0;
 				};
 			};
 		};
@@ -17100,7 +17091,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="USA-W";
+														value="CUSTOM-W";
 													};
 												};
 												class Item1
@@ -17127,7 +17118,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="RUSSIAN-W";
+														value="CUSTOM-E";
 													};
 												};
 												class Item1
@@ -17154,7 +17145,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="AAF-W";
+														value="CUSTOM-I";
 													};
 												};
 												class Item1
@@ -35833,7 +35824,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 2";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="call{null = [2] spawn GW_Fnc_spawnList;}";
 								sizeA=667.21698;
 								sizeB=799.16199;
@@ -35854,7 +35845,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 3";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="call{null = [3] spawn GW_Fnc_spawnList;}";
 								sizeA=684.74902;
 								sizeB=1032.25;
@@ -35875,7 +35866,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 1";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="null = [1] spawn GW_Fnc_spawnList;";
 								sizeA=641.65399;
 								sizeB=634.24597;
@@ -35896,7 +35887,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 5";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="call{null = [5] spawn GW_Fnc_spawnList;}";
 								sizeA=53.219002;
 								sizeB=96.741997;
@@ -35917,7 +35908,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 6";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="call{null = [6] spawn GW_Fnc_spawnList;}";
 								sizeA=87.196999;
 								sizeB=105.01;
@@ -35938,7 +35929,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 4";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="call{null = [4] spawn GW_Fnc_spawnList;}";
 								sizeA=1145.369;
 								sizeB=1246.26;
@@ -35960,7 +35951,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 7";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="call{null = [7] spawn GW_Fnc_spawnList;}";
 								sizeA=87.196999;
 								sizeB=105.01;
@@ -35981,7 +35972,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 8";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="call{null = [8] spawn GW_Fnc_spawnList;}";
 								sizeA=87.196999;
 								sizeB=137.783;
@@ -39758,7 +39749,7 @@ class Mission
 								name="flag_west_1";
 							};
 							id=2546;
-							type="Flag_Blue_F";
+							type="GOL_Flag_Hellfish";
 							class CustomAttributes
 							{
 								class Attribute0
@@ -39954,7 +39945,7 @@ class Mission
 								name="flag_west_2";
 							};
 							id=2572;
-							type="Flag_Blue_F";
+							type="GOL_Flagpole_AAC";
 							atlOffset=-1.9073486e-06;
 							class CustomAttributes
 							{
@@ -40165,7 +40156,7 @@ class Mission
 								pylons="rhs_mag_M229_7;rhs_mag_m134_pylon_3000;rhs_mag_M229_7;rhsusf_mag_gau19_melb_right;";
 							};
 							id=2793;
-							type="RHS_MELB_AH6M";
+							type="GOL_MELB_AH6M";
 							class CustomAttributes
 							{
 								class Attribute0
@@ -40381,7 +40372,7 @@ class Mission
 								name="Jet_1";
 							};
 							id=4047;
-							type="USAF_F35A_LIGHT";
+							type="B_Plane_Fighter_01_F";
 						};
 						class Item15
 						{
@@ -40466,7 +40457,7 @@ class Mission
 								pylons="rhs_mag_M229_7;rhs_mag_m134_pylon_3000;rhs_mag_M229_7;rhsusf_mag_gau19_melb_right;";
 							};
 							id=4100;
-							type="RHS_MELB_AH6M";
+							type="GOL_MELB_AH6M";
 							class CustomAttributes
 							{
 								class Attribute0

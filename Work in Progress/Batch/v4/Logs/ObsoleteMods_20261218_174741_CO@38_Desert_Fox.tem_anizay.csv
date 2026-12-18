@@ -1,0 +1,5 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:48:42","Apply","CO@38_Desert_Fox.tem_anizay","mission.sqm","51446","DELETE","<unnamed> (id 5150)  DAPS_Options (no vanilla equivalent)","","5150","DAPS_Options","","","[2309, 430]",""
+"2026-12-18 17:48:42","Apply","CO@38_Desert_Fox.tem_anizay","mission.sqm","51517","DELETE","<unnamed> (id 5151)  DAPS_AssignAPS (no vanilla equivalent)","","5151","DAPS_AssignAPS","","","[2310, 418]",""
+"2026-12-18 17:48:42","Apply","CO@38_Desert_Fox.tem_anizay","mission.sqm","109","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:48:42","Apply","CO@38_Desert_Fox.tem_anizay","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_174842\CO@38_Desert_Fox.tem_anizay\mission.sqm"

@@ -1,0 +1,5 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:48:13","Apply","CO@32_Unga_Bunga.Altis","mission.sqm","36545","DELETE","<unnamed> (id 2667)  DAPS_AssignAPS (no vanilla equivalent)","","2667","DAPS_AssignAPS","","","[9839, 14800]",""
+"2026-12-18 17:48:13","Apply","CO@32_Unga_Bunga.Altis","mission.sqm","36590","UNLINK","Sync link: <unnamed> (id 2667) DAPS_AssignAPS <-> <unnamed> (id 2666) rhsusf_stryker_m1126_m2_d","","","","","","","removed because the linked object was deleted"
+"2026-12-18 17:48:13","Apply","CO@32_Unga_Bunga.Altis","mission.sqm","67","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:48:14","Apply","CO@32_Unga_Bunga.Altis","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_174813\CO@32_Unga_Bunga.Altis\mission.sqm"

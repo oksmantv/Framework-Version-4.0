@@ -1,0 +1,123 @@
+﻿[2026-12-18 17:52:53] ====================================================================
+[2026-12-18 17:52:53]  GOL Framework 4 - Mission update
+[2026-12-18 17:52:53] ====================================================================
+[2026-12-18 17:52:53] Mission      : CO@38_Urban_Skirmish.swu_public_rhode_map
+[2026-12-18 17:52:53] Path         : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Urban_Skirmish.swu_public_rhode_map
+[2026-12-18 17:52:53] Detected     : Framework 3 (no FW4 version.hpp)  ->  FULL MIGRATION
+[2026-12-18 17:52:53] Template     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\GOL_FRAMEWORK_2021\GOL_Framework_2021.VR  (Framework 4.0.0.151226) (from batch)
+[2026-12-18 17:52:53] Backup       : none (skipped by user)
+[2026-12-18 17:52:53] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Urban_Skirmish.swu_public_rhode_map.log
+[2026-12-18 17:52:53] 
+[2026-12-18 17:52:53] Steps:
+[2026-12-18 17:52:53]   1. Stage selected FW3 gear kits
+[2026-12-18 17:52:53]   2. Remove FW3 folders
+[2026-12-18 17:52:53]   3. Remove FW3 files
+[2026-12-18 17:52:53]   4. Copy FW4 template files
+[2026-12-18 17:52:53]   5. Check init.sqf (keep mission code / replace old framework init)
+[2026-12-18 17:52:53]   6. Restore selected kits into CustomGear
+[2026-12-18 17:52:53]   7. Convert legacy objects (flags, crates, helipads, HCs, triggers)
+[2026-12-18 17:52:53]   8. Update mission.sqm, spawnList.sqf, init.sqf, Description.ext
+[2026-12-18 17:52:53]   9. Repair text damaged by older updaters (special characters, renamed settings)
+[2026-12-18 17:52:53]   10. Replace banned gear in CustomGear kits (HLC)
+[2026-12-18 17:52:53]   11. Obsolete mod sweep (v4\ObsoleteMods)
+[2026-12-18 17:52:53] 
+[2026-12-18 17:52:53] Deleted      : Core\ Modules\ Gear\ Scripts\, FW3 root files, loadimage.jpg, CurrentAddonOptionsImportSettings.txt
+[2026-12-18 17:52:53] Replaced     : Gear\, version.hpp, Description.ext (from template)
+[2026-12-18 17:52:53] Kept         : CustomGear\ (selected FW3 kits go into CUSTOM-W/E/I), spawnList.sqf, mission.sqm (updated in place)
+[2026-12-18 17:52:53] init.sqf     : kept if it has the "Initialization script for FW." header, otherwise replaced (original in v4\Logs)
+[2026-12-18 17:52:53] 
+[2026-12-18 17:52:53] === Step 1/11: Stage selected FW3 gear kits ===
+[2026-12-18 17:52:54]   Created temporary selected-kit backup directory.
+[2026-12-18 17:52:54]   Staged gw_gear_blufor kit 'NATO-D' for CustomGear\CUSTOM-W.sqf.
+[2026-12-18 17:52:54]   Staged gw_gear_opfor kit 'INSURGENT-AFRICA' for CustomGear\CUSTOM-E.sqf.
+[2026-12-18 17:52:54]   Staged gw_gear_independent kit 'INSURGENT-TANOA' for CustomGear\CUSTOM-I.sqf.
+[2026-12-18 17:52:54] 
+[2026-12-18 17:52:54] === Step 2/11: Remove FW3 folders ===
+[2026-12-18 17:52:54]   DELETE       Modules\  | 70 file(s)
+[2026-12-18 17:52:54] 
+[2026-12-18 17:52:54] === Step 3/11: Remove FW3 files ===
+[2026-12-18 17:52:54]   Nothing to delete.
+[2026-12-18 17:52:54] 
+[2026-12-18 17:52:54] === Step 4/11: Copy FW4 template files ===
+[2026-12-18 17:52:54]   COPY         CustomGear\  | 7 file(s) from template
+[2026-12-18 17:52:54]   COPY         Gear\  | 8 file(s) from template
+[2026-12-18 17:52:54]   COPY         Description.ext  | fresh FW4 copy (briefing name + author are filled in later)
+[2026-12-18 17:52:54]   KEEP         mission.sqm  | mission file - not touched
+[2026-12-18 17:52:54]   KEEP         spawnList.sqf  | mission file - not touched
+[2026-12-18 17:52:54]   COPY         version.hpp  | from template
+[2026-12-18 17:52:54] 
+[2026-12-18 17:52:54] === Step 5/11: Check init.sqf (keep mission code / replace old framework init) ===
+[2026-12-18 17:52:54]   COPY         init.sqf  | missing - fresh template copy
+[2026-12-18 17:52:54] 
+[2026-12-18 17:52:54] === Step 6/11: Restore selected kits into CustomGear ===
+[2026-12-18 17:52:54]   RESTORE      CustomGear\CUSTOM-W.sqf  | selected FW3 kit
+[2026-12-18 17:52:54]   UPDATE       gw_gear_blufor = CUSTOM-W  | mission.sqm
+[2026-12-18 17:52:54]   RESTORE      CustomGear\CUSTOM-E.sqf  | selected FW3 kit
+[2026-12-18 17:52:54]   UPDATE       gw_gear_opfor = CUSTOM-E  | mission.sqm
+[2026-12-18 17:52:54]   RESTORE      CustomGear\CUSTOM-I.sqf  | selected FW3 kit
+[2026-12-18 17:52:54]   UPDATE       gw_gear_independent = CUSTOM-I  | mission.sqm
+[2026-12-18 17:52:54]   Saved updated GW Gear addon options to mission.sqm.
+[2026-12-18 17:52:54]   Removed temporary selected-kit backup directory.
+[2026-12-18 17:52:54] 
+[2026-12-18 17:52:54] === Step 7/11: Convert legacy objects (flags, crates, helipads, HCs, triggers) ===
+[2026-12-18 17:52:55]   REPLACE      mission.sqm:24124  'flag_west_1' Flag_Blue_F -> GOL_Flag_Hellfish  | Staging flag
+[2026-12-18 17:52:55]   REPLACE      mission.sqm:24322  'flag_west_2' Flag_Blue_F -> GOL_Flagpole_AAC  | FARP flag
+[2026-12-18 17:52:55]   UPDATE       mission.sqm:19053  trigger 'FirstSpawn'  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:52:55]   UPDATE       mission.sqm:19072  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:52:55] 
+[2026-12-18 17:52:55] === Step 8/11: Update mission.sqm, spawnList.sqf, init.sqf, Description.ext ===
+[2026-12-18 17:52:55]   Starting mission processing in: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Urban_Skirmish.swu_public_rhode_map
+[2026-12-18 17:52:55]   Loaded mission.sqm
+[2026-12-18 17:52:55]   Loaded Description.ext
+[2026-12-18 17:52:55]   Parsed folder name: CO@38_Urban_Skirmish.swu_public_rhode_map
+[2026-12-18 17:52:55]   Extracted briefingName: Urban Skirmish
+[2026-12-18 17:52:55]   Map: swu_public_rhode_map
+[2026-12-18 17:52:55]   init.sqf: no legacy calls found
+[2026-12-18 17:52:55]   spawnList.sqf: no legacy calls found
+[2026-12-18 17:52:55]   Processing mission.sqm rewrites...
+[2026-12-18 17:52:55]   mission.sqm: structured rewrites done
+[2026-12-18 17:52:55]   mission.sqm: removed confirmed unused addon references
+[2026-12-18 17:52:55]   mission.sqm: string replacements done
+[2026-12-18 17:52:55]   mission.sqm: structured rewrites (post-replacements) done
+[2026-12-18 17:52:55]   mission.sqm: image path fixes done
+[2026-12-18 17:52:55]   mission.sqm: legacy line removal done
+[2026-12-18 17:52:55]   Reset GW_isConfigured to 0 (false) to trigger first-time setup
+[2026-12-18 17:52:55]   Extracted author from mission.sqm: Oksman
+[2026-12-18 17:52:56]   Updated BRIEFING_NAME to 'Urban Skirmish' in Description.ext
+[2026-12-18 17:52:56]   Updated author to 'Oksman' in Description.ext
+[2026-12-18 17:52:56]   UPDATE       Description.ext  | briefing name / author filled in
+[2026-12-18 17:52:56]   Saving mission.sqm...
+[2026-12-18 17:52:56]   UPDATE       mission.sqm  | legacy classnames, inits and images rewritten
+[2026-12-18 17:52:56] 
+[2026-12-18 17:52:56] === Step 9/11: Repair text damaged by older updaters (special characters, renamed settings) ===
+[2026-12-18 17:52:56]   Nothing to repair.
+[2026-12-18 17:52:56] 
+[2026-12-18 17:52:56] === Step 10/11: Replace banned gear in CustomGear kits (HLC) ===
+[2026-12-18 17:52:56]   No banned gear found.
+[2026-12-18 17:52:56] 
+[2026-12-18 17:52:56] === Step 11/11: Obsolete mod sweep (v4\ObsoleteMods) ===
+[2026-12-18 17:52:57]   UPDATE       spawnList.sqf  | 4 obsolete mod change(s)
+[2026-12-18 17:52:57]   Sweep log: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Urban_Skirmish.swu_public_rhode_map.log
+[2026-12-18 17:52:57] 
+[2026-12-18 17:52:57] === Summary ===
+[2026-12-18 17:52:57] Step Title                                                                        Changes Status
+[2026-12-18 17:52:57] ---- -----                                                                        ------- ------
+[2026-12-18 17:52:57]    1 Stage selected FW3 gear kits                                                       0 ok    
+[2026-12-18 17:52:57]    2 Remove FW3 folders                                                                 1 ok    
+[2026-12-18 17:52:57]    3 Remove FW3 files                                                                   0 ok    
+[2026-12-18 17:52:57]    4 Copy FW4 template files                                                            4 ok    
+[2026-12-18 17:52:57]    5 Check init.sqf (keep mission code / replace old framework init)                    1 ok    
+[2026-12-18 17:52:57]    6 Restore selected kits into CustomGear                                              6 ok    
+[2026-12-18 17:52:57]    7 Convert legacy objects (flags, crates, helipads, HCs, triggers)                    4 ok    
+[2026-12-18 17:52:57]    8 Update mission.sqm, spawnList.sqf, init.sqf, Description.ext                       2 ok    
+[2026-12-18 17:52:57]    9 Repair text damaged by older updaters (special characters, renamed settings)       0 ok    
+[2026-12-18 17:52:57]   10 Replace banned gear in CustomGear kits (HLC)                                       0 ok    
+[2026-12-18 17:52:57]   11 Obsolete mod sweep (v4\ObsoleteMods)                                               1 ok    
+[2026-12-18 17:52:57] Actions      : COPY 5, DELETE 1, KEEP 2, REPLACE 2, RESTORE 3, UPDATE 8
+[2026-12-18 17:52:57] Warnings     : 0
+[2026-12-18 17:52:57] Errors       : 0
+[2026-12-18 17:52:57] Backup       : none (skipped by user)
+[2026-12-18 17:52:57] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Urban_Skirmish.swu_public_rhode_map.log
+[2026-12-18 17:52:57] CSV (Excel)  : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Urban_Skirmish.swu_public_rhode_map.csv
+[2026-12-18 17:52:57] 
+[2026-12-18 17:52:57] Next: open the mission in 3DEN, save once and run Configure Mission (GW validation).

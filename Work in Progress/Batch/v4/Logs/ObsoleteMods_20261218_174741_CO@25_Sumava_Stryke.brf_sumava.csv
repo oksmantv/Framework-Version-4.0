@@ -1,0 +1,5 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:48:06","Apply","CO@25_Sumava_Stryke.brf_sumava","mission.sqm","23131","DELETE","<unnamed> (id 2540)  DAPS_Options (no vanilla equivalent)","","2540","DAPS_Options","","Updated Entities (Replay Updating)","[1373, 9316]",""
+"2026-12-18 17:48:06","Apply","CO@25_Sumava_Stryke.brf_sumava","mission.sqm","23238","DELETE","<unnamed> (id 2541)  DAPS_AssignAPS (no vanilla equivalent)","","2541","DAPS_AssignAPS","","Updated Entities (Replay Updating)","[1373, 9304]",""
+"2026-12-18 17:48:06","Apply","CO@25_Sumava_Stryke.brf_sumava","mission.sqm","62","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:48:06","Apply","CO@25_Sumava_Stryke.brf_sumava","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_174806\CO@25_Sumava_Stryke.brf_sumava\mission.sqm"

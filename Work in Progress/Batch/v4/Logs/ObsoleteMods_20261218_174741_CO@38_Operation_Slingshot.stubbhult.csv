@@ -1,0 +1,4 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:51:00","Apply","CO@38_Operation_Slingshot.stubbhult","mission.sqm","40368","REPLACE","'Jet_1' (id 4047)  USAF_F35A_LIGHT -> B_Plane_Fighter_01_F","Jet_1","4047","USAF_F35A_LIGHT","B_Plane_Fighter_01_F","BLUFOR PLAYER > BLUFOR FARP","[6012, 11477]",""
+"2026-12-18 17:51:00","Apply","CO@38_Operation_Slingshot.stubbhult","mission.sqm","75","ADDON","dependency 'USAF_F35A_C' removed from addons[] + AddonsMetaData","","","USAF_F35A_C","","","","mod: USAF_F35A_C by USAF Mod Team"
+"2026-12-18 17:51:01","Apply","CO@38_Operation_Slingshot.stubbhult","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_175100\CO@38_Operation_Slingshot.stubbhult\mission.sqm"

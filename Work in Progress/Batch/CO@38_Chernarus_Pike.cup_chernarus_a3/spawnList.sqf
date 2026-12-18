@@ -308,7 +308,7 @@ switch (_case) do {
 
     =======================================
 
-	GW_Ambient_AAA
+	OKS_fnc_Ambient_AAA
 
 	Setup a scripted AAA that fires randomly into the air until it finds a target and locks on. It has less accuracy than standard AAA positions for balance.
 

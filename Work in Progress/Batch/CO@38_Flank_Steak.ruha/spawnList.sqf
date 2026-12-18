@@ -9,7 +9,7 @@
 	Returning Value:
 		None
 */
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -51,7 +51,7 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 
 		/* First Defences Houses */
 		//[[[[2250.29,284.103,1.90735e-006],263,"Up",[]],[[2252.24,287.528,1.90735e-006],263,"Middle",[]],[[2254.2,291.483,0],263,"Middle",[]],[[2260.15,297.565,1.90735e-006],118,"Middle",[]],[[2267.58,279.495,1.90735e-006],263,"Middle",[]],[[2279.22,284.584,1.90735e-006],263,"Middle",[]],[[2274.08,275.268,2.98182],106,"Middle",[]],[[2271.15,272.977,2.98835],17,"Up",[]],[[2278.69,279.163,0.00143909],90,"Middle",[]],[[2159.21,383.226,1.90735e-006],150,"Middle",[]],[[2156.72,387.635,2.38419e-006],30,"Middle",[]],[[2167.6,408.957,0],263,"Up",[]],[[2166.81,445.881,2.86102e-006],321,"Middle",[]],[[2159.93,456.724,2.86102e-006],299,"Middle",[]],[[2150.72,463.239,2.86102e-006],299,"Middle",[]],[[2161.12,473.972,0.10181],337,"Middle",[]],[[2179.09,451.677,0.169401],298,"Middle",[]]],[["UK3CB_CW_SOV_O_EARLY_UAZ_SPG9",[2170.92,406.204,0.5],272,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["SOV",1]],[7,["light_hide",0,"spare_hide",0]]]],["UK3CB_CW_SOV_O_EARLY_UAZ_SPG9",[2164.19,453.952,1],251,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["SOV",1]],[7,["light_hide",0,"spare_hide",0]]]]],[]] call GW_Common_fnc_spawnGroup;
@@ -76,23 +76,23 @@ switch (_case) do {
 		//[[],[["UK3CB_KDF_O_T55",[2972.71,102.229,0],25,[["driver",-1,[]],["gunner",-1,[0]],["commander",-1,[0,0]]],[[6,["OLI",1]]]]],[[[3251.11,551.907,0],[[0,"Move"],[1,"SAFE"]]],[[3886.52,1153.69,-2.86102e-006],[[0,"Move"]]],[[3245.34,557.635,0],[[0,"Move"]]],[[2968.4,106.382,0],[[0,"Cycle"]]]]] call GW_Common_fnc_spawnGroup;
 
 		/* Arty Objectives */
-		[Arty_1,"artillery",200,EAST,false] spawn OKS_CreateObjectives;
-		[Arty_2,"artillery",200,EAST,false] spawn OKS_CreateObjectives;
-		//[Arty_3,"artillery",200,EAST,false] spawn OKS_CreateObjectives;
+		[Arty_1,"artillery",200,EAST,false] spawn OKS_fnc_CreateObjectives;
+		[Arty_2,"artillery",200,EAST,false] spawn OKS_fnc_CreateObjectives;
+		//[Arty_3,"artillery",200,EAST,false] spawn OKS_fnc_CreateObjectives;
 
-		[antiair_1,"antiair",200,EAST,false] spawn OKS_CreateObjectives;
-		//[antiair_2,"antiair",200,EAST,false] spawn OKS_CreateObjectives;
+		[antiair_1,"antiair",200,EAST,false] spawn OKS_fnc_CreateObjectives;
+		//[antiair_2,"antiair",200,EAST,false] spawn OKS_fnc_CreateObjectives;
 
-		[east,"rhs_ka60_grey",patrol_1,1000,[2,1],2000,getPos egress,true,false] execVM "Scripts\NEKY_AirDrop\OKS_Helicopter_Patrol.sqf";
-		[east,"RHS_Mi8AMT_vdv",patrol_2,1000,[2,0.5],2000,getPos egress,true,true] execVM "Scripts\NEKY_AirDrop\OKS_Helicopter_Patrol.sqf";
+		[east,"rhs_ka60_grey",patrol_1,1000,[2,1],2000,getPos egress,true,false] execVM "Scripts\OKS_fnc_AirDrop\OKS_Helicopter_Patrol.sqf";
+		[east,"RHS_Mi8AMT_vdv",patrol_2,1000,[2,0.5],2000,getPos egress,true,true] execVM "Scripts\OKS_fnc_AirDrop\OKS_Helicopter_Patrol.sqf";
 
 	};
 
 	case 2: {
 
-		[ [3380.13,895.46,0], 4, east, 1000,[]] spawn OKS_Rush_SpawnGroup;
-		[ [3181.33,545.549,0], 4, east, 1000,[]] spawn OKS_Rush_SpawnGroup;
-		[ [3111.1,1354.09,0], 4, east, 1000,[]] spawn OKS_Rush_SpawnGroup;
+		[[3380.13,895.46,0],"rush",4,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup;
+		[[3181.33,545.549,0],"rush",4,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup;
+		[[3111.1,1354.09,0],"rush",4,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup;
 
 		[vehicleHunt_1,nil,"UK3CB_KDF_O_T55",east,2500] spawn OKS_Hunt_SpawnGroup;
 		[vehicleHunt_2,nil,"rhs_btr80a_vdv",east,2500] spawn OKS_Hunt_SpawnGroup;
@@ -146,9 +146,9 @@ switch (_case) do {
 				],
 				[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 				,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-			] spawn OKS_CreateZone;
+			] spawn OKS_fnc_CreateZone;
 			//// END OF ZONE ////	
-		//[antiair_3,"antiair",200,EAST,false] spawn OKS_CreateObjectives;
+		//[antiair_3,"antiair",200,EAST,false] spawn OKS_fnc_CreateObjectives;
 	
 	};
 
@@ -181,12 +181,12 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 		//// END OF ZONE ////
 
-		[antiair_4,"antiair",200,EAST,false] spawn OKS_CreateObjectives;
-		[east,"rhs_ka60_grey",patrol_3,1000,[2,1],2000,getPos egress,true,false] execVM "Scripts\NEKY_AirDrop\OKS_Helicopter_Patrol.sqf";
-		[east,"RHS_Mi8AMT_vdv",patrol_4,1000,[2,0.5],2000,getPos egress,true,true] execVM "Scripts\NEKY_AirDrop\OKS_Helicopter_Patrol.sqf";
+		[antiair_4,"antiair",200,EAST,false] spawn OKS_fnc_CreateObjectives;
+		[east,"rhs_ka60_grey",patrol_3,1000,[2,1],2000,getPos egress,true,false] execVM "Scripts\OKS_fnc_AirDrop\OKS_Helicopter_Patrol.sqf";
+		[east,"RHS_Mi8AMT_vdv",patrol_4,1000,[2,0.5],2000,getPos egress,true,true] execVM "Scripts\OKS_fnc_AirDrop\OKS_Helicopter_Patrol.sqf";
 	};
 
 	case 5: {
@@ -223,20 +223,20 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 		//// END OF ZONE ////
 
 		/// Airfield
-		[antiair_5,"antiair",200,EAST,false] spawn OKS_CreateObjectives;
-		//[antiair_6,"antiair",200,EAST,false] spawn OKS_CreateObjectives;
-		//[antiair_7,"antiair",200,EAST,false] spawn OKS_CreateObjectives;
+		[antiair_5,"antiair",200,EAST,false] spawn OKS_fnc_CreateObjectives;
+		//[antiair_6,"antiair",200,EAST,false] spawn OKS_fnc_CreateObjectives;
+		//[antiair_7,"antiair",200,EAST,false] spawn OKS_fnc_CreateObjectives;
 
 	};
 
 	case 6: {
 
 		// Convoy Counter North
-		[convoystart,convoywp,convoyend,east,[4,["UK3CB_CCM_O_Pickup_DSHKM", "UK3CB_CCM_O_V3S_Open", "UK3CB_CCM_O_V3S_Closed", "UK3CB_CCM_O_V3S_Open"],6,25],[true,6]] spawn OKS_Convoy_Spawn;
+		[convoystart,convoywp,convoyend,east,[4,["UK3CB_CCM_O_Pickup_DSHKM", "UK3CB_CCM_O_V3S_Open", "UK3CB_CCM_O_V3S_Closed", "UK3CB_CCM_O_V3S_Open"],6,25],[true,6]] spawn OKS_fnc_Convoy_Spawn;
 
 	};
 

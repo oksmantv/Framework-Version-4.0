@@ -12,7 +12,7 @@
 
 
 
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -29,7 +29,7 @@ switch (_case) do {
 			while {true} do {
 				{
 					_X Params ["_HeliStart","_HeliEnd"];
-					[_HeliStart,_HeliEnd,selectRandom ["RHS_UH1Y_FFAR_d", "rhsusf_CH53E_USMC_GAU21_D"],west,true,"MOVE",100] spawn OKS_AirSpawn; sleep 10;
+					[_HeliStart,_HeliEnd,selectRandom ["RHS_UH1Y_FFAR_d", "rhsusf_CH53E_USMC_GAU21_D"],west,true,"MOVE",100] spawn OKS_fnc_AirSpawn; sleep 10;
 				} foreach [
 					[getpos Heli_1,getpos HeliExit_1],
 					[getpos Heli_2,getpos HeliExit_2]
@@ -37,7 +37,7 @@ switch (_case) do {
 				sleep 180;
 				{
 					_X Params ["_HeliStart","_HeliEnd"];
-					[_HeliStart,_HeliEnd,selectRandom ["RHS_UH1Y_FFAR_d", "rhsusf_CH53E_USMC_GAU21_D"],west,true,"MOVE",100] spawn OKS_AirSpawn; sleep 10;
+					[_HeliStart,_HeliEnd,selectRandom ["RHS_UH1Y_FFAR_d", "rhsusf_CH53E_USMC_GAU21_D"],west,true,"MOVE",100] spawn OKS_fnc_AirSpawn; sleep 10;
 				} foreach [
 					[getpos Heli_3,getpos HeliExit_3],
 					[getpos Heli_4,getpos HeliExit_4]
@@ -46,11 +46,11 @@ switch (_case) do {
 			};	
 		};						
 
-		[Trigger_1,false,[0,0,false,false],east,1,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
-		[Trigger_2,false,[0,0,false,false],east,1,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
-		[Trigger_3,false,[0,0,false,false],east,1,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
+		[Trigger_1,false,[0,0,false,false],east,1,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
+		[Trigger_2,false,[0,0,false,false],east,1,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
+		[Trigger_3,false,[0,0,false,false],east,1,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
 
-		[Group officer_1,[3096.93,12020.8,0.0312805],west,true,nil,false] spawn OKS_Evacuate_HVT;
+		[Group officer_1,[3096.93,12020.8,0.0312805],west,true,nil,false] spawn OKS_fnc_Evacuate_HVT;
 
 		// First Objective.
 		[[[[3557.71,10234.9,0.128136],227,"Up",[]],[[3553.95,10237.7,0.11669],212,"Up",[]],[[3571.03,10245.5,0.214081],210,"Up",[]],[[3577.33,10250.8,0.2673],310,"Up",[]],[[3582.97,10252.2,0.27602],227,"Middle",[]]],[["UK3CB_CSAT_W_O_BTR40_MG",[3548.92,10255.2,1.57356e-005],247,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["CSAT_W",1]],[7,["Beacons_Hide",1,"Hull_Flag_Hide",1]]]]],[]] call GW_Common_fnc_spawnGroup;
@@ -106,8 +106,8 @@ switch (_case) do {
 		[[[[4157.01,11858.5,0.102537],262,"Up",[]],[[4161.76,11862.2,0.102537],278,"Up",[]],[[4146.49,11870.6,0.114851],289,"Up",[]],[[4152.02,11866.1,0],228,"Up",[]],[[4161.36,11867.8,0.102537],347,"Up",[]]],[["UK3CB_CSAT_W_O_GAZ_Vodnik_PKT",[4153.32,11989.5,0],227,[["driver",-1,[]],["commander",-1,[2]],["turret",-1,[3]]],[[6,["CSAT_W",1]]]]],[]] call GW_Common_fnc_spawnGroup;
 		[[[[4053.27,11911.5,0],207,"Up",[]],[[4049.3,11911.5,0.619003],0,"Up",[]],[[4041.06,11910.9,0.133053],262,"Up",[]],[[4042.37,11918.9,0.132793],235,"Up",[]],[[4037.93,11916.2,0.132793],266,"Up",[]],[[4039.08,11922.1,0.133053],0,"Up",[]],[[4043.23,11924.5,0.248556],190,"Up",[]],[[4031.86,11906,0.0482616],62,"Up",[]]],[["UK3CB_CSAT_W_O_GAZ_Vodnik_PKT",[3970,11918.1,0],124,[["driver",-1,[]],["commander",-1,[2]],["turret",-1,[3]]],[[6,["CSAT_W",1]]]]],[]] call GW_Common_fnc_spawnGroup;
 			
-		[east,arty_1,[2225.45,11415.8,0],7,180,140] spawn OKS_ArtyFire;
-		[east,arty_2,[2225.45,11415.8,0],7,180,140] spawn OKS_ArtyFire;
+		[east,arty_1,[2225.45,11415.8,0],7,180,140] spawn OKS_fnc_ArtyFire;
+		[east,arty_2,[2225.45,11415.8,0],7,180,140] spawn OKS_fnc_ArtyFire;
 
 		// HQ	
 		[[[[3046.87,12168,4.49906],149,"Up",[]],[[3049.95,12169.3,4.49527],139,"Up",[]],[[3037.79,12164.2,4.62513],148,"Up",[]],[[3029.32,12179.7,10.5457],130,"Up",[]],[[3026.52,12181.5,12.9281],336,"Up",[]],[[3024.68,12177.1,13.0896],242,"Up",[]],[[3042.79,12194.9,4.00456],132,"Up",[]],[[3031.2,12177.8,4.42535],93,"Up",[]],[[3063.99,12191.9,3.41197],205,"Middle",[]],[[3068.1,12181.8,0],301,"Middle",[]],[[3047.27,12176.2,0],195,"Middle",[]]],[],[]] call GW_Common_fnc_spawnGroup;
@@ -170,13 +170,13 @@ switch (_case) do {
 		   All Locations are not required, the script will find its own locations, however for the best experience and best result, help the dynamic script by placing these logics.
 
 		   Example:
-		   [Trigger_1,false,[0,0,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
+		   [Trigger_1,false,[0,0,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
 		*/
 
 		/* Example of Dynamic Scripts */
 		/*
 		if(isServer) then {
-			waitUntil{sleep 5; !(isNil "OKS_CreateZone")};
+			waitUntil{sleep 5; !(isNil "OKS_fnc_CreateZone")};
 
 			//// START OF ZONE /////
 			[	Trigger_1,  // Name of Trigger used as Spawn Area
@@ -206,7 +206,7 @@ switch (_case) do {
 				],
 				[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 				,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-			] spawn OKS_CreateZone;
+			] spawn OKS_fnc_CreateZone;
 			//// END OF ZONE ////
 
 		};
@@ -224,15 +224,15 @@ switch (_case) do {
 		   	6 - Unit Selection - (Integer/String/Array with Strings)
 		   	7 - Refresh Rate in Seconds (Integer/Number)
 
-			[Base_1, Spawn_1, NEKY_Hunt_Trigger_1, 5,30,independent,6,30] spawn NEKY_Hunt_HuntBase;
-			[Base_2, Spawn_2, NEKY_Hunt_Trigger_1, 5,30,independent,"CUP_I_LR_MG_AAF",30] spawn NEKY_Hunt_HuntBase;
-			[Base_2, Spawn_2, NEKY_Hunt_Trigger_1, 5,30,independent,["CUP_I_LR_MG_AAF","CUP_I_LR_MG_AAF"],30] spawn NEKY_Hunt_HuntBase;
+			[Base_1, Spawn_1, NEKY_Hunt_Trigger_1, 5,30,independent,6,30] spawn OKS_fnc_Huntbase;
+			[Base_2, Spawn_2, NEKY_Hunt_Trigger_1, 5,30,independent,"CUP_I_LR_MG_AAF",30] spawn OKS_fnc_Huntbase;
+			[Base_2, Spawn_2, NEKY_Hunt_Trigger_1, 5,30,independent,["CUP_I_LR_MG_AAF","CUP_I_LR_MG_AAF"],30] spawn OKS_fnc_Huntbase;
 		*/
 		/* Example of Hunt Bases */
 		/*
 		if(isServer && GOL_NEKY_HUNT isEqualTo 1) then {
-			waitUntil{sleep 5; !(isNil "NEKY_Hunt_HuntBase")};
-			[Base_1, Spawn_1, NEKY_Hunt_Trigger_1, 5,600+(random 300),east,6,120+(120)] spawn NEKY_Hunt_HuntBase;
+			waitUntil{sleep 5; !(isNil "OKS_fnc_Huntbase")};
+			[Base_1, Spawn_1, NEKY_Hunt_Trigger_1, 5,600+(random 300),east,6,120+(120)] spawn OKS_fnc_Huntbase;
 		};
 
 /*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
@@ -248,11 +248,11 @@ switch (_case) do {
 		   5 - Type of Insert (Unload ONLY) (String)
 		   6 - Cargo Split - [How many teams,Procent of Cargo] (Array)
 
-		   [Base_3,Spawn_3, NEKY_Hunt_Trigger_1,independent,"I_Heli_Transport_02_F","Random",[2,1]] spawn NEKY_Airbase;
+		   [Base_3,Spawn_3, NEKY_Hunt_Trigger_1,independent,"I_Heli_Transport_02_F","Random",[2,1]] spawn OKS_fnc_Airbase;
 		*/
 		/* Example of Air Bases */
 		/*
 		if(isServer && GOL_NEKY_AIRDROP isEqualTo 1) then {
-			waitUntil{sleep 5; !(isNil "NEKY_Airbase")};
-			[Base_3,Spawn_3, NEKY_Hunt_Trigger_1,independent,"I_Heli_Transport_02_F","Random",[2,1]] spawn NEKY_Airbase;
+			waitUntil{sleep 5; !(isNil "OKS_fnc_Airbase")};
+			[Base_3,Spawn_3, NEKY_Hunt_Trigger_1,independent,"I_Heli_Transport_02_F","Random",[2,1]] spawn OKS_fnc_Airbase;
 		};

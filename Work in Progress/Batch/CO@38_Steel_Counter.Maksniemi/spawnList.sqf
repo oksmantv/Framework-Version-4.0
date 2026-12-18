@@ -9,7 +9,7 @@
 	Returning Value:
 		None
 */
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -50,7 +50,7 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 
 		/// Point Alfa
 		[[[[5346.64,5178.37,0.160148],53,"Up",[]],[[5332.24,5170.8,1.17386],324,"Up",[]],[[5336.76,5171.66,1.17386],26,"Up",[]],[[5336.63,5166.83,1.17386],149,"Middle",[]],[[5334.16,5168.67,1.17386],354,"Middle",[]],[[5341.54,5164.15,0],48,"Middle",[]]],[],[]] call GW_Common_fnc_spawnGroup;
@@ -71,12 +71,12 @@ switch (_case) do {
 
 	case 2: {
 
-			[east,arty_1,getMarkerPos "artyTarget",7,300,30] spawn OKS_ArtyFire; sleep 1.5;
-			[east,arty_2,getMarkerPos "artyTarget",7,300,30] spawn OKS_ArtyFire; sleep 1;
-			[east,arty_3,getMarkerPos "artyTarget",7,300,30] spawn OKS_ArtyFire; sleep 1.5;
-			[east,arty_4,getMarkerPos "artyTarget",7,300,30] spawn OKS_ArtyFire; sleep 1;
-			[east,arty_5,getMarkerPos "artyTarget",7,300,30] spawn OKS_ArtyFire; sleep 1.5;
-			[east,arty_6,getMarkerPos "artyTarget",7,300,30] spawn OKS_ArtyFire; sleep 1;
+			[east,arty_1,getMarkerPos "artyTarget",7,300,30] spawn OKS_fnc_ArtyFire; sleep 1.5;
+			[east,arty_2,getMarkerPos "artyTarget",7,300,30] spawn OKS_fnc_ArtyFire; sleep 1;
+			[east,arty_3,getMarkerPos "artyTarget",7,300,30] spawn OKS_fnc_ArtyFire; sleep 1.5;
+			[east,arty_4,getMarkerPos "artyTarget",7,300,30] spawn OKS_fnc_ArtyFire; sleep 1;
+			[east,arty_5,getMarkerPos "artyTarget",7,300,30] spawn OKS_fnc_ArtyFire; sleep 1.5;
+			[east,arty_6,getMarkerPos "artyTarget",7,300,30] spawn OKS_fnc_ArtyFire; sleep 1;
 
 			//// START OF ZONE /////
 			[	Trigger_2,  // Name of Trigger used as Spawn Area
@@ -106,7 +106,7 @@ switch (_case) do {
 				],
 				[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 				,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-			] spawn OKS_CreateZone;
+			] spawn OKS_fnc_CreateZone;
 			//// END OF ZONE ////
 
 			/// Charlie
@@ -154,7 +154,7 @@ switch (_case) do {
 				],
 				[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 				,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-			] spawn OKS_CreateZone;
+			] spawn OKS_fnc_CreateZone;
 			//// END OF ZONE ////
 
 			[[[[1081.57,2566.51,0],0,[]],[[1086.57,2561.51,0],0,[]],[[1076.57,2561.51,0],0,[]],[[1091.57,2556.51,-1.19209e-007],0,[]]],[],[[[1027.01,2655.71,-2.28882e-005],[[0,"Move"]]],[[901.109,2728.69,-4.76837e-007],[[0,"Move"]]],[[803.985,2586.29,0],[[0,"Move"]]],[[1019.61,2541.64,8.10623e-006],[[0,"Move"]]],[[1069.09,2558.74,0],[[0,"Cycle"]]]]] call GW_Common_fnc_spawnGroup;
@@ -201,7 +201,7 @@ switch (_case) do {
 				],
 				[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 				,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-			] spawn OKS_CreateZone;
+			] spawn OKS_fnc_CreateZone;
 			//// END OF ZONE ////
 
 			[[[[1067.6,2538.69,0],58,"Up",[]],[[1047.07,2547.11,0],354,"Up",[]],[[1055.45,2547,0.206637],274,"Up",[]],[[1066.48,2549.78,2.91636],40,"Up",[]],[[1025.25,2587.63,0.620318],35,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;

@@ -1,0 +1,5 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:52:33","Apply","CO@38_Steel_Counter.Maksniemi","mission.sqm","21151","DELETE","<unnamed> (id 2540)  DAPS_Options (no vanilla equivalent)","","2540","DAPS_Options","","","[6043, 5910]",""
+"2026-12-18 17:52:33","Apply","CO@38_Steel_Counter.Maksniemi","mission.sqm","21257","DELETE","<unnamed> (id 2541)  DAPS_AssignAPS (no vanilla equivalent)","","2541","DAPS_AssignAPS","","","[6052, 5902]",""
+"2026-12-18 17:52:33","Apply","CO@38_Steel_Counter.Maksniemi","mission.sqm","55","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:52:33","Apply","CO@38_Steel_Counter.Maksniemi","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_175233\CO@38_Steel_Counter.Maksniemi\mission.sqm"

@@ -1,0 +1,51 @@
+﻿[2026-12-18 17:50:29] =====================================================================
+[2026-12-18 17:50:29]  GOL Framework - Obsolete mod cleanup
+[2026-12-18 17:50:29] =====================================================================
+[2026-12-18 17:50:29] Removed mods : LHA, Milsim Structures, RHICC, USAF Mod - Fighters, FPV Drone Crocus Enhanced,
+[2026-12-18 17:50:29]                AI Paths, Chemlight Weight Reduction, Munitions Armoury (AltMun_ / _AltMun), Drongo's APS,
+[2026-12-18 17:50:29]                JSRS 2025, Blastcore VEP
+[2026-12-18 17:50:29] Data set     : ObsoleteClassnames.psd1 (29 replacements, 23 delete classes + 6 prefixes + 1 suffixes, 35 addons + 1 prefixes + 1 suffixes)
+[2026-12-18 17:50:29] Started      : 2026-12-18 17:50:29
+[2026-12-18 17:50:29] 
+[2026-12-18 17:50:29] Target       : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Operation_Mongoose.swu_public_rhode_map - moved
+[2026-12-18 17:50:29] Missions     : 1 found
+[2026-12-18 17:50:29]   - CO@38_Operation_Mongoose.swu_public_rhode_map - moved
+[2026-12-18 17:50:29] 
+[2026-12-18 17:50:29] Mode         : APPLY (changed files are backed up first)
+[2026-12-18 17:50:29] Log file     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Operation_Mongoose.swu_public_rhode_map_-_moved.log
+[2026-12-18 17:50:29] 
+[2026-12-18 17:50:29] Legend: REPLACE      placed object swapped to its vanilla equivalent
+[2026-12-18 17:50:29]         DELETE       placed object removed (no vanilla equivalent)
+[2026-12-18 17:50:29]         UNLINK       sync / crew link to a deleted object removed
+[2026-12-18 17:50:29]         ADDON        mod dependency removed from mission.sqm
+[2026-12-18 17:50:29]         TEXT-REPLACE classname replaced inside text (inventory, init, scripts)
+[2026-12-18 17:50:29]         LIST-DELETE  entry removed from a script array (e.g. spawnList.sqf)
+[2026-12-18 17:50:29]         MANUAL       obsolete reference left in place - check it by hand
+[2026-12-18 17:50:29]         SAVED        file written (original kept in Backups)
+[2026-12-18 17:50:29] 
+[2026-12-18 17:50:29] === [1/1] CO@38_Operation_Mongoose.swu_public_rhode_map - moved ===
+[2026-12-18 17:50:29]     C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Operation_Mongoose.swu_public_rhode_map - moved
+[2026-12-18 17:50:29]   DELETE       mission.sqm:18368    <unnamed> (id 15414)  DAPS_Options (no vanilla equivalent)  | in Framework Playable | pos [650, 1930]
+[2026-12-18 17:50:29]   DELETE       mission.sqm:18423    <unnamed> (id 15415)  DAPS_AssignAPS (no vanilla equivalent)  | in Framework Playable | pos [651, 1918]
+[2026-12-18 17:50:30]   ADDON        mission.sqm:58       dependency 'drongosaps' removed from addons[] + AddonsMetaData  | mod: Drongo's APS by Drongo
+[2026-12-18 17:50:30]   SAVED        mission.sqm          file updated  | original backed up to Backups\20261218_175029\CO@38_Operation_Mongoose.swu_public_rhode_map - moved\mission.sqm
+[2026-12-18 17:50:31]   Result: 0 replaced, 2 deleted, 0 link(s) removed, 1 addon(s) removed, 0 text edit(s), 0 manual check(s) -> updated
+[2026-12-18 17:50:31] 
+[2026-12-18 17:50:31] === Summary per mission ===
+[2026-12-18 17:50:31] Mission                                               Replaced Deleted Links Addons TextEdits Manual Status 
+[2026-12-18 17:50:31] -------                                               -------- ------- ----- ------ --------- ------ ------ 
+[2026-12-18 17:50:31] CO@38_Operation_Mongoose.swu_public_rhode_map - moved        0       2     0      1         0      0 updated
+[2026-12-18 17:50:31] === Totals ===
+[2026-12-18 17:50:31] Missions scanned       : 1
+[2026-12-18 17:50:31] Objects replaced       : 0
+[2026-12-18 17:50:31] Objects deleted        : 2
+[2026-12-18 17:50:31] Links removed          : 0
+[2026-12-18 17:50:31] Addon deps removed     : 1
+[2026-12-18 17:50:31] Text / script edits    : 0
+[2026-12-18 17:50:31] Files changed          : 1
+[2026-12-18 17:50:31] Manual checks          : 0 line(s)
+[2026-12-18 17:50:31] Backups                : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\ObsoleteMods\Backups\20261218_175029
+[2026-12-18 17:50:31] Log                    : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Operation_Mongoose.swu_public_rhode_map_-_moved.log
+[2026-12-18 17:50:31] CSV (Excel)            : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Operation_Mongoose.swu_public_rhode_map_-_moved.csv
+[2026-12-18 17:50:31] 
+[2026-12-18 17:50:31] Next step: open each updated mission in 3DEN and save once to refresh its addon list.

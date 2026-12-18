@@ -1,0 +1,184 @@
+﻿[2026-12-18 17:47:44] ====================================================================
+[2026-12-18 17:47:44]  GOL Framework 4 - Batch mission update
+[2026-12-18 17:47:44] ====================================================================
+[2026-12-18 17:47:44] Folder       : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch
+[2026-12-18 17:47:44] Template     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\GOL_FRAMEWORK_2021\GOL_Framework_2021.VR  (Framework 4.0.0.151226) (saved setting)
+[2026-12-18 17:47:44] Backup       : none (skipped by user)
+[2026-12-18 17:47:44] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Batch_20261218_174741.log
+[2026-12-18 17:47:44] 
+[2026-12-18 17:47:44] Missions ([x] = will be updated):
+[2026-12-18 17:47:44]    1. [x] CO@25_Operation_Burn_Pit.pulau                Migrate (FW3)
+[2026-12-18 17:47:44]    2. [x] CO@25_Sumava_Stryke.brf_sumava                Migrate (FW3)
+[2026-12-18 17:47:44]    3. [x] CO@32_Unga_Bunga.Altis                        Migrate (FW3)
+[2026-12-18 17:47:44]    4. [x] CO@38_Africa_Beat.swu_public_rhode_map        Migrate (FW3)
+[2026-12-18 17:47:44]    5. [x] CO@38_Chernarus_Pike.cup_chernarus_a3         Migrate (FW3)
+[2026-12-18 17:47:44]    6. [x] CO@38_CQB_Quickie.kunduz_valley               Migrate (FW3)
+[2026-12-18 17:47:44]    7. [x] CO@38_Desert_Cougar.fata                      Migrate (FW3)
+[2026-12-18 17:47:44]    8. [x] CO@38_Desert_Fox.tem_anizay                   Migrate (FW3)
+[2026-12-18 17:47:44]    9. [x] CO@38_Final_Raid.kunduz_valley                Migrate (FW3)
+[2026-12-18 17:47:44]   10. [x] CO@38_Flank_Steak.ruha                        Migrate (FW3)
+[2026-12-18 17:47:44]   11. [x] CO@38_Forest_Gump.Altis                       Migrate (FW3)
+[2026-12-18 17:47:44]   12. [x] CO@38_Helsinki_Roadtrip.vt7                   Migrate (FW3)
+[2026-12-18 17:47:44]   13. [x] CO@38_Korsac_Delta.VTF_korsac                 Migrate (FW3)
+[2026-12-18 17:47:44]   14. [x] CO@38_Light_Troop.tem_kujari                  Migrate (FW3)
+[2026-12-18 17:47:44]   15. [x] CO@38_Merkava_Showdown.tem_anizay             Migrate (FW3)
+[2026-12-18 17:47:44]   16. [x] CO@38_Operation_Aegean_Shield.Altis           Migrate (FW3)
+[2026-12-18 17:47:44]   17. [x] CO@38_Operation_Centaur.go_map_fjord          Migrate (FW3)
+[2026-12-18 17:47:44]   18. [x] CO@38_Operation_Chavasse.tem_vinjesvingenc    Migrate (FW3)
+[2026-12-18 17:47:44]   19. [x] CO@38_Operation_Cyclone.swu_public_rhode_map  Migrate (FW3)
+[2026-12-18 17:47:44]   20. [x] CO@38_Operation_Eagle_Eyes.pulau              Migrate (FW3)
+[2026-12-18 17:47:44]   21. [x] CO@38_Operation_Ember_Wall.IslaPera           Migrate (FW3)
+[2026-12-18 17:47:44]   22. [x] CO@38_Operation_Farabad_Freedom.farabad       Migrate (FW3)
+[2026-12-18 17:47:44]   23. [x] CO@38_Operation_Greenback.stubbhult           Migrate (FW3)
+[2026-12-18 17:47:44]   24. [x] CO@38_Operation_Mongoose.swu_public_rhode_map - moved Migrate (FW3)
+[2026-12-18 17:47:44]   25. [x] CO@38_Operation_Nubian.swu_public_rhode_map   Migrate (FW3)
+[2026-12-18 17:47:44]   26. [x] CO@38_Operation_Nutcracker.utes               Migrate (FW3)
+[2026-12-18 17:47:44]   27. [x] CO@38_Operation_Ruha_Garden.ruha              Migrate (FW3)
+[2026-12-18 17:47:44]   28. [x] CO@38_Operation_Slingshot.stubbhult           Migrate (FW3)
+[2026-12-18 17:47:44]   29. [ ] CO@38_Operation_Sugar_Glider.Tanoa            SKIPPED: mission.sqm is binarized
+[2026-12-18 17:47:44]   30. [x] CO@38_Preachers_Son.Altis                     Migrate (FW3)
+[2026-12-18 17:47:44]   31. [x] CO@38_Rapid_Ghosting.tem_anizay               Migrate (FW3)
+[2026-12-18 17:47:44]   32. [x] CO@38_Rapid_Insertion.tem_anizay              Migrate (FW3)
+[2026-12-18 17:47:44]   33. [x] CO@38_Rosche_Blitz.WL_Rosche                  Migrate (FW3)
+[2026-12-18 17:47:44]   34. [x] CO@38_Ruha_Breakthrough.ruha                  Migrate (FW3)
+[2026-12-18 17:47:44]   35. [x] CO@38_Ruha_Lapimurto.Ruha                     Migrate (FW3)
+[2026-12-18 17:47:44]   36. [x] CO@38_Sainte_Marie_Gap.Malden                 Migrate (FW3)
+[2026-12-18 17:47:44]   37. [x] CO@38_Sand_Vault.swu_public_rhode_map         Migrate (FW3)
+[2026-12-18 17:47:44]   38. [x] CO@38_Steel_Counter.Maksniemi                 Migrate (FW3)
+[2026-12-18 17:47:44]   39. [x] CO@38_Stepping_Stones.tem_anizay              Migrate (FW3)
+[2026-12-18 17:47:44]   40. [x] CO@38_Sumava_Initiation.brf_sumava            Migrate (FW3)
+[2026-12-18 17:47:44]   41. [x] CO@38_Thunder_Slam.IslaPera                   Migrate (FW3)
+[2026-12-18 17:47:44]   42. [x] CO@38_Urban_Skirmish.swu_public_rhode_map     Migrate (FW3)
+[2026-12-18 17:47:56] 
+[2026-12-18 17:47:56] ######## Mission 1/41: CO@25_Operation_Burn_Pit.pulau ########
+[2026-12-18 17:48:01] 
+[2026-12-18 17:48:01] ######## Mission 2/41: CO@25_Sumava_Stryke.brf_sumava ########
+[2026-12-18 17:48:07] 
+[2026-12-18 17:48:07] ######## Mission 3/41: CO@32_Unga_Bunga.Altis ########
+[2026-12-18 17:48:14] 
+[2026-12-18 17:48:14] ######## Mission 4/41: CO@38_Africa_Beat.swu_public_rhode_map ########
+[2026-12-18 17:48:19] 
+[2026-12-18 17:48:19] ######## Mission 5/41: CO@38_Chernarus_Pike.cup_chernarus_a3 ########
+[2026-12-18 17:48:25] 
+[2026-12-18 17:48:25] ######## Mission 6/41: CO@38_CQB_Quickie.kunduz_valley ########
+[2026-12-18 17:48:29] 
+[2026-12-18 17:48:29] ######## Mission 7/41: CO@38_Desert_Cougar.fata ########
+[2026-12-18 17:48:36] 
+[2026-12-18 17:48:36] ######## Mission 8/41: CO@38_Desert_Fox.tem_anizay ########
+[2026-12-18 17:48:43] 
+[2026-12-18 17:48:43] ######## Mission 9/41: CO@38_Final_Raid.kunduz_valley ########
+[2026-12-18 17:48:47] 
+[2026-12-18 17:48:47] ######## Mission 10/41: CO@38_Flank_Steak.ruha ########
+[2026-12-18 17:48:56] 
+[2026-12-18 17:48:56] ######## Mission 11/41: CO@38_Forest_Gump.Altis ########
+[2026-12-18 17:49:01] 
+[2026-12-18 17:49:01] ######## Mission 12/41: CO@38_Helsinki_Roadtrip.vt7 ########
+[2026-12-18 17:49:06] 
+[2026-12-18 17:49:06] ######## Mission 13/41: CO@38_Korsac_Delta.VTF_korsac ########
+[2026-12-18 17:49:16] 
+[2026-12-18 17:49:16] ######## Mission 14/41: CO@38_Light_Troop.tem_kujari ########
+[2026-12-18 17:49:23] 
+[2026-12-18 17:49:23] ######## Mission 15/41: CO@38_Merkava_Showdown.tem_anizay ########
+[2026-12-18 17:49:34] 
+[2026-12-18 17:49:34] ######## Mission 16/41: CO@38_Operation_Aegean_Shield.Altis ########
+[2026-12-18 17:49:40] 
+[2026-12-18 17:49:40] ######## Mission 17/41: CO@38_Operation_Centaur.go_map_fjord ########
+[2026-12-18 17:49:44] 
+[2026-12-18 17:49:44] ######## Mission 18/41: CO@38_Operation_Chavasse.tem_vinjesvingenc ########
+[2026-12-18 17:49:48] 
+[2026-12-18 17:49:48] ######## Mission 19/41: CO@38_Operation_Cyclone.swu_public_rhode_map ########
+[2026-12-18 17:49:55] 
+[2026-12-18 17:49:55] ######## Mission 20/41: CO@38_Operation_Eagle_Eyes.pulau ########
+[2026-12-18 17:50:02] 
+[2026-12-18 17:50:02] ######## Mission 21/41: CO@38_Operation_Ember_Wall.IslaPera ########
+[2026-12-18 17:50:06] 
+[2026-12-18 17:50:06] ######## Mission 22/41: CO@38_Operation_Farabad_Freedom.farabad ########
+[2026-12-18 17:50:14] 
+[2026-12-18 17:50:14] ######## Mission 23/41: CO@38_Operation_Greenback.stubbhult ########
+[2026-12-18 17:50:20] 
+[2026-12-18 17:50:20] ######## Mission 24/41: CO@38_Operation_Mongoose.swu_public_rhode_map - moved ########
+[2026-12-18 17:50:31] 
+[2026-12-18 17:50:31] ######## Mission 25/41: CO@38_Operation_Nubian.swu_public_rhode_map ########
+[2026-12-18 17:50:41] 
+[2026-12-18 17:50:41] ######## Mission 26/41: CO@38_Operation_Nutcracker.utes ########
+[2026-12-18 17:50:47] 
+[2026-12-18 17:50:47] ######## Mission 27/41: CO@38_Operation_Ruha_Garden.ruha ########
+[2026-12-18 17:50:56] 
+[2026-12-18 17:50:56] ######## Mission 28/41: CO@38_Operation_Slingshot.stubbhult ########
+[2026-12-18 17:51:01] 
+[2026-12-18 17:51:01] ######## Mission 29/41: CO@38_Preachers_Son.Altis ########
+[2026-12-18 17:51:07] 
+[2026-12-18 17:51:07] ######## Mission 30/41: CO@38_Rapid_Ghosting.tem_anizay ########
+[2026-12-18 17:51:12] 
+[2026-12-18 17:51:12] ######## Mission 31/41: CO@38_Rapid_Insertion.tem_anizay ########
+[2026-12-18 17:51:17] 
+[2026-12-18 17:51:17] ######## Mission 32/41: CO@38_Rosche_Blitz.WL_Rosche ########
+[2026-12-18 17:51:24] 
+[2026-12-18 17:51:24] ######## Mission 33/41: CO@38_Ruha_Breakthrough.ruha ########
+[2026-12-18 17:51:34] 
+[2026-12-18 17:51:34] ######## Mission 34/41: CO@38_Ruha_Lapimurto.Ruha ########
+[2026-12-18 17:52:14] 
+[2026-12-18 17:52:14] ######## Mission 35/41: CO@38_Sainte_Marie_Gap.Malden ########
+[2026-12-18 17:52:20] 
+[2026-12-18 17:52:20] ######## Mission 36/41: CO@38_Sand_Vault.swu_public_rhode_map ########
+[2026-12-18 17:52:26] 
+[2026-12-18 17:52:26] ######## Mission 37/41: CO@38_Steel_Counter.Maksniemi ########
+[2026-12-18 17:52:34] 
+[2026-12-18 17:52:34] ######## Mission 38/41: CO@38_Stepping_Stones.tem_anizay ########
+[2026-12-18 17:52:42] 
+[2026-12-18 17:52:42] ######## Mission 39/41: CO@38_Sumava_Initiation.brf_sumava ########
+[2026-12-18 17:52:47] 
+[2026-12-18 17:52:47] ######## Mission 40/41: CO@38_Thunder_Slam.IslaPera ########
+[2026-12-18 17:52:52] 
+[2026-12-18 17:52:52] ######## Mission 41/41: CO@38_Urban_Skirmish.swu_public_rhode_map ########
+[2026-12-18 17:52:57] 
+[2026-12-18 17:52:57] === Batch summary ===
+[2026-12-18 17:52:57] Mission                                               Mode          Errors Warnings Status                            Log                                                                             
+[2026-12-18 17:52:57] -------                                               ----          ------ -------- ------                            ---                                                                             
+[2026-12-18 17:52:57] CO@25_Operation_Burn_Pit.pulau                        Migrate (FW3)      0        3 warnings                          Update_20261218_174741_CO@25_Operation_Burn_Pit.pulau.log                       
+[2026-12-18 17:52:57] CO@25_Sumava_Stryke.brf_sumava                        Migrate (FW3)      0        1 warnings                          Update_20261218_174741_CO@25_Sumava_Stryke.brf_sumava.log                       
+[2026-12-18 17:52:57] CO@32_Unga_Bunga.Altis                                Migrate (FW3)      0       26 warnings                          Update_20261218_174741_CO@32_Unga_Bunga.Altis.log                               
+[2026-12-18 17:52:57] CO@38_Africa_Beat.swu_public_rhode_map                Migrate (FW3)      0        2 warnings                          Update_20261218_174741_CO@38_Africa_Beat.swu_public_rhode_map.log               
+[2026-12-18 17:52:57] CO@38_Chernarus_Pike.cup_chernarus_a3                 Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Chernarus_Pike.cup_chernarus_a3.log                
+[2026-12-18 17:52:57] CO@38_CQB_Quickie.kunduz_valley                       Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_CQB_Quickie.kunduz_valley.log                      
+[2026-12-18 17:52:57] CO@38_Desert_Cougar.fata                              Migrate (FW3)      0       22 warnings                          Update_20261218_174741_CO@38_Desert_Cougar.fata.log                             
+[2026-12-18 17:52:57] CO@38_Desert_Fox.tem_anizay                           Migrate (FW3)      0       16 warnings                          Update_20261218_174741_CO@38_Desert_Fox.tem_anizay.log                          
+[2026-12-18 17:52:57] CO@38_Final_Raid.kunduz_valley                        Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Final_Raid.kunduz_valley.log                       
+[2026-12-18 17:52:57] CO@38_Flank_Steak.ruha                                Migrate (FW3)      0       21 warnings                          Update_20261218_174741_CO@38_Flank_Steak.ruha.log                               
+[2026-12-18 17:52:57] CO@38_Forest_Gump.Altis                               Migrate (FW3)      0        1 warnings                          Update_20261218_174741_CO@38_Forest_Gump.Altis.log                              
+[2026-12-18 17:52:57] CO@38_Helsinki_Roadtrip.vt7                           Migrate (FW3)      0        1 warnings                          Update_20261218_174741_CO@38_Helsinki_Roadtrip.vt7.log                          
+[2026-12-18 17:52:57] CO@38_Korsac_Delta.VTF_korsac                         Migrate (FW3)      0        1 warnings                          Update_20261218_174741_CO@38_Korsac_Delta.VTF_korsac.log                        
+[2026-12-18 17:52:57] CO@38_Light_Troop.tem_kujari                          Migrate (FW3)      0       16 warnings                          Update_20261218_174741_CO@38_Light_Troop.tem_kujari.log                         
+[2026-12-18 17:52:57] CO@38_Merkava_Showdown.tem_anizay                     Migrate (FW3)      0        1 warnings                          Update_20261218_174741_CO@38_Merkava_Showdown.tem_anizay.log                    
+[2026-12-18 17:52:57] CO@38_Operation_Aegean_Shield.Altis                   Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Operation_Aegean_Shield.Altis.log                  
+[2026-12-18 17:52:57] CO@38_Operation_Centaur.go_map_fjord                  Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Operation_Centaur.go_map_fjord.log                 
+[2026-12-18 17:52:57] CO@38_Operation_Chavasse.tem_vinjesvingenc            Migrate (FW3)      0        1 warnings                          Update_20261218_174741_CO@38_Operation_Chavasse.tem_vinjesvingenc.log           
+[2026-12-18 17:52:57] CO@38_Operation_Cyclone.swu_public_rhode_map          Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Operation_Cyclone.swu_public_rhode_map.log         
+[2026-12-18 17:52:57] CO@38_Operation_Eagle_Eyes.pulau                      Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Operation_Eagle_Eyes.pulau.log                     
+[2026-12-18 17:52:57] CO@38_Operation_Ember_Wall.IslaPera                   Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Operation_Ember_Wall.IslaPera.log                  
+[2026-12-18 17:52:57] CO@38_Operation_Farabad_Freedom.farabad               Migrate (FW3)      0        1 warnings                          Update_20261218_174741_CO@38_Operation_Farabad_Freedom.farabad.log              
+[2026-12-18 17:52:57] CO@38_Operation_Greenback.stubbhult                   Migrate (FW3)      0        1 warnings                          Update_20261218_174741_CO@38_Operation_Greenback.stubbhult.log                  
+[2026-12-18 17:52:57] CO@38_Operation_Mongoose.swu_public_rhode_map - moved Migrate (FW3)      0        1 warnings                          Update_20261218_174741_CO@38_Operation_Mongoose.swu_public_rhode_map_-_moved.log
+[2026-12-18 17:52:57] CO@38_Operation_Nubian.swu_public_rhode_map           Migrate (FW3)      0       26 warnings                          Update_20261218_174741_CO@38_Operation_Nubian.swu_public_rhode_map.log          
+[2026-12-18 17:52:57] CO@38_Operation_Nutcracker.utes                       Migrate (FW3)      0        2 warnings                          Update_20261218_174741_CO@38_Operation_Nutcracker.utes.log                      
+[2026-12-18 17:52:57] CO@38_Operation_Ruha_Garden.ruha                      Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Operation_Ruha_Garden.ruha.log                     
+[2026-12-18 17:52:57] CO@38_Operation_Slingshot.stubbhult                   Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Operation_Slingshot.stubbhult.log                  
+[2026-12-18 17:52:57] CO@38_Preachers_Son.Altis                             Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Preachers_Son.Altis.log                            
+[2026-12-18 17:52:57] CO@38_Rapid_Ghosting.tem_anizay                       Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Rapid_Ghosting.tem_anizay.log                      
+[2026-12-18 17:52:57] CO@38_Rapid_Insertion.tem_anizay                      Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Rapid_Insertion.tem_anizay.log                     
+[2026-12-18 17:52:57] CO@38_Rosche_Blitz.WL_Rosche                          Migrate (FW3)      0        1 warnings                          Update_20261218_174741_CO@38_Rosche_Blitz.WL_Rosche.log                         
+[2026-12-18 17:52:57] CO@38_Ruha_Breakthrough.ruha                          Migrate (FW3)      0        1 warnings                          Update_20261218_174741_CO@38_Ruha_Breakthrough.ruha.log                         
+[2026-12-18 17:52:57] CO@38_Ruha_Lapimurto.Ruha                             Migrate (FW3)      0        1 warnings                          Update_20261218_174741_CO@38_Ruha_Lapimurto.Ruha.log                            
+[2026-12-18 17:52:57] CO@38_Sainte_Marie_Gap.Malden                         Migrate (FW3)      0        2 warnings                          Update_20261218_174741_CO@38_Sainte_Marie_Gap.Malden.log                        
+[2026-12-18 17:52:57] CO@38_Sand_Vault.swu_public_rhode_map                 Migrate (FW3)      0        1 warnings                          Update_20261218_174741_CO@38_Sand_Vault.swu_public_rhode_map.log                
+[2026-12-18 17:52:57] CO@38_Steel_Counter.Maksniemi                         Migrate (FW3)      0       22 warnings                          Update_20261218_174741_CO@38_Steel_Counter.Maksniemi.log                        
+[2026-12-18 17:52:57] CO@38_Stepping_Stones.tem_anizay                      Migrate (FW3)      0        1 warnings                          Update_20261218_174741_CO@38_Stepping_Stones.tem_anizay.log                     
+[2026-12-18 17:52:57] CO@38_Sumava_Initiation.brf_sumava                    Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Sumava_Initiation.brf_sumava.log                   
+[2026-12-18 17:52:57] CO@38_Thunder_Slam.IslaPera                           Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Thunder_Slam.IslaPera.log                          
+[2026-12-18 17:52:57] CO@38_Urban_Skirmish.swu_public_rhode_map             Migrate (FW3)      0        0 ok                                Update_20261218_174741_CO@38_Urban_Skirmish.swu_public_rhode_map.log            
+[2026-12-18 17:52:57] CO@38_Operation_Sugar_Glider.Tanoa                    Migrate (FW3)      0        0 skipped: mission.sqm is binarized                                                                                 
+[2026-12-18 17:52:57] Missions     : 41 updated, 0 with errors, 1 skipped
+[2026-12-18 17:52:57] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Batch_20261218_174741.log
+[2026-12-18 17:52:57] CSV (Excel)  : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Batch_20261218_174741.csv
+[2026-12-18 17:52:57] 
+[2026-12-18 17:52:57] Next: open each updated mission in 3DEN and save once (after a FW3 migration also run Configure Mission).

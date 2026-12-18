@@ -9,7 +9,7 @@
 	Returning Value:
 		None
 */
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -21,7 +21,7 @@ params [
 switch (_case) do {
 
 	case 1: {
-		waitUntil {sleep 1; !isNil "OKS_CreateZone"};
+		waitUntil {sleep 1; !isNil "OKS_fnc_CreateZone"};
 		//// START OF ZONE /////
 		[	Trigger_1,  // Name of Trigger used as Spawn Area
 			false, 		// DO NOT EDIT
@@ -50,7 +50,7 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,true      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 		//// END OF ZONE ////
  
 		/// Village 1
@@ -71,9 +71,9 @@ switch (_case) do {
 			["UK3CB_ADA_O_BMP1",[902.215,2748.21,1.5],92,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["ADM",1]],[7,["Hull_Flag_Hide",1]]]],
 			["UK3CB_ADA_O_BTR80",[1046.8,2659.52,1.5],358,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["ADA",1]],[7,["crate_l1_unhide",0,"crate_l2_unhide",1,"crate_l3_unhide",1,"crate_l4_unhide",0,"crate_r1_unhide",1,"crate_r2_unhide",1,"crate_r3_unhide",1,"crate_r4_unhide",1,"water_1_unhide",1,"water_2_unhide",1,"wheel_1_unhide",1,"wheel_2_unhide",1]]]]],[]] call GW_Common_fnc_spawnGroup;
 	
-		[AAA_1,east,false,1500,true] spawn GW_Ambient_AAA;
-		[AAA_2,east,false,1500,true] spawn GW_Ambient_AAA;
-		[AAA_3,east,false,1500,true] spawn GW_Ambient_AAA;
+		[AAA_1,east,false,1500,true] spawn OKS_fnc_Ambient_AAA;
+		[AAA_2,east,false,1500,true] spawn OKS_fnc_Ambient_AAA;
+		[AAA_3,east,false,1500,true] spawn OKS_fnc_Ambient_AAA;
 
 	};
 
@@ -82,7 +82,7 @@ switch (_case) do {
 		/// First Village Counter
 		[[],[["UK3CB_ADA_O_BMP1",[1790.05,1840.36,0],253,[["driver",-1,[]],["gunner",-1,[0]],["cargo",7,[1]],["cargo",6,[2]],["cargo",8,[3]],["cargo",9,[4]],["cargo",10,[5]],["cargo",11,[6]],["cargo",7,[7]]],[[6,["ADA",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",0,"crate_l3_unhide",0,"crate_r1_unhide",0,"crate_r2_unhide",0,"crate_r3_unhide",0,"wood_1_unhide",1,"maljutka_hide_source",1]]]]],[[[1617.22,1725.62,-1.90735e-006],[[0,"Move"]]],[[1319.55,1713.99,-1.90735e-006],[[0,"Move"]]],[[1169.48,1688.57,0],[[0,"SAD"]]]]] call GW_Common_fnc_spawnGroup;
 		
-		waitUntil {sleep 1; !isNil "OKS_CreateZone"};
+		waitUntil {sleep 1; !isNil "OKS_fnc_CreateZone"};
 		//// START OF ZONE /////
 		[	Trigger_2,  // Name of Trigger used as Spawn Area
 			false, 		// DO NOT EDIT
@@ -111,7 +111,7 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,true      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 		//// END OF ZONE ////
 		
 		[	Trigger_3,  // Name of Trigger used as Spawn Area
@@ -141,12 +141,12 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,true      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 		//// END OF ZONE ////	
 
 		/// Hunt 1
-		[hunt_1, spawn_1, HuntTrigger_1, 3,900,east,4,30] spawn NEKY_Hunt_HuntBase;
-		[hunt_4, spawn_4, HuntTrigger_1, 3,900,east,4,30] spawn NEKY_Hunt_HuntBase;
+		[hunt_1, spawn_1, HuntTrigger_1, 3,900,east,4,30] spawn OKS_fnc_Huntbase;
+		[hunt_4, spawn_4, HuntTrigger_1, 3,900,east,4,30] spawn OKS_fnc_Huntbase;
 	};
 	
 
@@ -181,7 +181,7 @@ switch (_case) do {
 		/// Counter-Attacks
 		{
 			if(alive _X) then {
-				[_X,5,independent,1500] spawn OKS_Rush_SpawnGroup;
+				[_X,"rush",5,independent,1500,[]] spawn OKS_fnc_Lambs_SpawnGroup;
 			};
 		} foreach [truck_1,truck_2];
 	};
@@ -219,12 +219,12 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,true      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 		//// END OF ZONE ////		
 
 		[[[[2379.56,2376.63,5.72205e-006],172,"Up",[]],[[2378.12,2400.75,0.397314],134,"Up",[]],[[2345.41,2413.17,5.72205e-006],235,"Up",[]],[[2332.26,2416.79,5.72205e-006],239,"Up",[]],[[2347.71,2448.97,5.72205e-006],240,"Up",[]],[[2364.64,2445.28,5.72205e-006],219,"Up",[]],[[2360.03,2431.12,5.72205e-006],260,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
-		[hunt_2, spawn_2, HuntTrigger_2, 3,900,east,["UK3CB_ADA_O_BTR60","UK3CB_ADA_O_M113_M2","UK3CB_ADA_O_BRDM2","UK3CB_ADA_O_Hilux_Spg9","UK3CB_ADA_O_LR_SPG9","UK3CB_ADA_O_BMP1"],30] spawn NEKY_Hunt_HuntBase;
-		[hunt_3, spawn_3, HuntTrigger_2, 3,900,east,["UK3CB_ADA_O_BTR60","UK3CB_ADA_O_M113_M2","UK3CB_ADA_O_BRDM2","UK3CB_ADA_O_Hilux_Spg9","UK3CB_ADA_O_LR_SPG9","UK3CB_ADA_O_BMP1"],30] spawn NEKY_Hunt_HuntBase;
+		[hunt_2, spawn_2, HuntTrigger_2, 3,900,east,["UK3CB_ADA_O_BTR60","UK3CB_ADA_O_M113_M2","UK3CB_ADA_O_BRDM2","UK3CB_ADA_O_Hilux_Spg9","UK3CB_ADA_O_LR_SPG9","UK3CB_ADA_O_BMP1"],30] spawn OKS_fnc_Huntbase;
+		[hunt_3, spawn_3, HuntTrigger_2, 3,900,east,["UK3CB_ADA_O_BTR60","UK3CB_ADA_O_M113_M2","UK3CB_ADA_O_BRDM2","UK3CB_ADA_O_Hilux_Spg9","UK3CB_ADA_O_LR_SPG9","UK3CB_ADA_O_BMP1"],30] spawn OKS_fnc_Huntbase;
 
 		Trigger_1 setVariable ["OKS_Disable_Dynamic_Civilians",true,true];
 		Trigger_2 setVariable ["OKS_Disable_Dynamic_Civilians",true,true];
@@ -238,11 +238,11 @@ switch (_case) do {
 		/// Counter-Attacks
 		{
 			if(alive _X) then {
-				[_X,3,independent,1500] spawn OKS_Rush_SpawnGroup;
+				[_X,"rush",3,independent,1500,[]] spawn OKS_fnc_Lambs_SpawnGroup;
 			};
 		} foreach [truck_1,truck_2,truck_3,truck_4,truck_5];
 
-		[convoy_1,convoy_2,convoy_3,east,[4,["UK3CB_ADA_O_BTR80a","UK3CB_ADR_O_LR_SPG9","UK3CB_ADA_O_Ural"], 6, 10],[true,6]] spawn OKS_Convoy_Spawn;
+		[convoy_1,convoy_2,convoy_3,east,[4,["UK3CB_ADA_O_BTR80a","UK3CB_ADR_O_LR_SPG9","UK3CB_ADA_O_Ural"], 6, 10],[true,6]] spawn OKS_fnc_Convoy_Spawn;
 
 		[	Trigger_5,  // Name of Trigger used as Spawn Area
 			false, 		// DO NOT EDIT
@@ -271,7 +271,7 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,true      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 		//// END OF ZONE ////	
 
 		[	Trigger_6,  // Name of Trigger used as Spawn Area
@@ -301,7 +301,7 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,true      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 		//// END OF ZONE ////			
 
 	};
@@ -311,10 +311,10 @@ switch (_case) do {
 		[[[[1695.64,2913.58,2.28882e-005],244,"Auto",[]],[[1670.69,2909.11,2.28882e-005],91,"Auto",[]],[[1679.82,2893.64,2.67029e-005],63,"Auto",[]],[[1680.39,2936.09,0],169,"Auto",[]],[[1698.97,2930.4,2.28882e-005],200,"Auto",[]]],[],[]] call GW_Common_fnc_spawnGroup;
 		[[[[1652.97,2930.7,2.28882e-005],145,"Auto",[]],[[1638.26,2927.67,2.28882e-005],10,"Auto",[]],[[1620.01,2906.59,0],62,"Auto",[]],[[1599.11,2928.89,2.28882e-005],98,"Auto",[]],[[1626.21,2940.95,0.160046],155,"Auto",[]]],[],[]] call GW_Common_fnc_spawnGroup;
 	
-		[hunt_4, spawn_2, HuntTrigger_3, 3,900,east,["UK3CB_ADA_O_BTR60","UK3CB_ADA_O_M113_M2","UK3CB_ADA_O_BRDM2","UK3CB_ADA_O_Hilux_Spg9","UK3CB_ADA_O_LR_SPG9","UK3CB_ADA_O_BMP1"],90] spawn NEKY_Hunt_HuntBase; sleep 30;
-		[hunt_5, spawn_3, HuntTrigger_3, 3,900,east,["UK3CB_ADA_O_BTR60","UK3CB_ADA_O_M113_M2","UK3CB_ADA_O_BRDM2","UK3CB_ADA_O_Hilux_Spg9","UK3CB_ADA_O_LR_SPG9","UK3CB_ADA_O_BMP1"],90] spawn NEKY_Hunt_HuntBase; sleep 30;
-		[hunt_6, spawn_2, HuntTrigger_3, 3,900,east,["UK3CB_ADA_O_BTR60","UK3CB_ADA_O_M113_M2","UK3CB_ADA_O_BRDM2","UK3CB_ADA_O_Hilux_Spg9","UK3CB_ADA_O_LR_SPG9","UK3CB_ADA_O_BMP1"],90] spawn NEKY_Hunt_HuntBase; sleep 30;
-		[hunt_7, spawn_3, HuntTrigger_3, 3,900,east,["UK3CB_ADA_O_BTR60","UK3CB_ADA_O_M113_M2","UK3CB_ADA_O_BRDM2","UK3CB_ADA_O_Hilux_Spg9","UK3CB_ADA_O_LR_SPG9","UK3CB_ADA_O_BMP1"],90] spawn NEKY_Hunt_HuntBase; sleep 30;
+		[hunt_4, spawn_2, HuntTrigger_3, 3,900,east,["UK3CB_ADA_O_BTR60","UK3CB_ADA_O_M113_M2","UK3CB_ADA_O_BRDM2","UK3CB_ADA_O_Hilux_Spg9","UK3CB_ADA_O_LR_SPG9","UK3CB_ADA_O_BMP1"],90] spawn OKS_fnc_Huntbase; sleep 30;
+		[hunt_5, spawn_3, HuntTrigger_3, 3,900,east,["UK3CB_ADA_O_BTR60","UK3CB_ADA_O_M113_M2","UK3CB_ADA_O_BRDM2","UK3CB_ADA_O_Hilux_Spg9","UK3CB_ADA_O_LR_SPG9","UK3CB_ADA_O_BMP1"],90] spawn OKS_fnc_Huntbase; sleep 30;
+		[hunt_6, spawn_2, HuntTrigger_3, 3,900,east,["UK3CB_ADA_O_BTR60","UK3CB_ADA_O_M113_M2","UK3CB_ADA_O_BRDM2","UK3CB_ADA_O_Hilux_Spg9","UK3CB_ADA_O_LR_SPG9","UK3CB_ADA_O_BMP1"],90] spawn OKS_fnc_Huntbase; sleep 30;
+		[hunt_7, spawn_3, HuntTrigger_3, 3,900,east,["UK3CB_ADA_O_BTR60","UK3CB_ADA_O_M113_M2","UK3CB_ADA_O_BRDM2","UK3CB_ADA_O_Hilux_Spg9","UK3CB_ADA_O_LR_SPG9","UK3CB_ADA_O_BMP1"],90] spawn OKS_fnc_Huntbase; sleep 30;
 	};
 
 	case 8: {
@@ -346,7 +346,7 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,true      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 		//// END OF ZONE ////			
 
 		[[[[917.933,2604.14,0],89,"Auto",[]],[[901.852,2619.49,0],82,"Auto",[]],[[879.548,2592.09,0],152,"Auto",[]],[[877.553,2631.47,0],34,"Auto",[]]],[],[]] call GW_Common_fnc_spawnGroup;

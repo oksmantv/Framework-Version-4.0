@@ -1,0 +1,5 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:52:19","Apply","CO@38_Sainte_Marie_Gap.Malden","mission.sqm","18110","DELETE","<unnamed> (id 2540)  DAPS_Options (no vanilla equivalent)","","2540","DAPS_Options","","","[4753, 6795]",""
+"2026-12-18 17:52:19","Apply","CO@38_Sainte_Marie_Gap.Malden","mission.sqm","18216","DELETE","<unnamed> (id 2541)  DAPS_AssignAPS (no vanilla equivalent)","","2541","DAPS_AssignAPS","","","[4753, 6783]",""
+"2026-12-18 17:52:19","Apply","CO@38_Sainte_Marie_Gap.Malden","mission.sqm","53","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:52:19","Apply","CO@38_Sainte_Marie_Gap.Malden","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_175219\CO@38_Sainte_Marie_Gap.Malden\mission.sqm"

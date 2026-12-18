@@ -1,0 +1,8 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:51:23","Apply","CO@38_Rosche_Blitz.WL_Rosche","mission.sqm","19123","DELETE","<unnamed> (id 2540)  DAPS_Options (no vanilla equivalent)","","2540","DAPS_Options","","","[3466, 1060]",""
+"2026-12-18 17:51:23","Apply","CO@38_Rosche_Blitz.WL_Rosche","mission.sqm","19176","DELETE","<unnamed> (id 2541)  DAPS_AssignAPS (no vanilla equivalent)","","2541","DAPS_AssignAPS","","","[3466, 1048]",""
+"2026-12-18 17:51:23","Apply","CO@38_Rosche_Blitz.WL_Rosche","mission.sqm","20514","DELETE","<unnamed> (id 2978)  DAPS_AssignAPS (no vanilla equivalent)","","2978","DAPS_AssignAPS","","","[3080, 1069]",""
+"2026-12-18 17:51:23","Apply","CO@38_Rosche_Blitz.WL_Rosche","mission.sqm","25106","UNLINK","Sync link: 'mhq_4' (id 2977) rhsusf_m113_usarmy_supply <-> <unnamed> (id 2978) DAPS_AssignAPS","","","","","","","removed because the linked object was deleted"
+"2026-12-18 17:51:23","Apply","CO@38_Rosche_Blitz.WL_Rosche","mission.sqm","25116","UNLINK","Sync link: <unnamed> (id 2976) rhsusf_stryker_m1132_m2_wd <-> <unnamed> (id 2978) DAPS_AssignAPS","","","","","","","removed because the linked object was deleted"
+"2026-12-18 17:51:23","Apply","CO@38_Rosche_Blitz.WL_Rosche","mission.sqm","56","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:51:24","Apply","CO@38_Rosche_Blitz.WL_Rosche","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_175123\CO@38_Rosche_Blitz.WL_Rosche\mission.sqm"

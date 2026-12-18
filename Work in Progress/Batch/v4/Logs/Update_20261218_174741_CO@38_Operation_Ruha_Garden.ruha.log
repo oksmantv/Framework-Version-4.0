@@ -1,0 +1,132 @@
+﻿[2026-12-18 17:50:48] ====================================================================
+[2026-12-18 17:50:48]  GOL Framework 4 - Mission update
+[2026-12-18 17:50:48] ====================================================================
+[2026-12-18 17:50:48] Mission      : CO@38_Operation_Ruha_Garden.ruha
+[2026-12-18 17:50:48] Path         : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Operation_Ruha_Garden.ruha
+[2026-12-18 17:50:48] Detected     : Framework 3 (no FW4 version.hpp)  ->  FULL MIGRATION
+[2026-12-18 17:50:48] Template     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\GOL_FRAMEWORK_2021\GOL_Framework_2021.VR  (Framework 4.0.0.151226) (from batch)
+[2026-12-18 17:50:48] Backup       : none (skipped by user)
+[2026-12-18 17:50:48] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Operation_Ruha_Garden.ruha.log
+[2026-12-18 17:50:48] 
+[2026-12-18 17:50:48] Steps:
+[2026-12-18 17:50:48]   1. Stage selected FW3 gear kits
+[2026-12-18 17:50:48]   2. Remove FW3 folders
+[2026-12-18 17:50:48]   3. Remove FW3 files
+[2026-12-18 17:50:48]   4. Copy FW4 template files
+[2026-12-18 17:50:48]   5. Check init.sqf (keep mission code / replace old framework init)
+[2026-12-18 17:50:48]   6. Restore selected kits into CustomGear
+[2026-12-18 17:50:48]   7. Convert legacy objects (flags, crates, helipads, HCs, triggers)
+[2026-12-18 17:50:48]   8. Update mission.sqm, spawnList.sqf, init.sqf, Description.ext
+[2026-12-18 17:50:48]   9. Repair text damaged by older updaters (special characters, renamed settings)
+[2026-12-18 17:50:48]   10. Replace banned gear in CustomGear kits (HLC)
+[2026-12-18 17:50:48]   11. Obsolete mod sweep (v4\ObsoleteMods)
+[2026-12-18 17:50:48] 
+[2026-12-18 17:50:48] Deleted      : Core\ Modules\ Gear\ Scripts\, FW3 root files, loadimage.jpg, CurrentAddonOptionsImportSettings.txt
+[2026-12-18 17:50:48] Replaced     : Gear\, version.hpp, Description.ext (from template)
+[2026-12-18 17:50:48] Kept         : CustomGear\ (selected FW3 kits go into CUSTOM-W/E/I), spawnList.sqf, mission.sqm (updated in place)
+[2026-12-18 17:50:48] init.sqf     : kept if it has the "Initialization script for FW." header, otherwise replaced (original in v4\Logs)
+[2026-12-18 17:50:48] 
+[2026-12-18 17:50:48] === Step 1/11: Stage selected FW3 gear kits ===
+[2026-12-18 17:50:48]   Created temporary selected-kit backup directory.
+[2026-12-18 17:50:48]   Staged gw_gear_blufor kit 'BAF-W' for CustomGear\CUSTOM-W.sqf.
+[2026-12-18 17:50:48]   Staged gw_gear_opfor kit 'INSURGENT-CHDKZ' for CustomGear\CUSTOM-E.sqf.
+[2026-12-18 17:50:48]   Staged gw_gear_independent kit 'RUSSIAN-W' for CustomGear\CUSTOM-I.sqf.
+[2026-12-18 17:50:48] 
+[2026-12-18 17:50:48] === Step 2/11: Remove FW3 folders ===
+[2026-12-18 17:50:48]   DELETE       Modules\  | 70 file(s)
+[2026-12-18 17:50:48] 
+[2026-12-18 17:50:48] === Step 3/11: Remove FW3 files ===
+[2026-12-18 17:50:48]   Nothing to delete.
+[2026-12-18 17:50:48] 
+[2026-12-18 17:50:48] === Step 4/11: Copy FW4 template files ===
+[2026-12-18 17:50:48]   COPY         CustomGear\  | 7 file(s) from template
+[2026-12-18 17:50:49]   COPY         Gear\  | 8 file(s) from template
+[2026-12-18 17:50:49]   COPY         Description.ext  | fresh FW4 copy (briefing name + author are filled in later)
+[2026-12-18 17:50:49]   KEEP         mission.sqm  | mission file - not touched
+[2026-12-18 17:50:49]   KEEP         spawnList.sqf  | mission file - not touched
+[2026-12-18 17:50:49]   COPY         version.hpp  | from template
+[2026-12-18 17:50:49] 
+[2026-12-18 17:50:49] === Step 5/11: Check init.sqf (keep mission code / replace old framework init) ===
+[2026-12-18 17:50:49]   COPY         init.sqf  | missing - fresh template copy
+[2026-12-18 17:50:49] 
+[2026-12-18 17:50:49] === Step 6/11: Restore selected kits into CustomGear ===
+[2026-12-18 17:50:49]   RESTORE      CustomGear\CUSTOM-W.sqf  | selected FW3 kit
+[2026-12-18 17:50:49]   UPDATE       gw_gear_blufor = CUSTOM-W  | mission.sqm
+[2026-12-18 17:50:49]   RESTORE      CustomGear\CUSTOM-E.sqf  | selected FW3 kit
+[2026-12-18 17:50:49]   UPDATE       gw_gear_opfor = CUSTOM-E  | mission.sqm
+[2026-12-18 17:50:49]   RESTORE      CustomGear\CUSTOM-I.sqf  | selected FW3 kit
+[2026-12-18 17:50:49]   UPDATE       gw_gear_independent = CUSTOM-I  | mission.sqm
+[2026-12-18 17:50:49]   Saved updated GW Gear addon options to mission.sqm.
+[2026-12-18 17:50:49]   Removed temporary selected-kit backup directory.
+[2026-12-18 17:50:49] 
+[2026-12-18 17:50:49] === Step 7/11: Convert legacy objects (flags, crates, helipads, HCs, triggers) ===
+[2026-12-18 17:50:51]   REPLACE      mission.sqm:21222  'AirSpawn_1' Land_HelipadCivil_F -> GOL_Helipad  | Service helipad
+[2026-12-18 17:50:51]   REPLACE      mission.sqm:21257  'AirSpawn_2' Land_HelipadCivil_F -> GOL_Helipad  | Service helipad
+[2026-12-18 17:50:51]   REPLACE      mission.sqm:21292  'AirSpawn_3' Land_HelipadCivil_F -> GOL_Helipad  | Service helipad
+[2026-12-18 17:50:51]   REPLACE      mission.sqm:23630  'flag_west_1' Flag_Blue_F -> GOL_Flag_Hellfish  | Staging flag
+[2026-12-18 17:50:51]   REPLACE      mission.sqm:23726  'flag_west_2' Flag_Blue_F -> GOL_Flagpole_AAC  | FARP flag
+[2026-12-18 17:50:51]   UPDATE       mission.sqm:20644  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:50:51]   UPDATE       mission.sqm:20665  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:50:51]   UPDATE       mission.sqm:20683  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:50:51]   UPDATE       mission.sqm:20705  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:50:51]   UPDATE       mission.sqm:20727  trigger 'SpawnTrigger_4'  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:50:51]   UPDATE       mission.sqm:20751  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:50:51]   UPDATE       mission.sqm:20773  trigger 'spawnTrigger_7'  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:50:51]   UPDATE       mission.sqm:20796  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:50:51] 
+[2026-12-18 17:50:51] === Step 8/11: Update mission.sqm, spawnList.sqf, init.sqf, Description.ext ===
+[2026-12-18 17:50:51]   Starting mission processing in: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Operation_Ruha_Garden.ruha
+[2026-12-18 17:50:51]   Loaded mission.sqm
+[2026-12-18 17:50:51]   Loaded Description.ext
+[2026-12-18 17:50:51]   Parsed folder name: CO@38_Operation_Ruha_Garden.ruha
+[2026-12-18 17:50:51]   Extracted briefingName: Operation Ruha Garden
+[2026-12-18 17:50:51]   Map: ruha
+[2026-12-18 17:50:51]   init.sqf: no legacy calls found
+[2026-12-18 17:50:51]   UPDATE       spawnList.sqf  | legacy script calls rewritten
+[2026-12-18 17:50:51]   Processing mission.sqm rewrites...
+[2026-12-18 17:50:51]   mission.sqm: structured rewrites done
+[2026-12-18 17:50:51]   mission.sqm: removed confirmed unused addon references
+[2026-12-18 17:50:52]   mission.sqm: string replacements done
+[2026-12-18 17:50:52]   mission.sqm: structured rewrites (post-replacements) done
+[2026-12-18 17:50:52]   mission.sqm: image path fixes done
+[2026-12-18 17:50:52]   mission.sqm: legacy line removal done
+[2026-12-18 17:50:52]   Reset GW_isConfigured to 0 (false) to trigger first-time setup
+[2026-12-18 17:50:52]   Extracted author from mission.sqm: Oksman
+[2026-12-18 17:50:52]   Updated BRIEFING_NAME to 'Operation Ruha Garden' in Description.ext
+[2026-12-18 17:50:52]   Updated author to 'Oksman' in Description.ext
+[2026-12-18 17:50:53]   UPDATE       Description.ext  | briefing name / author filled in
+[2026-12-18 17:50:53]   Saving mission.sqm...
+[2026-12-18 17:50:53]   UPDATE       mission.sqm  | legacy classnames, inits and images rewritten
+[2026-12-18 17:50:53] 
+[2026-12-18 17:50:53] === Step 9/11: Repair text damaged by older updaters (special characters, renamed settings) ===
+[2026-12-18 17:50:53]   UPDATE       mission.sqm  | 3 broken special character(s) repaired
+[2026-12-18 17:50:53] 
+[2026-12-18 17:50:53] === Step 10/11: Replace banned gear in CustomGear kits (HLC) ===
+[2026-12-18 17:50:53]   No banned gear found.
+[2026-12-18 17:50:53] 
+[2026-12-18 17:50:53] === Step 11/11: Obsolete mod sweep (v4\ObsoleteMods) ===
+[2026-12-18 17:50:55]   UPDATE       mission.sqm  | 10 obsolete mod change(s)
+[2026-12-18 17:50:55]   Sweep log: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Operation_Ruha_Garden.ruha.log
+[2026-12-18 17:50:55] 
+[2026-12-18 17:50:55] === Summary ===
+[2026-12-18 17:50:55] Step Title                                                                        Changes Status
+[2026-12-18 17:50:55] ---- -----                                                                        ------- ------
+[2026-12-18 17:50:55]    1 Stage selected FW3 gear kits                                                       0 ok    
+[2026-12-18 17:50:55]    2 Remove FW3 folders                                                                 1 ok    
+[2026-12-18 17:50:55]    3 Remove FW3 files                                                                   0 ok    
+[2026-12-18 17:50:55]    4 Copy FW4 template files                                                            4 ok    
+[2026-12-18 17:50:55]    5 Check init.sqf (keep mission code / replace old framework init)                    1 ok    
+[2026-12-18 17:50:55]    6 Restore selected kits into CustomGear                                              6 ok    
+[2026-12-18 17:50:55]    7 Convert legacy objects (flags, crates, helipads, HCs, triggers)                   13 ok    
+[2026-12-18 17:50:55]    8 Update mission.sqm, spawnList.sqf, init.sqf, Description.ext                       3 ok    
+[2026-12-18 17:50:55]    9 Repair text damaged by older updaters (special characters, renamed settings)       1 ok    
+[2026-12-18 17:50:55]   10 Replace banned gear in CustomGear kits (HLC)                                       0 ok    
+[2026-12-18 17:50:55]   11 Obsolete mod sweep (v4\ObsoleteMods)                                               1 ok    
+[2026-12-18 17:50:55] Actions      : COPY 5, DELETE 1, KEEP 2, REPLACE 5, RESTORE 3, UPDATE 16
+[2026-12-18 17:50:55] Warnings     : 0
+[2026-12-18 17:50:55] Errors       : 0
+[2026-12-18 17:50:55] Backup       : none (skipped by user)
+[2026-12-18 17:50:55] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Operation_Ruha_Garden.ruha.log
+[2026-12-18 17:50:55] CSV (Excel)  : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Operation_Ruha_Garden.ruha.csv
+[2026-12-18 17:50:55] 
+[2026-12-18 17:50:55] Next: open the mission in 3DEN, save once and run Configure Mission (GW validation).

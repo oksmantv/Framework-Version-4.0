@@ -9,7 +9,7 @@
 	Returning Value:
 		None
 */
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -78,7 +78,7 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,true      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 		//// END OF ZONE ////
 	
 	};
@@ -119,13 +119,13 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,true      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 		//// END OF ZONE ////	
 
-		[HuntBase_1, HuntSpawn_1, NEKY_Hunt_Trigger_1, 10,900,east,6,30] spawn NEKY_Hunt_HuntBase;
-		[HuntBase_2, HuntSpawn_2, NEKY_Hunt_Trigger_1, 10,900,east,6,30] spawn NEKY_Hunt_HuntBase;
-		[HuntBase_3, HuntSpawn_3, NEKY_Hunt_Trigger_1, 10,900,east,6,30] spawn NEKY_Hunt_HuntBase;
-		[HuntBase_4, HuntSpawn_4, NEKY_Hunt_Trigger_1, 10,900,east,6,30] spawn NEKY_Hunt_HuntBase;
+		[HuntBase_1, HuntSpawn_1, NEKY_Hunt_Trigger_1, 10,900,east,6,30] spawn OKS_fnc_Huntbase;
+		[HuntBase_2, HuntSpawn_2, NEKY_Hunt_Trigger_1, 10,900,east,6,30] spawn OKS_fnc_Huntbase;
+		[HuntBase_3, HuntSpawn_3, NEKY_Hunt_Trigger_1, 10,900,east,6,30] spawn OKS_fnc_Huntbase;
+		[HuntBase_4, HuntSpawn_4, NEKY_Hunt_Trigger_1, 10,900,east,6,30] spawn OKS_fnc_Huntbase;
 	
 	};
 
@@ -168,12 +168,12 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,true      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 		//// END OF ZONE ////
 
-		[HuntBase_5, HuntSpawn_5, NEKY_Hunt_Trigger_2, 10,900,east,6,30] spawn NEKY_Hunt_HuntBase;
-		[HuntBase_6, HuntSpawn_6, NEKY_Hunt_Trigger_2, 10,900,east,6,30] spawn NEKY_Hunt_HuntBase;
-		[HuntBase_7, HuntSpawn_7, NEKY_Hunt_Trigger_2, 10,900,east,6,30] spawn NEKY_Hunt_HuntBase;
+		[HuntBase_5, HuntSpawn_5, NEKY_Hunt_Trigger_2, 10,900,east,6,30] spawn OKS_fnc_Huntbase;
+		[HuntBase_6, HuntSpawn_6, NEKY_Hunt_Trigger_2, 10,900,east,6,30] spawn OKS_fnc_Huntbase;
+		[HuntBase_7, HuntSpawn_7, NEKY_Hunt_Trigger_2, 10,900,east,6,30] spawn OKS_fnc_Huntbase;
 
 	};
 
@@ -216,7 +216,7 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,true      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 		//// END OF ZONE ////
 
 	};

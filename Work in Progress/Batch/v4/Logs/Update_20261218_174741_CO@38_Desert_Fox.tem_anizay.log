@@ -1,0 +1,156 @@
+﻿[2026-12-18 17:48:37] ====================================================================
+[2026-12-18 17:48:37]  GOL Framework 4 - Mission update
+[2026-12-18 17:48:37] ====================================================================
+[2026-12-18 17:48:37] Mission      : CO@38_Desert_Fox.tem_anizay
+[2026-12-18 17:48:37] Path         : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Desert_Fox.tem_anizay
+[2026-12-18 17:48:37] Detected     : Framework 3 (no FW4 version.hpp)  ->  FULL MIGRATION
+[2026-12-18 17:48:37] Template     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\GOL_FRAMEWORK_2021\GOL_Framework_2021.VR  (Framework 4.0.0.151226) (from batch)
+[2026-12-18 17:48:37] Backup       : none (skipped by user)
+[2026-12-18 17:48:37] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Desert_Fox.tem_anizay.log
+[2026-12-18 17:48:37] 
+[2026-12-18 17:48:37] Steps:
+[2026-12-18 17:48:37]   1. Stage selected FW3 gear kits
+[2026-12-18 17:48:37]   2. Remove FW3 folders
+[2026-12-18 17:48:37]   3. Remove FW3 files
+[2026-12-18 17:48:37]   4. Copy FW4 template files
+[2026-12-18 17:48:37]   5. Check init.sqf (keep mission code / replace old framework init)
+[2026-12-18 17:48:37]   6. Restore selected kits into CustomGear
+[2026-12-18 17:48:37]   7. Convert legacy objects (flags, crates, helipads, HCs, triggers)
+[2026-12-18 17:48:37]   8. Update mission.sqm, spawnList.sqf, init.sqf, Description.ext
+[2026-12-18 17:48:37]   9. Repair text damaged by older updaters (special characters, renamed settings)
+[2026-12-18 17:48:37]   10. Replace banned gear in CustomGear kits (HLC)
+[2026-12-18 17:48:37]   11. Obsolete mod sweep (v4\ObsoleteMods)
+[2026-12-18 17:48:37] 
+[2026-12-18 17:48:37] Deleted      : Core\ Modules\ Gear\ Scripts\, FW3 root files, loadimage.jpg, CurrentAddonOptionsImportSettings.txt
+[2026-12-18 17:48:37] Replaced     : Gear\, version.hpp, Description.ext (from template)
+[2026-12-18 17:48:37] Kept         : CustomGear\ (selected FW3 kits go into CUSTOM-W/E/I), spawnList.sqf, mission.sqm (updated in place)
+[2026-12-18 17:48:37] init.sqf     : kept if it has the "Initialization script for FW." header, otherwise replaced (original in v4\Logs)
+[2026-12-18 17:48:37] 
+[2026-12-18 17:48:37] === Step 1/11: Stage selected FW3 gear kits ===
+[2026-12-18 17:48:37]   WARN         Gear backup warning: could not determine gw_gear_blufor from mission.sqm.
+[2026-12-18 17:48:37]   WARN         Gear backup warning: could not determine gw_gear_opfor from mission.sqm.
+[2026-12-18 17:48:37]   WARN         Gear backup warning: could not determine gw_gear_independent from mission.sqm.
+[2026-12-18 17:48:37] 
+[2026-12-18 17:48:37] === Step 2/11: Remove FW3 folders ===
+[2026-12-18 17:48:37]   DELETE       Core\  | 3 file(s)
+[2026-12-18 17:48:37]   DELETE       Modules\  | 103 file(s)
+[2026-12-18 17:48:37]   DELETE       Scripts\  | 164 file(s)
+[2026-12-18 17:48:37] 
+[2026-12-18 17:48:37] === Step 3/11: Remove FW3 files ===
+[2026-12-18 17:48:37]   DELETE       Description.ext
+[2026-12-18 17:48:37]   DELETE       initPlayerLocal.sqf
+[2026-12-18 17:48:37]   DELETE       script_Component.hpp
+[2026-12-18 17:48:37] 
+[2026-12-18 17:48:37] === Step 4/11: Copy FW4 template files ===
+[2026-12-18 17:48:37]   COPY         CustomGear\  | 7 file(s) from template
+[2026-12-18 17:48:37]   COPY         Gear\  | 8 file(s) from template
+[2026-12-18 17:48:37]   COPY         Description.ext  | fresh FW4 copy (briefing name + author are filled in later)
+[2026-12-18 17:48:37]   KEEP         mission.sqm  | mission file - not touched
+[2026-12-18 17:48:37]   KEEP         spawnList.sqf  | mission file - not touched
+[2026-12-18 17:48:37]   COPY         version.hpp  | from template
+[2026-12-18 17:48:37] 
+[2026-12-18 17:48:37] === Step 5/11: Check init.sqf (keep mission code / replace old framework init) ===
+[2026-12-18 17:48:37]   REPLACE      init.sqf  | old framework init (no 'Initialization script for FW.' header) - fresh template copy
+[2026-12-18 17:48:37]   WARN         Old init.sqf replaced - move mission-specific code (tasks etc.) back by hand  | original: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\init_original_20261218_174837.sqf
+[2026-12-18 17:48:37] 
+[2026-12-18 17:48:37] === Step 6/11: Restore selected kits into CustomGear ===
+[2026-12-18 17:48:37]   WARN         Selected-kit restore skipped: no staged legacy kits were found.
+[2026-12-18 17:48:37] 
+[2026-12-18 17:48:37] === Step 7/11: Convert legacy objects (flags, crates, helipads, HCs, triggers) ===
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:25745  'gearbox' Box_NATO_Equip_F -> GOL_GearBox_WEST  | Gear box; init cleared (set by the class)
+[2026-12-18 17:48:39]   WARN         mission.sqm:25788  Box_Syndicate_WpsLaunch_F  | gear init 'med_box' on a classname the mapper does not convert - check by hand
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:25830  B_supplyCrate_F -> GOL_SquadResupplybox_WEST  | Squad resupply; init cleared (set by the class)
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:25849  'flag_west_1' Flag_Blue_F -> GOL_Flag_Hellfish  | Staging flag
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:26021  Box_Syndicate_Wps_F -> GOL_SpecialistResupplybox_WEST  | Specialist resupply; init cleared (set by the class)
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:26063  Box_Syndicate_Wps_F -> GOL_SpecialistResupplybox_WEST  | Specialist resupply; init cleared (set by the class)
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:26105  Box_Syndicate_Wps_F -> GOL_SpecialistResupplybox_WEST  | Specialist resupply; init cleared (set by the class)
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:26147  Box_Syndicate_Wps_F -> GOL_SpecialistResupplybox_WEST  | Specialist resupply; init cleared (set by the class)
+[2026-12-18 17:48:39]   WARN         mission.sqm:26189  Box_Syndicate_WpsLaunch_F  | gear init 'tiny_box' on a classname the mapper does not convert - check by hand
+[2026-12-18 17:48:39]   WARN         mission.sqm:26231  Box_Syndicate_WpsLaunch_F  | gear init 'tiny_box' on a classname the mapper does not convert - check by hand
+[2026-12-18 17:48:39]   WARN         mission.sqm:26273  Box_Syndicate_WpsLaunch_F  | gear init 'tiny_box' on a classname the mapper does not convert - check by hand
+[2026-12-18 17:48:39]   WARN         mission.sqm:26315  Box_Syndicate_WpsLaunch_F  | gear init 'tiny_box' on a classname the mapper does not convert - check by hand
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:26357  Box_Syndicate_Wps_F -> GOL_SpecialistResupplybox_WEST  | Specialist resupply; init cleared (set by the class)
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:26399  Box_Syndicate_Wps_F -> GOL_SpecialistResupplybox_WEST  | Specialist resupply; init cleared (set by the class)
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:26441  Box_Syndicate_Wps_F -> GOL_SpecialistResupplybox_WEST  | Specialist resupply; init cleared (set by the class)
+[2026-12-18 17:48:39]   WARN         mission.sqm:26483  Box_Syndicate_WpsLaunch_F  | gear init 'tiny_box' on a classname the mapper does not convert - check by hand
+[2026-12-18 17:48:39]   WARN         mission.sqm:26525  Box_Syndicate_WpsLaunch_F  | gear init 'tiny_box' on a classname the mapper does not convert - check by hand
+[2026-12-18 17:48:39]   WARN         mission.sqm:26567  Box_Syndicate_WpsLaunch_F  | gear init 'tiny_box' on a classname the mapper does not convert - check by hand
+[2026-12-18 17:48:39]   WARN         mission.sqm:26609  Box_Syndicate_WpsLaunch_F  | gear init 'tiny_box' on a classname the mapper does not convert - check by hand
+[2026-12-18 17:48:39]   WARN         mission.sqm:26651  Box_Syndicate_WpsLaunch_F  | gear init 'tiny_box' on a classname the mapper does not convert - check by hand
+[2026-12-18 17:48:39]   WARN         mission.sqm:26693  Box_Syndicate_WpsLaunch_F  | gear init 'tiny_box' on a classname the mapper does not convert - check by hand
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:26735  B_supplyCrate_F -> GOL_SquadResupplybox_WEST  | Squad resupply; init cleared (set by the class)
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:26754  B_supplyCrate_F -> GOL_SquadResupplybox_WEST  | Squad resupply; init cleared (set by the class)
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:26773  B_supplyCrate_F -> GOL_SquadResupplybox_WEST  | Squad resupply; init cleared (set by the class)
+[2026-12-18 17:48:39]   UPDATE       mission.sqm:27258  'mhq_1' B_APC_Tracked_01_CRV_F  | Player vehicle; init: removed [this] execVM "Scripts\OKS_Vehicles\OKS_Mechanized.sqf"
+[2026-12-18 17:48:39]   UPDATE       mission.sqm:27353  'mhq_2' B_APC_Tracked_01_CRV_F  | Player vehicle; init: removed [this] execVM "Scripts\OKS_Vehicles\OKS_Mechanized.sqf"
+[2026-12-18 17:48:39]   UPDATE       mission.sqm:27448  'mhq_3' B_APC_Tracked_01_CRV_F  | Player vehicle; init: removed [this] execVM "Scripts\OKS_Vehicles\OKS_Mechanized.sqf"
+[2026-12-18 17:48:39]   UPDATE       mission.sqm:27543  'mhq_4' B_APC_Tracked_01_CRV_F  | Player vehicle; init: removed [this] execVM "Scripts\OKS_Vehicles\OKS_Mechanized.sqf"
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:27636  CargoNet_01_box_F -> GOL_MobileServiceStation  | Mobile service station; init cleared (set by the class)
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:27677  Land_HelipadCivil_F -> GOL_Helipad  | Service helipad; init cleared (set by the class)
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:27731  Land_HelipadCivil_F -> GOL_Helipad  | Service helipad; init cleared (set by the class)
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:27760  Land_HelipadCivil_F -> GOL_Helipad  | Service helipad; init cleared (set by the class)
+[2026-12-18 17:48:39]   REPLACE      mission.sqm:27789  Land_HelipadCivil_F -> GOL_Helipad  | Service helipad; init cleared (set by the class)
+[2026-12-18 17:48:39]   UPDATE       mission.sqm:30087  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:39]   UPDATE       mission.sqm:30107  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:39]   UPDATE       mission.sqm:30127  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:39]   UPDATE       mission.sqm:30144  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:39]   UPDATE       mission.sqm:30161  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:39]   UPDATE       mission.sqm:30181  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:39]   UPDATE       mission.sqm:30200  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:39] 
+[2026-12-18 17:48:39] === Step 8/11: Update mission.sqm, spawnList.sqf, init.sqf, Description.ext ===
+[2026-12-18 17:48:39]   Starting mission processing in: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Desert_Fox.tem_anizay
+[2026-12-18 17:48:39]   Loaded mission.sqm
+[2026-12-18 17:48:39]   Loaded Description.ext
+[2026-12-18 17:48:39]   Parsed folder name: CO@38_Desert_Fox.tem_anizay
+[2026-12-18 17:48:39]   Extracted briefingName: Desert Fox
+[2026-12-18 17:48:39]   Map: tem_anizay
+[2026-12-18 17:48:39]   init.sqf: no legacy calls found
+[2026-12-18 17:48:39]   UPDATE       spawnList.sqf  | legacy script calls rewritten
+[2026-12-18 17:48:39]   Processing mission.sqm rewrites...
+[2026-12-18 17:48:39]   mission.sqm: structured rewrites done
+[2026-12-18 17:48:39]   mission.sqm: removed confirmed unused addon references
+[2026-12-18 17:48:39]   mission.sqm: string replacements done
+[2026-12-18 17:48:39]   mission.sqm: structured rewrites (post-replacements) done
+[2026-12-18 17:48:41]   mission.sqm: image path fixes done
+[2026-12-18 17:48:41]   mission.sqm: legacy line removal done
+[2026-12-18 17:48:41]   Reset GW_isConfigured to 0 (false) to trigger first-time setup
+[2026-12-18 17:48:41]   Extracted author from mission.sqm: Oksman
+[2026-12-18 17:48:41]   Updated BRIEFING_NAME to 'Desert Fox' in Description.ext
+[2026-12-18 17:48:41]   Updated author to 'Oksman' in Description.ext
+[2026-12-18 17:48:41]   UPDATE       Description.ext  | briefing name / author filled in
+[2026-12-18 17:48:41]   Saving mission.sqm...
+[2026-12-18 17:48:41]   UPDATE       mission.sqm  | legacy classnames, inits and images rewritten
+[2026-12-18 17:48:41] 
+[2026-12-18 17:48:41] === Step 9/11: Repair text damaged by older updaters (special characters, renamed settings) ===
+[2026-12-18 17:48:42]   Nothing to repair.
+[2026-12-18 17:48:42] 
+[2026-12-18 17:48:42] === Step 10/11: Replace banned gear in CustomGear kits (HLC) ===
+[2026-12-18 17:48:42]   No banned gear found.
+[2026-12-18 17:48:42] 
+[2026-12-18 17:48:42] === Step 11/11: Obsolete mod sweep (v4\ObsoleteMods) ===
+[2026-12-18 17:48:43]   UPDATE       mission.sqm  | 3 obsolete mod change(s)
+[2026-12-18 17:48:43]   Sweep log: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Desert_Fox.tem_anizay.log
+[2026-12-18 17:48:43] 
+[2026-12-18 17:48:43] === Summary ===
+[2026-12-18 17:48:43] Step Title                                                                        Changes Status       
+[2026-12-18 17:48:43] ---- -----                                                                        ------- ------       
+[2026-12-18 17:48:43]    1 Stage selected FW3 gear kits                                                       0 warnings (3) 
+[2026-12-18 17:48:43]    2 Remove FW3 folders                                                                 3 ok           
+[2026-12-18 17:48:43]    3 Remove FW3 files                                                                   3 ok           
+[2026-12-18 17:48:43]    4 Copy FW4 template files                                                            4 ok           
+[2026-12-18 17:48:43]    5 Check init.sqf (keep mission code / replace old framework init)                    1 warnings (1) 
+[2026-12-18 17:48:43]    6 Restore selected kits into CustomGear                                              0 warnings (1) 
+[2026-12-18 17:48:43]    7 Convert legacy objects (flags, crates, helipads, HCs, triggers)                   29 warnings (11)
+[2026-12-18 17:48:43]    8 Update mission.sqm, spawnList.sqf, init.sqf, Description.ext                       3 ok           
+[2026-12-18 17:48:43]    9 Repair text damaged by older updaters (special characters, renamed settings)       0 ok           
+[2026-12-18 17:48:43]   10 Replace banned gear in CustomGear kits (HLC)                                       0 ok           
+[2026-12-18 17:48:43]   11 Obsolete mod sweep (v4\ObsoleteMods)                                               1 ok           
+[2026-12-18 17:48:43] Actions      : COPY 4, DELETE 6, KEEP 2, REPLACE 19, UPDATE 15, WARN 16
+[2026-12-18 17:48:43] Warnings     : 16
+[2026-12-18 17:48:43] Errors       : 0
+[2026-12-18 17:48:43] Backup       : none (skipped by user)
+[2026-12-18 17:48:43] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Desert_Fox.tem_anizay.log
+[2026-12-18 17:48:43] CSV (Excel)  : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Desert_Fox.tem_anizay.csv
+[2026-12-18 17:48:43] 
+[2026-12-18 17:48:43] Next: open the mission in 3DEN, save once and run Configure Mission (GW validation).

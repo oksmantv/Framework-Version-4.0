@@ -9,7 +9,7 @@
 	Returning Value:
 		None
 */
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -44,10 +44,10 @@ switch (_case) do {
 
 	case 3: {
 		/// Counter Attack Trench 1
-		[trenchrush_1,3,east,1000] spawn OKS_Rush_SpawnGroup;
-		[trenchrush_2,3,east,1000] spawn OKS_Rush_SpawnGroup;
-		[trenchrush_3,3,east,1000] spawn OKS_Rush_SpawnGroup;
-		[trenchrush_4,3,east,1000] spawn OKS_Rush_SpawnGroup;
+		[trenchrush_1,"rush",3,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup;
+		[trenchrush_2,"rush",3,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup;
+		[trenchrush_3,"rush",3,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup;
+		[trenchrush_4,"rush",3,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup;
 
 		[[],[["rhs_btr80a_vdv",[3131.19,1492.98,-4.76837e-007],221,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",0,"crate_l3_unhide",0,"crate_l4_unhide",1,"crate_r1_unhide",0,"crate_r2_unhide",0,"crate_r3_unhide",1,"crate_r4_unhide",0,"water_1_unhide",1,"water_2_unhide",0,"wheel_1_unhide",0,"wheel_2_unhide",1]]]]],[[[2923.9,1129.94,1.90735e-006],[[0,"Move"]]],[[2924.12,954.067,0],[[0,"SAD"]]]]] call GW_Common_fnc_spawnGroup;
 		[[],[["rhs_bmp1_msv",[3154.36,1521.73,0],219,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",0,"crate_l3_unhide",1,"crate_r1_unhide",1,"crate_r2_unhide",0,"crate_r3_unhide",0,"wood_1_unhide",0,"maljutka_hide_source",1]]]]],[[[2923.9,1129.94,1.90735e-006],[[0,"Move"]]],[[2862.66,978.749,9.53674e-007],[[0,"SAD"]]]]] call GW_Common_fnc_spawnGroup;
@@ -84,14 +84,14 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 
 		// Trench 2
 		[[[[3239.54,1499.71,1.95089],209,"Up",[]],[[3240.65,1498.91,1.94935],209,"Up",[]],[[3230.36,1507.73,2.0215],209,"Up",[]],[[3229.23,1508.74,2.0285],209,"Up",[]],[[3218.5,1517.95,2.02911],209,"Up",[]],[[3217.44,1518.84,2.02481],209,"Up",[]],[[3211.58,1524.13,1.0174],336,"Middle",[]],[[3217.08,1520.92,0],310,"Middle",[]],[[3246.89,1494.79,9.53674e-007],312,"Middle",[]],[[3253.81,1487.5,0.887584],226,"Up",[]],[[3252.31,1488.63,1.06864],226,"Up",[]]],[["UK3CB_AAF_O_DSHKM",[3209.64,1525.25,0.83207],235,[["gunner",-1,[0]]],[]]],[]] call GW_Common_fnc_spawnGroup;
 	
 		//// Mortars
-		[mortar_1, east, "precise", "light", ["Up", 25],200,500,20] execVM "Scripts\NEKY_Mortars\NEKY_Mortars.sqf";
-		[mortar_2, east, "precise", "light", ["Up", 25],200,500,20] execVM "Scripts\NEKY_Mortars\NEKY_Mortars.sqf";
+		[mortar_1, east, "precise", "light", ["Up", 25],200,500,20] spawn OKS_fnc_Mortars;
+		[mortar_2, east, "precise", "light", ["Up", 25],200,500,20] spawn OKS_fnc_Mortars;
 
 		// HQ
 		[[[[3398.02,1711.75,7.62939e-006],275,"Up",[]],[[3401.55,1673.8,1.43051e-005],283,"Up",[]],[[3379.98,1691.61,-4.76837e-007],275,"Up",[]],[[3365.21,1703.35,1.43051e-006],219,"Up",[]],[[3361.19,1711.18,-4.76837e-007],260,"Up",[]],[[3398.7,1716.53,-2.86102e-006],273,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
@@ -142,20 +142,20 @@ switch (_case) do {
 			],
 			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 			,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_CreateZone;
+		] spawn OKS_fnc_CreateZone;
 
 		// Artillery
-		["HQ","side","1-1 be advised, the 101st Airborne are being pounded by artillery barrages, most likely from the 99th Artillery Battalion due south-west of their positions. Neutralize the artillery before they manage to wipe out the paratroopers. Godspeed, 1-Actual out."] remoteExec ["OKS_Chat",0];
-		{[_X,east] call OKS_AddVehicleCrew} foreach [earty_1,earty_2,earty_3,earty_4]; sleep 10;
+		["HQ","side","1-1 be advised, the 101st Airborne are being pounded by artillery barrages, most likely from the 99th Artillery Battalion due south-west of their positions. Neutralize the artillery before they manage to wipe out the paratroopers. Godspeed, 1-Actual out."] remoteExec ["OKS_fnc_Chat",0];
+		{[_X,east] call OKS_fnc_AddVehicleCrew} foreach [earty_1,earty_2,earty_3,earty_4]; sleep 10;
 		while {
 			{
 				{Alive _X} count crew _X > 0 && Alive _X	
 			} count [earty_1,earty_2,earty_3,earty_4] > 0
 		} do {
-			[earty_1,[getPos eartytarget_1,getPos eartytarget_2],5,10,true] execVM "Scripts\OKS_Ambience\OKS_ArtySupression.sqf"; sleep 3;
-			[earty_2,[getPos eartytarget_5,getPos eartytarget_6],5,10,true] execVM "Scripts\OKS_Ambience\OKS_ArtySupression.sqf"; sleep 5;
-			[earty_3,[getPos eartytarget_3,getPos eartytarget_4],5,10,true] execVM "Scripts\OKS_Ambience\OKS_ArtySupression.sqf"; sleep 3;
-			[earty_4,[getPos eartytarget_7,getPos eartytarget_8],5,10,true] execVM "Scripts\OKS_Ambience\OKS_ArtySupression.sqf"; sleep 300;
+			[earty_1,[getPos eartytarget_1,getPos eartytarget_2],5,10,true] execVM "Scripts\OKS_Ambience\OKS_fnc_ArtySuppression.sqf"; sleep 3;
+			[earty_2,[getPos eartytarget_5,getPos eartytarget_6],5,10,true] execVM "Scripts\OKS_Ambience\OKS_fnc_ArtySuppression.sqf"; sleep 5;
+			[earty_3,[getPos eartytarget_3,getPos eartytarget_4],5,10,true] execVM "Scripts\OKS_Ambience\OKS_fnc_ArtySuppression.sqf"; sleep 3;
+			[earty_4,[getPos eartytarget_7,getPos eartytarget_8],5,10,true] execVM "Scripts\OKS_Ambience\OKS_fnc_ArtySuppression.sqf"; sleep 300;
 		};
 	};
 
@@ -166,10 +166,10 @@ switch (_case) do {
 		[[],[["UK3CB_CW_SOV_O_LATE_T55",[3743.45,2179.53,-9.53674e-007],210,[["driver",-1,[]],["gunner",-1,[0]],["commander",-1,[0,0]]],[[6,["SOV",1]]]]],[[[3459.57,1882.62,1.43051e-006],[[0,"Move"]]],[[3382.22,1757.16,0],[[0,"SAD"]]]]] call GW_Common_fnc_spawnGroup;
 	
 		// Infantry Attack
-		[trenchrush_5,4,east,1000] spawn OKS_Rush_SpawnGroup;
-		[trenchrush_6,4,east,1000] spawn OKS_Rush_SpawnGroup;
-		[trenchrush_7,4,east,1000] spawn OKS_Rush_SpawnGroup;
-		[trenchrush_8,4,east,1000] spawn OKS_Rush_SpawnGroup;
+		[trenchrush_5,"rush",4,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup;
+		[trenchrush_6,"rush",4,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup;
+		[trenchrush_7,"rush",4,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup;
+		[trenchrush_8,"rush",4,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup;
 
 		/// Helicopter Attack
 		[[],[["O_Heli_Light_02_dynamicLoadout_F",[6693.65,1340.7,0],271,[["driver",-1,[]]],[[6,["Black",1]],[8,["PylonWeapon_2000Rnd_65x39_belt","FIR_Hydra_M282_P_7rnd_M"]]]]],[[[3322.22,1581.59,0],[[0,"SAD"]]]]] call GW_Common_fnc_spawnGroup;
@@ -195,22 +195,22 @@ switch (_case) do {
 		[[[[4048.45,4813.22,0],141,[]],[[4041.42,4814,0],141,[]],[[4049.22,4820.25,1.43051e-006],141,[]],[[4034.39,4814.78,1.90735e-006],141,[]],[[4050,4827.28,0.151226],141,[]],[[4027.36,4815.55,3.56088],141,[]],[[4050.78,4834.31,0],141,[]],[[4020.33,4816.33,0.98663],141,[]]],[],[[[4189.73,4627.83,9.53674e-007],[[0,"Move"],[4,"LINE"],[5,"FULL"]]],[[4283.09,4512.29,4.76837e-007],[[0,"SAD"]]]]] call GW_Common_fnc_spawnGroup;
 		[[[[4123.12,4898.96,0],141,[]],[[4116.09,4899.73,0],141,[]],[[4123.9,4905.99,4.76837e-007],141,[]],[[4109.06,4900.51,9.53674e-007],141,[]],[[4124.67,4913.02,0.151224],141,[]],[[4102.03,4901.29,3.56088],141,[]],[[4125.45,4920.04,-9.53674e-007],141,[]],[[4095.01,4902.06,0.986629],141,[]]],[],[[[4264.4,4713.56,4.76837e-007],[[0,"Move"],[4,"LINE"],[5,"FULL"]]],[[4357.76,4598.03,0],[[0,"SAD"]]]]] call GW_Common_fnc_spawnGroup;
 	
-		[8,2,getPos friendly_1,west,true,["lot"]] spawn OKS_Rescue_Friendly;
-		[8,2,getPos friendly_2,west,true,["lot"]] spawn OKS_Rescue_Friendly;
+		[8,2,getPos friendly_1,west,true,["lot"]] spawn OKS_fnc_Rescue_Friendly;
+		[8,2,getPos friendly_2,west,true,["lot"]] spawn OKS_fnc_Rescue_Friendly;
 	
 	};
 
 	case 8: {
 
 		// Air Assault Counter-Attack Ruha
-		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_1", land_1, "air_despawn", [2,1], ["land_1"],false,false,NEKY_Hunt_Trigger_1] execVM "Scripts\NEKY_AirDrop\NEKY_AirDrop.sqf"; sleep 20;
-		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_2", land_2, "air_despawn", [2,1], ["land_2"],false,false,NEKY_Hunt_Trigger_1] execVM "Scripts\NEKY_AirDrop\NEKY_AirDrop.sqf"; sleep 20;
-		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_3", land_3, "air_despawn", [2,1], ["land_3"],false,false,NEKY_Hunt_Trigger_1] execVM "Scripts\NEKY_AirDrop\NEKY_AirDrop.sqf"; sleep 20;
-		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_4", land_4, "air_despawn", [2,1], ["land_4"],false,false,NEKY_Hunt_Trigger_1] execVM "Scripts\NEKY_AirDrop\NEKY_AirDrop.sqf"; sleep 20;
-		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_5", land_5, "air_despawn", [2,1], ["land_5"],false,false,NEKY_Hunt_Trigger_1] execVM "Scripts\NEKY_AirDrop\NEKY_AirDrop.sqf"; sleep 20;
-		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_6", land_6, "air_despawn", [2,1], ["land_6"],false,false,NEKY_Hunt_Trigger_1] execVM "Scripts\NEKY_AirDrop\NEKY_AirDrop.sqf"; sleep 20;
-		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_7", land_7, "air_despawn", [2,1], ["land_7"],false,false,NEKY_Hunt_Trigger_1] execVM "Scripts\NEKY_AirDrop\NEKY_AirDrop.sqf"; sleep 20;
-		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_8", land_8, "air_despawn", [2,1], ["land_8"],false,false,NEKY_Hunt_Trigger_1] execVM "Scripts\NEKY_AirDrop\NEKY_AirDrop.sqf"; sleep 20;
+		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_1", land_1, "air_despawn", [2,1], ["land_1"],false,false,NEKY_Hunt_Trigger_1] spawn OKS_fnc_AirDrop; sleep 20;
+		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_2", land_2, "air_despawn", [2,1], ["land_2"],false,false,NEKY_Hunt_Trigger_1] spawn OKS_fnc_AirDrop; sleep 20;
+		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_3", land_3, "air_despawn", [2,1], ["land_3"],false,false,NEKY_Hunt_Trigger_1] spawn OKS_fnc_AirDrop; sleep 20;
+		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_4", land_4, "air_despawn", [2,1], ["land_4"],false,false,NEKY_Hunt_Trigger_1] spawn OKS_fnc_AirDrop; sleep 20;
+		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_5", land_5, "air_despawn", [2,1], ["land_5"],false,false,NEKY_Hunt_Trigger_1] spawn OKS_fnc_AirDrop; sleep 20;
+		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_6", land_6, "air_despawn", [2,1], ["land_6"],false,false,NEKY_Hunt_Trigger_1] spawn OKS_fnc_AirDrop; sleep 20;
+		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_7", land_7, "air_despawn", [2,1], ["land_7"],false,false,NEKY_Hunt_Trigger_1] spawn OKS_fnc_AirDrop; sleep 20;
+		[east, "O_Heli_Light_02_unarmed_F", False, "unload", "air_8", land_8, "air_despawn", [2,1], ["land_8"],false,false,NEKY_Hunt_Trigger_1] spawn OKS_fnc_AirDrop; sleep 20;
 
 		[[],[["O_Heli_Light_02_dynamicLoadout_F",[6605.78,1263.34,0],351,[["driver",-1,[]]],[[6,["Black",1]],[8,["PylonWeapon_2000Rnd_65x39_belt","FIR_Hydra_M282_P_7rnd_M"]]]]],[[[4553.4,4395.56,-4.76837e-007],[[0,"SAD"],[2,"RED"]]]]] call GW_Common_fnc_spawnGroup;
 		sleep 60;
@@ -220,7 +220,7 @@ switch (_case) do {
 	case 9: {
 		/// Final Convoy Objective
 		CONVOY_1 = [];
-		[cspawn_1,cwaypoint_1,cend_1,east,[8,["rhs_btr60_msv"], 6, 25],[true,6],CONVOY_1,false] spawn OKS_Convoy_Spawn;
+		[cspawn_1,cwaypoint_1,cend_1,east,[8,["rhs_btr60_msv"], 6, 25],[true,6],CONVOY_1,false] spawn OKS_fnc_Convoy_Spawn;
 
 		// waitUntil convoy is spawned
 		waitUntil{sleep 5; {{Alive _X} count units _X > 0} count CONVOY_1 == count CONVOY_1};
@@ -231,11 +231,11 @@ switch (_case) do {
 		// Delete all Phase 1 units to avoid friendly convoy combat
 		{ if(_X inArea Phase1Trigger && side _X == east) then {deleteVehicle _X}} foreach allUnits;
 
-		["HQ","side","1-1, be advised, lead elements of the 1st Armored Brigade are inbound from the south-west. Hold until relieved, clear the roads and let them advance past your positions, 1-Actual out."] remoteExec ["OKS_Chat",0];
+		["HQ","side","1-1, be advised, lead elements of the 1st Armored Brigade are inbound from the south-west. Hold until relieved, clear the roads and let them advance past your positions, 1-Actual out."] remoteExec ["OKS_fnc_Chat",0];
 		
 		// Spawn Friendly Relief Convoy
-		[cspawn_2,cwaypoint_2,cend_2,west,[4,["rhsusf_m1a2sep1tuskiiwd_usarmy"], 14, 40],[false,0],[],true] spawn OKS_Convoy_Spawn; 
-  		[cspawn_3,cwaypoint_3,cend_3,west,[4,["rhsusf_m1a2sep1tuskiiwd_usarmy"], 14, 40],[false,0],[],true] spawn OKS_Convoy_Spawn;
+		[cspawn_2,cwaypoint_2,cend_2,west,[4,["rhsusf_m1a2sep1tuskiiwd_usarmy"], 14, 40],[false,0],[],true] spawn OKS_fnc_Convoy_Spawn; 
+  		[cspawn_3,cwaypoint_3,cend_3,west,[4,["rhsusf_m1a2sep1tuskiiwd_usarmy"], 14, 40],[false,0],[],true] spawn OKS_fnc_Convoy_Spawn;
 	};
 
 	default {

@@ -1,0 +1,5 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:49:00","Apply","CO@38_Forest_Gump.Altis","mission.sqm","18958","DELETE","<unnamed> (id 2540)  DAPS_Options (no vanilla equivalent)","","2540","DAPS_Options","","","[14335, 22780]",""
+"2026-12-18 17:49:00","Apply","CO@38_Forest_Gump.Altis","mission.sqm","19012","DELETE","<unnamed> (id 2541)  DAPS_AssignAPS (no vanilla equivalent)","","2541","DAPS_AssignAPS","","","[14335, 22768]",""
+"2026-12-18 17:49:00","Apply","CO@38_Forest_Gump.Altis","mission.sqm","61","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:49:00","Apply","CO@38_Forest_Gump.Altis","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_174900\CO@38_Forest_Gump.Altis\mission.sqm"

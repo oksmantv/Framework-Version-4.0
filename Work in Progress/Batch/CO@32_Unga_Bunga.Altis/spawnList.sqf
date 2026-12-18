@@ -9,7 +9,7 @@
 	Returning Value:
 		None
 */
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -21,7 +21,7 @@ params [
 switch (_case) do {
 
 	case 1: {
-		[getpos Artillery1,"artillery",200,EAST,false] spawn OKS_CreateObjectives;
+		[getpos Artillery1,"artillery",200,EAST,false] spawn OKS_fnc_CreateObjectives;
 
 		[[[[7244.52,16387,2.87873],130,"Up",[]],[[7234.51,16396.2,0],130,"Up",[]],[[7203.51,16367.6,0.840508],130,"Up",[]],[[7174.03,16414.6,0.255943],130,"Up",[]],[[7229.77,16430.9,0.852478],130,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
 

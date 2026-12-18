@@ -1,0 +1,53 @@
+﻿[2026-12-18 17:52:40] =====================================================================
+[2026-12-18 17:52:40]  GOL Framework - Obsolete mod cleanup
+[2026-12-18 17:52:40] =====================================================================
+[2026-12-18 17:52:40] Removed mods : LHA, Milsim Structures, RHICC, USAF Mod - Fighters, FPV Drone Crocus Enhanced,
+[2026-12-18 17:52:40]                AI Paths, Chemlight Weight Reduction, Munitions Armoury (AltMun_ / _AltMun), Drongo's APS,
+[2026-12-18 17:52:40]                JSRS 2025, Blastcore VEP
+[2026-12-18 17:52:40] Data set     : ObsoleteClassnames.psd1 (29 replacements, 23 delete classes + 6 prefixes + 1 suffixes, 35 addons + 1 prefixes + 1 suffixes)
+[2026-12-18 17:52:40] Started      : 2026-12-18 17:52:40
+[2026-12-18 17:52:40] 
+[2026-12-18 17:52:40] Target       : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Stepping_Stones.tem_anizay
+[2026-12-18 17:52:40] Missions     : 1 found
+[2026-12-18 17:52:40]   - CO@38_Stepping_Stones.tem_anizay
+[2026-12-18 17:52:40] 
+[2026-12-18 17:52:40] Mode         : APPLY (changed files are backed up first)
+[2026-12-18 17:52:40] Log file     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Stepping_Stones.tem_anizay.log
+[2026-12-18 17:52:40] 
+[2026-12-18 17:52:40] Legend: REPLACE      placed object swapped to its vanilla equivalent
+[2026-12-18 17:52:40]         DELETE       placed object removed (no vanilla equivalent)
+[2026-12-18 17:52:40]         UNLINK       sync / crew link to a deleted object removed
+[2026-12-18 17:52:40]         ADDON        mod dependency removed from mission.sqm
+[2026-12-18 17:52:40]         TEXT-REPLACE classname replaced inside text (inventory, init, scripts)
+[2026-12-18 17:52:40]         LIST-DELETE  entry removed from a script array (e.g. spawnList.sqf)
+[2026-12-18 17:52:40]         MANUAL       obsolete reference left in place - check it by hand
+[2026-12-18 17:52:40]         SAVED        file written (original kept in Backups)
+[2026-12-18 17:52:40] 
+[2026-12-18 17:52:40] === [1/1] CO@38_Stepping_Stones.tem_anizay ===
+[2026-12-18 17:52:40]     C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Stepping_Stones.tem_anizay
+[2026-12-18 17:52:41]   REPLACE      mission.sqm:50597    'jet_1' (id 4019)  USAF_A10 -> B_Plane_CAS_01_dynamicLoadout_F  | in Template Modules > BLUFOR PLAYER | pos [8402, 7178] | custom pylon loadout cleared (vanilla default loadout)
+[2026-12-18 17:52:41]   REPLACE      mission.sqm:50615    'jet_3' (id 4020)  USAF_A10 -> B_Plane_CAS_01_dynamicLoadout_F  | in Template Modules > BLUFOR PLAYER | pos [8428, 7177] | custom pylon loadout cleared (vanilla default loadout)
+[2026-12-18 17:52:41]   REPLACE      mission.sqm:50633    'jet_2' (id 4021)  USAF_A10 -> B_Plane_CAS_01_dynamicLoadout_F  | in Template Modules > BLUFOR PLAYER | pos [8417, 7081] | custom pylon loadout cleared (vanilla default loadout)
+[2026-12-18 17:52:41]   REPLACE      mission.sqm:50651    'jet_4' (id 4022)  USAF_A10 -> B_Plane_CAS_01_dynamicLoadout_F  | in Template Modules > BLUFOR PLAYER | pos [8390, 7082] | custom pylon loadout cleared (vanilla default loadout)
+[2026-12-18 17:52:41]   ADDON        mission.sqm:97       dependency 'USAF_A10_C' removed from addons[] + AddonsMetaData  | mod: USAF_A10_C by USAF Mod Team
+[2026-12-18 17:52:41]   SAVED        mission.sqm          file updated  | original backed up to Backups\20261218_175240\CO@38_Stepping_Stones.tem_anizay\mission.sqm
+[2026-12-18 17:52:42]   Result: 4 replaced, 0 deleted, 0 link(s) removed, 1 addon(s) removed, 0 text edit(s), 0 manual check(s) -> updated
+[2026-12-18 17:52:42] 
+[2026-12-18 17:52:42] === Summary per mission ===
+[2026-12-18 17:52:42] Mission                          Replaced Deleted Links Addons TextEdits Manual Status 
+[2026-12-18 17:52:42] -------                          -------- ------- ----- ------ --------- ------ ------ 
+[2026-12-18 17:52:42] CO@38_Stepping_Stones.tem_anizay        4       0     0      1         0      0 updated
+[2026-12-18 17:52:42] === Totals ===
+[2026-12-18 17:52:42] Missions scanned       : 1
+[2026-12-18 17:52:42] Objects replaced       : 4
+[2026-12-18 17:52:42] Objects deleted        : 0
+[2026-12-18 17:52:42] Links removed          : 0
+[2026-12-18 17:52:42] Addon deps removed     : 1
+[2026-12-18 17:52:42] Text / script edits    : 0
+[2026-12-18 17:52:42] Files changed          : 1
+[2026-12-18 17:52:42] Manual checks          : 0 line(s)
+[2026-12-18 17:52:42] Backups                : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\ObsoleteMods\Backups\20261218_175240
+[2026-12-18 17:52:42] Log                    : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Stepping_Stones.tem_anizay.log
+[2026-12-18 17:52:42] CSV (Excel)            : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Stepping_Stones.tem_anizay.csv
+[2026-12-18 17:52:42] 
+[2026-12-18 17:52:42] Next step: open each updated mission in 3DEN and save once to refresh its addon list.

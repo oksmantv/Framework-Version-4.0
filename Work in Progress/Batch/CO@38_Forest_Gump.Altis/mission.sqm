@@ -58,7 +58,6 @@ addons[]=
 	"A3_Structures_F_System",
 	"CUP_CAMisc_E_WF",
 	"A3_Modules_F",
-	"drongosaps",
 	"A3_Structures_F_Households_House_Big02",
 	"A3_Structures_F_Households_House_Big01",
 	"A3_Structures_F_Households_WIP",
@@ -81,7 +80,7 @@ class AddonsMetaData
 {
 	class List
 	{
-		items=32;
+		items=31;
 		class Item0
 		{
 			className="A3_Weapons_F";
@@ -220,77 +219,71 @@ class AddonsMetaData
 		};
 		class Item20
 		{
-			className="DrongosAPS";
-			name="Drongo's APS";
-			author="Drongo";
-		};
-		class Item21
-		{
 			className="A3_Structures_F_Households";
 			name="Arma 3 - Houses";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item22
+		class Item21
 		{
 			className="UK3CB_Factions_AAF";
 			name="3CB Factions - AAF";
 			author="3 Commando Brigade";
 			url="www.3commandobrigade.com";
 		};
-		class Item23
+		class Item22
 		{
 			className="A3_Soft_F_Beta";
 			name="Arma 3 Beta - Unarmored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item24
+		class Item23
 		{
 			className="A3_Soft_F_Gamma";
 			name="Arma 3 - Unarmored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item25
+		class Item24
 		{
 			className="A3_Air_F_Beta";
 			name="Arma 3 Beta - Aircraft";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item26
+		class Item25
 		{
 			className="Kimi_HMDs_Helos";
 			name="Kimi_HMDs_Helos";
 		};
-		class Item27
+		class Item26
 		{
 			className="Kimi_Weapons_Helos";
 			name="Kimi_Weapons_Helos";
 		};
-		class Item28
+		class Item27
 		{
 			className="ace_repair";
 			name="ACE3 - Repair";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item29
+		class Item28
 		{
 			className="A3_Modules_F_Curator";
 			name="Arma 3 Zeus Update - Scripted Modules";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item30
+		class Item29
 		{
 			className="A3_Structures_F_Heli";
 			name="Arma 3 Helicopters - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item31
+		class Item30
 		{
 			className="ace_intelitems";
 			name="ACE3 - Intel Items";
@@ -355,7 +348,7 @@ class CustomAttributes
 				class data
 				{
 					singleType="BOOL";
-					value=1;
+					value=0;
 				};
 			};
 		};
@@ -12182,7 +12175,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="AAF-W";
+														value="CUSTOM-W";
 													};
 												};
 												class Item1
@@ -12209,7 +12202,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="CSAT-H";
+														value="CUSTOM-E";
 													};
 												};
 												class Item1
@@ -12236,7 +12229,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="AAF-W";
+														value="CUSTOM-I";
 													};
 												};
 												class Item1
@@ -14321,7 +14314,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=55;
+		items=53;
 		class Item0
 		{
 			dataType="Layer";
@@ -14370,7 +14363,7 @@ class Mission
 							name="Misc";
 							class Entities
 							{
-								items=22;
+								items=21;
 								class Item0
 								{
 									dataType="Object";
@@ -14481,11 +14474,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box_special"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
 									id=1975;
-									type="Box_Syndicate_Wps_F";
+									type="GOL_SpecialistResupplybox_EAST";
 									atlOffset=-1.335144e-005;
 									class CustomAttributes
 									{
@@ -14517,11 +14509,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box_special"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
 									id=1976;
-									type="Box_Syndicate_Wps_F";
+									type="GOL_SpecialistResupplybox_EAST";
 									atlOffset=-5.2452087e-005;
 									class CustomAttributes
 									{
@@ -14553,11 +14544,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box_special"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
 									id=1977;
-									type="Box_Syndicate_Wps_F";
+									type="GOL_SpecialistResupplybox_EAST";
 									atlOffset=-7.724762e-005;
 									class CustomAttributes
 									{
@@ -14589,11 +14579,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box_special"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
 									id=1978;
-									type="Box_Syndicate_Wps_F";
+									type="GOL_SpecialistResupplybox_EAST";
 									atlOffset=-0.00012207031;
 									class CustomAttributes
 									{
@@ -14625,11 +14614,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box_special"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
 									id=2008;
-									type="Box_Syndicate_Wps_F";
+									type="GOL_SpecialistResupplybox_EAST";
 									atlOffset=-3.7193298e-005;
 									class CustomAttributes
 									{
@@ -14661,11 +14649,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box_special"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
 									id=2009;
-									type="Box_Syndicate_Wps_F";
+									type="GOL_SpecialistResupplybox_EAST";
 									atlOffset=-5.1498413e-005;
 									class CustomAttributes
 									{
@@ -14697,11 +14684,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box_special"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
 									id=2011;
-									type="Box_Syndicate_Wps_F";
+									type="GOL_SpecialistResupplybox_EAST";
 									atlOffset=-8.4877014e-005;
 									class CustomAttributes
 									{
@@ -14824,30 +14810,30 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={9161.6758,14.58664,21640.332};
-										angles[]={0.019996032,2.5473654,6.2791886};
+										position[]={9186.8252,15.61209,21603.699};
+										angles[]={0.037314966,5.6851463,0.029324362};
 									};
 									side="Empty";
 									flags=4;
 									class Attributes
 									{
-										init="[this, [""med_box"",""east""]] call GW_Gear_Fnc_Init;";
-										description="Medical box";
+										description="Resupplie Small";
 									};
-									id=2548;
-									type="ACE_medicalSupplyCrate";
+									id=2559;
+									type="GOL_TeamResupplybox_EAST";
+									atlOffset=-0.00023078918;
 									class CustomAttributes
 									{
 										class Attribute0
 										{
-											property="allowDamage";
-											expression="_this allowdamage _value;";
+											property="ammoBox";
+											expression="[_this,_value] call bis_fnc_initAmmoBox;";
 											class Value
 											{
 												class data
 												{
-													singleType="BOOL";
-													value=0;
+													singleType="STRING";
+													value="[[[[""launch_NLAW_F"",""arifle_MX_F"",""arifle_MX_SW_F"",""FirstAidKit""],[1,2,1,10]],[[""30Rnd_65x39_caseless_mag"",""16Rnd_9x21_Mag"",""30Rnd_45ACP_Mag_SMG_01"",""20Rnd_762x51_Mag"",""100Rnd_65x39_caseless_mag"",""1Rnd_HE_Grenade_shell"",""3Rnd_HE_Grenade_shell"",""1Rnd_Smoke_Grenade_shell"",""1Rnd_SmokeGreen_Grenade_shell"",""Chemlight_green"",""NLAW_F"",""Laserbatteries"",""HandGrenade"",""MiniGrenade"",""SmokeShell"",""SmokeShellGreen"",""UGL_FlareWhite_F"",""UGL_FlareGreen_F"",""ACE_SpareBarrel"",""ACE_20Rnd_65x47_Scenar_mag"",""ACE_30Rnd_65x47_Scenar_mag"",""ACE_20Rnd_65_Creedmor_mag"",""ACE_30Rnd_65_Creedmor_mag"",""ACE_10Rnd_762x51_M118LR_Mag"",""ACE_20Rnd_762x51_M118LR_Mag"",""ACE_10Rnd_762x51_Mk316_Mod_0_Mag"",""ACE_20Rnd_762x51_Mk316_Mod_0_Mag"",""ACE_10Rnd_762x51_Mk319_Mod_0_Mag"",""ACE_20Rnd_762x51_Mk319_Mod_0_Mag"",""ACE_20Rnd_762x51_Mag_Tracer"",""ACE_20Rnd_762x51_Mag_Tracer_Dim""],[24,6,6,6,6,3,1,2,2,6,3,2,6,6,2,2,2,2,2,4,4,4,4,4,4,4,4,4,4,4,4]],[[""Laserdesignator"",""acc_flashlight"",""bipod_01_F_blk"",""ACE_Chemlight_Shield"",""ACE_EarPlugs""],[1,2,1,12,12]],[[""B_Kitbag_mcamo""],[2]]],false]";
 												};
 											};
 										};
@@ -14859,19 +14845,18 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={9186.8252,15.61209,21603.699};
-										angles[]={0.037314966,5.6851463,0.029324362};
+										position[]={9149.5313,15.45685,21577.322};
+										angles[]={0.027993103,5.7001877,0.017332481};
 									};
 									side="Empty";
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
-									id=2559;
-									type="Box_Syndicate_Ammo_F";
-									atlOffset=-0.00023078918;
+									id=2560;
+									type="GOL_TeamResupplybox_EAST";
+									atlOffset=-0.00016021729;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -14895,19 +14880,18 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={9149.5313,15.45685,21577.322};
-										angles[]={0.027993103,5.7001877,0.017332481};
+										position[]={9185.5391,15.60795,21602.801};
+										angles[]={0.037314966,5.6674328,0.029324362};
 									};
 									side="Empty";
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
-									id=2560;
-									type="Box_Syndicate_Ammo_F";
-									atlOffset=-0.00016021729;
+									id=2561;
+									type="GOL_TeamResupplybox_EAST";
+									atlOffset=-0.0002040863;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -14931,19 +14915,18 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={9185.5391,15.60795,21602.801};
-										angles[]={0.037314966,5.6674328,0.029324362};
+										position[]={9184.0996,15.589189,21601.762};
+										angles[]={0.027993103,5.6795654,0.038647637};
 									};
 									side="Empty";
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
-									id=2561;
-									type="Box_Syndicate_Ammo_F";
-									atlOffset=-0.0002040863;
+									id=2562;
+									type="GOL_TeamResupplybox_EAST";
+									atlOffset=-0.0002374649;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -14967,19 +14950,18 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={9184.0996,15.589189,21601.762};
-										angles[]={0.027993103,5.6795654,0.038647637};
+										position[]={9187.333,15.654408,21602.965};
+										angles[]={0.037314966,5.6851463,0.029324362};
 									};
 									side="Empty";
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
-									id=2562;
-									type="Box_Syndicate_Ammo_F";
-									atlOffset=-0.0002374649;
+									id=2563;
+									type="GOL_TeamResupplybox_EAST";
+									atlOffset=-0.00022983551;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -15003,19 +14985,18 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={9187.333,15.654408,21602.965};
-										angles[]={0.037314966,5.6851463,0.029324362};
+										position[]={9150.0391,15.486465,21576.592};
+										angles[]={0.027990974,5.7001877,0.02666023};
 									};
 									side="Empty";
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
-									id=2563;
-									type="Box_Syndicate_Ammo_F";
-									atlOffset=-0.00022983551;
+									id=2564;
+									type="GOL_TeamResupplybox_EAST";
+									atlOffset=-0.00022411346;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -15039,19 +15020,18 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={9150.0391,15.486465,21576.592};
-										angles[]={0.027990974,5.7001877,0.02666023};
+										position[]={9186.0469,15.650171,21602.068};
+										angles[]={0.037314966,5.6673331,0.029324362};
 									};
 									side="Empty";
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
-									id=2564;
-									type="Box_Syndicate_Ammo_F";
-									atlOffset=-0.00022411346;
+									id=2565;
+									type="GOL_TeamResupplybox_EAST";
+									atlOffset=-0.00023078918;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -15075,19 +15055,18 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={9186.0469,15.650171,21602.068};
-										angles[]={0.037314966,5.6673331,0.029324362};
+										position[]={9184.6074,15.629292,21601.031};
+										angles[]={0.027993103,5.6795654,0.038647637};
 									};
 									side="Empty";
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
-									id=2565;
-									type="Box_Syndicate_Ammo_F";
-									atlOffset=-0.00023078918;
+									id=2566;
+									type="GOL_TeamResupplybox_EAST";
+									atlOffset=-0.00023937225;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -15111,19 +15090,18 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={9184.6074,15.629292,21601.031};
-										angles[]={0.027993103,5.6795654,0.038647637};
+										position[]={9148.2334,15.460802,21576.379};
+										angles[]={0.027993103,5.6996164,0.017332481};
 									};
 									side="Empty";
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
-									id=2566;
-									type="Box_Syndicate_Ammo_F";
-									atlOffset=-0.00023937225;
+									id=2567;
+									type="GOL_TeamResupplybox_EAST";
+									atlOffset=-0.00010871887;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -15147,42 +15125,6 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={9148.2334,15.460802,21576.379};
-										angles[]={0.027993103,5.6996164,0.017332481};
-									};
-									side="Empty";
-									flags=4;
-									class Attributes
-									{
-										init="call{[this, [""tiny_box"",""east""]] call GW_Gear_Fnc_Init;}";
-										description="Resupplie Small";
-									};
-									id=2567;
-									type="Box_Syndicate_Ammo_F";
-									atlOffset=-0.00010871887;
-									class CustomAttributes
-									{
-										class Attribute0
-										{
-											property="ammoBox";
-											expression="[_this,_value] call bis_fnc_initAmmoBox;";
-											class Value
-											{
-												class data
-												{
-													singleType="STRING";
-													value="[[[[""launch_NLAW_F"",""arifle_MX_F"",""arifle_MX_SW_F"",""FirstAidKit""],[1,2,1,10]],[[""30Rnd_65x39_caseless_mag"",""16Rnd_9x21_Mag"",""30Rnd_45ACP_Mag_SMG_01"",""20Rnd_762x51_Mag"",""100Rnd_65x39_caseless_mag"",""1Rnd_HE_Grenade_shell"",""3Rnd_HE_Grenade_shell"",""1Rnd_Smoke_Grenade_shell"",""1Rnd_SmokeGreen_Grenade_shell"",""Chemlight_green"",""NLAW_F"",""Laserbatteries"",""HandGrenade"",""MiniGrenade"",""SmokeShell"",""SmokeShellGreen"",""UGL_FlareWhite_F"",""UGL_FlareGreen_F"",""ACE_SpareBarrel"",""ACE_20Rnd_65x47_Scenar_mag"",""ACE_30Rnd_65x47_Scenar_mag"",""ACE_20Rnd_65_Creedmor_mag"",""ACE_30Rnd_65_Creedmor_mag"",""ACE_10Rnd_762x51_M118LR_Mag"",""ACE_20Rnd_762x51_M118LR_Mag"",""ACE_10Rnd_762x51_Mk316_Mod_0_Mag"",""ACE_20Rnd_762x51_Mk316_Mod_0_Mag"",""ACE_10Rnd_762x51_Mk319_Mod_0_Mag"",""ACE_20Rnd_762x51_Mk319_Mod_0_Mag"",""ACE_20Rnd_762x51_Mag_Tracer"",""ACE_20Rnd_762x51_Mag_Tracer_Dim""],[24,6,6,6,6,3,1,2,2,6,3,2,6,6,2,2,2,2,2,4,4,4,4,4,4,4,4,4,4,4,4]],[[""Laserdesignator"",""acc_flashlight"",""bipod_01_F_blk"",""ACE_Chemlight_Shield"",""ACE_EarPlugs""],[1,2,1,12,12]],[[""B_Kitbag_mcamo""],[2]]],false]";
-												};
-											};
-										};
-										nAttributes=1;
-									};
-								};
-								class Item21
-								{
-									dataType="Object";
-									class PositionInfo
-									{
 										position[]={9148.7432,15.490149,21575.646};
 										angles[]={0.027993103,5.6996164,0.017332481};
 									};
@@ -15190,11 +15132,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""tiny_box"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Resupplie Small";
 									};
 									id=2568;
-									type="Box_Syndicate_Ammo_F";
+									type="GOL_TeamResupplybox_EAST";
 									atlOffset=-0.00010871887;
 									class CustomAttributes
 									{
@@ -17244,11 +17185,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""gearbox"",""east""]] call GW_Gear_Fnc_Init;}";
 										description="Gearbox";
 									};
 									id=339;
-									type="Box_NATO_Equip_F";
+									type="GOL_GearBox_EAST";
 									atlOffset=-7.0571899e-005;
 									class CustomAttributes
 									{
@@ -17280,11 +17220,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="[this, [""small_box"",""east""]] call GW_Gear_Fnc_Init;";
 										description="Resupplie Small";
 									};
 									id=335;
-									type="B_supplyCrate_F";
+									type="GOL_SquadResupplybox_EAST";
 									atlOffset=-1.9073486e-005;
 								};
 								class Item2
@@ -17310,11 +17249,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="[this, [""small_box"",""east""]] call GW_Gear_Fnc_Init;";
 										description="Resupplie Small";
 									};
 									id=2033;
-									type="B_supplyCrate_F";
+									type="GOL_SquadResupplybox_EAST";
 									atlOffset=-1.7166138e-005;
 								};
 								class Item4
@@ -17329,11 +17267,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="[this, [""small_box"",""east""]] call GW_Gear_Fnc_Init;";
 										description="Resupplie Small";
 									};
 									id=2034;
-									type="B_supplyCrate_F";
+									type="GOL_SquadResupplybox_EAST";
 									atlOffset=1.9073486e-006;
 								};
 								class Item5
@@ -17348,11 +17285,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="[this, [""small_box"",""east""]] call GW_Gear_Fnc_Init;";
 										description="Resupplie Small";
 									};
 									id=2035;
-									type="B_supplyCrate_F";
+									type="GOL_SquadResupplybox_EAST";
 									atlOffset=1.9073486e-006;
 								};
 								class Item6
@@ -17370,7 +17306,7 @@ class Mission
 										name="flag_east_1";
 									};
 									id=2576;
-									type="Flag_CSAT_F";
+									type="GOL_Flag_Hellfish";
 									class CustomAttributes
 									{
 										class Attribute0
@@ -17620,7 +17556,7 @@ class Mission
 									{
 										health=0.89999998;
 										lock="UNLOCKED";
-										init="[this, ""medium""] call GW_MHQ_Fnc_Handler; null = [This,25,true] ExecVM ""Scripts\NEKY_ServiceStation\MobileSS.sqf""; [this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+										init="[this, ""medium""] call GW_MHQ_Fnc_Handler; null = [This,25,true] spawn OKS_fnc_MobileSS;";
 										name="mhq_1";
 									};
 									id=2865;
@@ -17684,7 +17620,7 @@ class Mission
 									{
 										health=0.89999998;
 										lock="UNLOCKED";
-										init="[this, ""medium""] call GW_MHQ_Fnc_Handler; null = [This,25,true] ExecVM ""Scripts\NEKY_ServiceStation\MobileSS.sqf""; [this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+										init="[this, ""medium""] call GW_MHQ_Fnc_Handler; null = [This,25,true] spawn OKS_fnc_MobileSS;";
 										name="mhq_2";
 									};
 									id=2866;
@@ -17757,10 +17693,9 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{null = [This,25,true] ExecVM ""Scripts\NEKY_ServiceStation\MobileSS.sqf""; this setVariable [""ace_rearm_isSupplyVehicle"", true]}";
 									};
 									id=268;
-									type="CargoNet_01_box_F";
+									type="GOL_MobileServiceStation";
 									atlOffset=-9.5367432e-005;
 									class CustomAttributes
 									{
@@ -17792,10 +17727,9 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{null = [This] ExecVM ""Scripts\NEKY_ServiceStation\ServiceStation.sqf"";}";
 									};
 									id=267;
-									type="Land_HelipadCivil_F";
+									type="GOL_Helipad";
 								};
 								class Item2
 								{
@@ -17848,10 +17782,9 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{null = [This] ExecVM ""Scripts\NEKY_ServiceStation\ServiceStation.sqf"";}";
 									};
 									id=1952;
-									type="Land_HelipadCivil_F";
+									type="GOL_Helipad";
 									atlOffset=9.5367432e-007;
 								};
 								class Item6
@@ -17879,10 +17812,9 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{null = [This] ExecVM ""Scripts\NEKY_ServiceStation\ServiceStation.sqf"";}";
 									};
 									id=2038;
-									type="Land_HelipadCivil_F";
+									type="GOL_Helipad";
 								};
 								class Item8
 								{
@@ -17909,10 +17841,9 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{null = [This] ExecVM ""Scripts\NEKY_ServiceStation\ServiceStation.sqf"";}";
 									};
 									id=2040;
-									type="Land_HelipadCivil_F";
+									type="GOL_Helipad";
 								};
 								class Item10
 								{
@@ -17950,7 +17881,7 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+										init="[this] spawn OKS_fnc_Mechanized;";
 									};
 									id=2867;
 									type="O_T_LSV_02_armed_F";
@@ -18011,7 +17942,7 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+										init="[this] spawn OKS_fnc_Mechanized;";
 									};
 									id=2868;
 									type="O_T_LSV_02_armed_F";
@@ -18072,7 +18003,7 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+										init="[this] spawn OKS_fnc_Mechanized;";
 									};
 									id=2869;
 									type="O_T_LSV_02_armed_F";
@@ -18144,7 +18075,7 @@ class Mission
 						pylons="rhs_mag_M229_19;rhs_mag_m134_pylon_3000;rhs_mag_m134_pylon_3000;rhs_mag_M229_19;";
 					};
 					id=2634;
-					type="RHS_MELB_AH6M";
+					type="GOL_MELB_AH6M";
 					class CustomAttributes
 					{
 						class Attribute0
@@ -18191,7 +18122,7 @@ class Mission
 						pylons="rhs_mag_M229_19;rhs_mag_m134_pylon_3000;rhs_mag_m134_pylon_3000;rhs_mag_M229_19;";
 					};
 					id=2635;
-					type="RHS_MELB_AH6M";
+					type="GOL_MELB_AH6M";
 					class CustomAttributes
 					{
 						class Attribute0
@@ -18414,7 +18345,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 2";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [2] spawn GW_Fnc_spawnList;}";
 						sizeA=1409.5543;
 						sizeB=1043.3503;
@@ -18434,7 +18365,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 1";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="null = [1] spawn GW_Fnc_spawnList;";
 						sizeA=4609.6094;
 						sizeB=5073.5391;
@@ -19019,88 +18950,6 @@ class Mission
 		};
 		class Item13
 		{
-			dataType="Logic";
-			class PositionInfo
-			{
-				position[]={14334.749,55.353992,22780.248};
-			};
-			id=2540;
-			type="DAPS_Options";
-			atlOffset=37.970768;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="DAPS_Options_dapsBlastSize";
-					expression="_this setVariable ['dapsBlastSize',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="Small";
-						};
-					};
-				};
-				class Attribute1
-				{
-					property="DAPS_Options_dapsDebug";
-					expression="_this setVariable ['dapsDebug',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="FALSE";
-						};
-					};
-				};
-				class Attribute2
-				{
-					property="DAPS_Options_dapsClearAll";
-					expression="_this setVariable ['dapsClearAll',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="TRUE";
-						};
-					};
-				};
-				nAttributes=3;
-			};
-		};
-		class Item14
-		{
-			dataType="Logic";
-			class PositionInfo
-			{
-				position[]={14335.099,54.026806,22768.246};
-			};
-			id=2541;
-			type="DAPS_AssignAPS";
-			atlOffset=37.670769;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="DAPS_AssignAPS_dapsAPSType";
-					expression="_this setVariable ['dapsAPSType',_value,true];";
-					class Value
-					{
-						class data
-						{
-							singleType="STRING";
-							value="TrophyMV";
-						};
-					};
-				};
-				nAttributes=1;
-			};
-		};
-		class Item15
-		{
 			dataType="Comment";
 			class PositionInfo
 			{
@@ -19111,7 +18960,7 @@ class Mission
 			id=2542;
 			atlOffset=37.970772;
 		};
-		class Item16
+		class Item14
 		{
 			dataType="Comment";
 			class PositionInfo
@@ -19123,7 +18972,7 @@ class Mission
 			id=2543;
 			atlOffset=37.670765;
 		};
-		class Item17
+		class Item15
 		{
 			dataType="Layer";
 			name="Optional Template Items";
@@ -19164,14 +19013,14 @@ class Mission
 			id=2569;
 			atlOffset=0.12447739;
 		};
-		class Item18
+		class Item16
 		{
 			dataType="Layer";
 			name="Triggers (Hide)";
 			id=2571;
 			atlOffset=185.97;
 		};
-		class Item19
+		class Item17
 		{
 			dataType="Marker";
 			position[]={13348.584,57.349998,22428.381};
@@ -19183,7 +19032,7 @@ class Mission
 			b=0.69999999;
 			id=2584;
 		};
-		class Item20
+		class Item18
 		{
 			dataType="Marker";
 			position[]={14310.209,88.663574,21878.494};
@@ -19194,7 +19043,7 @@ class Mission
 			id=2585;
 			atlOffset=-4.4784851;
 		};
-		class Item21
+		class Item19
 		{
 			dataType="Marker";
 			position[]={14310.126,92.38707,21881.639};
@@ -19209,7 +19058,7 @@ class Mission
 			angle=35.513988;
 			id=2586;
 		};
-		class Item22
+		class Item20
 		{
 			dataType="Marker";
 			position[]={14310.125,92.388824,21881.631};
@@ -19224,7 +19073,7 @@ class Mission
 			drawBorder=1;
 			id=2587;
 		};
-		class Item23
+		class Item21
 		{
 			dataType="Marker";
 			position[]={14309.979,91.560074,21885.09};
@@ -19232,7 +19081,7 @@ class Mission
 			type="group_3";
 			id=2588;
 		};
-		class Item24
+		class Item22
 		{
 			dataType="Comment";
 			class PositionInfo
@@ -19243,7 +19092,7 @@ class Mission
 			id=2589;
 			atlOffset=0.0002746582;
 		};
-		class Item25
+		class Item23
 		{
 			dataType="Comment";
 			class PositionInfo
@@ -19254,7 +19103,7 @@ class Mission
 			id=2590;
 			atlOffset=-0.00028991699;
 		};
-		class Item26
+		class Item24
 		{
 			dataType="Marker";
 			position[]={14208.08,74.117996,21217.762};
@@ -19266,7 +19115,7 @@ class Mission
 			id=2591;
 			atlOffset=0.00032043457;
 		};
-		class Item27
+		class Item25
 		{
 			dataType="Marker";
 			position[]={12831.922,46.452999,19692.473};
@@ -19278,7 +19127,7 @@ class Mission
 			id=2592;
 			atlOffset=-0.00020217896;
 		};
-		class Item28
+		class Item26
 		{
 			dataType="Marker";
 			position[]={13839.956,20.677723,18988.422};
@@ -19289,7 +19138,7 @@ class Mission
 			b=0.69999999;
 			id=2593;
 		};
-		class Item29
+		class Item27
 		{
 			dataType="Marker";
 			position[]={14470.054,38.665585,18979.998};
@@ -19300,7 +19149,7 @@ class Mission
 			b=0.69999999;
 			id=2594;
 		};
-		class Item30
+		class Item28
 		{
 			dataType="Comment";
 			class PositionInfo
@@ -19311,7 +19160,7 @@ class Mission
 			id=2595;
 			atlOffset=-0.00031280518;
 		};
-		class Item31
+		class Item29
 		{
 			dataType="Layer";
 			name="First Area";
@@ -19425,7 +19274,7 @@ class Mission
 			id=2619;
 			atlOffset=1.2480545;
 		};
-		class Item32
+		class Item30
 		{
 			dataType="Layer";
 			name="Static";
@@ -20001,7 +19850,7 @@ class Mission
 			id=2780;
 			atlOffset=4.2162552;
 		};
-		class Item33
+		class Item31
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -20016,7 +19865,7 @@ class Mission
 			type="ModuleCoverMap_F";
 			atlOffset=23.114319;
 		};
-		class Item34
+		class Item32
 		{
 			dataType="Marker";
 			position[]={14594.497,42.454102,20788.715};
@@ -20027,7 +19876,7 @@ class Mission
 			id=2785;
 			atlOffset=-4.3060303;
 		};
-		class Item35
+		class Item33
 		{
 			dataType="Marker";
 			position[]={14594.414,47.028736,20791.859};
@@ -20043,7 +19892,7 @@ class Mission
 			id=2786;
 			atlOffset=0.17261887;
 		};
-		class Item36
+		class Item34
 		{
 			dataType="Marker";
 			position[]={14594.411,47.028191,20791.85};
@@ -20059,7 +19908,7 @@ class Mission
 			id=2787;
 			atlOffset=0.17245865;
 		};
-		class Item37
+		class Item35
 		{
 			dataType="Marker";
 			position[]={14594.267,47.17104,20795.311};
@@ -20068,7 +19917,7 @@ class Mission
 			id=2788;
 			atlOffset=0.037586212;
 		};
-		class Item38
+		class Item36
 		{
 			dataType="Logic";
 			class PositionInfo
@@ -20079,7 +19928,7 @@ class Mission
 			id=2789;
 			type="LocationVillage_F";
 		};
-		class Item39
+		class Item37
 		{
 			dataType="Marker";
 			position[]={14253.987,36.647999,18937.986};
@@ -20091,7 +19940,7 @@ class Mission
 			id=2809;
 			atlOffset=-2.6702881e-005;
 		};
-		class Item40
+		class Item38
 		{
 			dataType="Marker";
 			position[]={13776.38,20.286366,18928.777};
@@ -20103,7 +19952,7 @@ class Mission
 			id=2822;
 			atlOffset=-2.6702881e-005;
 		};
-		class Item41
+		class Item39
 		{
 			dataType="Group";
 			side="West";
@@ -20166,7 +20015,7 @@ class Mission
 			id=2823;
 			atlOffset=0.68299866;
 		};
-		class Item42
+		class Item40
 		{
 			dataType="Group";
 			side="West";
@@ -20229,7 +20078,7 @@ class Mission
 			id=2825;
 			atlOffset=0.00019836426;
 		};
-		class Item43
+		class Item41
 		{
 			dataType="Group";
 			side="West";
@@ -20292,7 +20141,7 @@ class Mission
 			id=2827;
 			atlOffset=1.0680008;
 		};
-		class Item44
+		class Item42
 		{
 			dataType="Marker";
 			position[]={14957.059,37.564941,21364.773};
@@ -20301,7 +20150,7 @@ class Mission
 			id=2829;
 			atlOffset=-45.405235;
 		};
-		class Item45
+		class Item43
 		{
 			dataType="Marker";
 			position[]={9189.6318,13.390137,22100.43};
@@ -20310,7 +20159,7 @@ class Mission
 			id=2830;
 			atlOffset=-3.9971447;
 		};
-		class Item46
+		class Item44
 		{
 			dataType="Marker";
 			position[]={16124.73,15.85463,21327.506};
@@ -20322,7 +20171,7 @@ class Mission
 			id=2872;
 			atlOffset=-0.00020122528;
 		};
-		class Item47
+		class Item45
 		{
 			dataType="Marker";
 			position[]={15118.016,40.480999,20179.453};
@@ -20334,7 +20183,7 @@ class Mission
 			id=2873;
 			atlOffset=-4.5776367e-005;
 		};
-		class Item48
+		class Item46
 		{
 			dataType="Marker";
 			position[]={14595.146,28.857786,20099.408};
@@ -20346,7 +20195,7 @@ class Mission
 			id=2874;
 			atlOffset=-4.5776367e-005;
 		};
-		class Item49
+		class Item47
 		{
 			dataType="Object";
 			class PositionInfo
@@ -20363,7 +20212,7 @@ class Mission
 			id=2877;
 			type="Land_CampingTable_F";
 		};
-		class Item50
+		class Item48
 		{
 			dataType="Object";
 			class PositionInfo
@@ -20380,7 +20229,7 @@ class Mission
 			id=2878;
 			type="Land_CampingTable_F";
 		};
-		class Item51
+		class Item49
 		{
 			dataType="Object";
 			class PositionInfo
@@ -20398,7 +20247,7 @@ class Mission
 			type="OfficeTable_01_new_F";
 			atlOffset=0.00011444092;
 		};
-		class Item52
+		class Item50
 		{
 			dataType="Object";
 			class PositionInfo
@@ -20415,7 +20264,7 @@ class Mission
 			type="acex_intelitems_document";
 			atlOffset=0.81526947;
 		};
-		class Item53
+		class Item51
 		{
 			dataType="Object";
 			class PositionInfo
@@ -20434,7 +20283,7 @@ class Mission
 			type="acex_intelitems_document";
 			atlOffset=0.00023651123;
 		};
-		class Item54
+		class Item52
 		{
 			dataType="Object";
 			class PositionInfo

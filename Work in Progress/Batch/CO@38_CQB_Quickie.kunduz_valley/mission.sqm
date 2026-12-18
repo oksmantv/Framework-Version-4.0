@@ -425,7 +425,7 @@ class CustomAttributes
 				class data
 				{
 					singleType="BOOL";
-					value=1;
+					value=0;
 				};
 			};
 		};
@@ -13326,7 +13326,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="NATO-D";
+														value="CUSTOM-W";
 													};
 												};
 												class Item1
@@ -13353,7 +13353,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="ISLAMICSTATE";
+														value="CUSTOM-E";
 													};
 												};
 												class Item1
@@ -13380,7 +13380,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="AAF-W";
+														value="CUSTOM-I";
 													};
 												};
 												class Item1
@@ -19791,7 +19791,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 2";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="null = [2] spawn GW_Fnc_spawnList;";
 								sizeA=401.15601;
 								sizeB=615.04199;
@@ -19810,7 +19810,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 1";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="null = [1] spawn GW_Fnc_spawnList;";
 								sizeA=90;
 								sizeB=90;
@@ -23985,7 +23985,7 @@ class Mission
 								name="flag_west_1";
 							};
 							id=3487;
-							type="Flag_Blue_F";
+							type="GOL_Flag_Hellfish";
 							atlOffset=-9.5367432e-07;
 							class CustomAttributes
 							{
@@ -24195,7 +24195,7 @@ class Mission
 								name="flag_west_2";
 							};
 							id=3494;
-							type="Flag_Blue_F";
+							type="GOL_Flagpole_AAC";
 							atlOffset=-9.5367432e-07;
 							class CustomAttributes
 							{
@@ -24249,7 +24249,7 @@ class Mission
 										class data
 										{
 											singleType="STRING";
-											value="[(_this select 0), false,false] execVM ""Scripts\OKS_Vehicles\OKS_Helicopter.sqf"";";
+											value="[(_this select 0), false,false] spawn OKS_fnc_Helicopter;";
 										};
 									};
 								};
@@ -24377,7 +24377,7 @@ class Mission
 								pylons="rhsusf_mag_gau19_melb_left;rhs_mag_M229_19;rhs_mag_M229_19;rhsusf_mag_gau19_melb_right;";
 							};
 							id=3497;
-							type="RHS_MELB_AH6M";
+							type="GOL_MELB_AH6M";
 							class CustomAttributes
 							{
 								class Attribute0

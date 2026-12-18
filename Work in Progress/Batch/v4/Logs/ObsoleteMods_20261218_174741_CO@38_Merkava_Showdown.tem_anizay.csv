@@ -1,0 +1,5 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:49:32","Apply","CO@38_Merkava_Showdown.tem_anizay","mission.sqm","19773","DELETE","<unnamed> (id 2540)  DAPS_Options (no vanilla equivalent)","","2540","DAPS_Options","","Template Modules","[132, 5557]",""
+"2026-12-18 17:49:32","Apply","CO@38_Merkava_Showdown.tem_anizay","mission.sqm","19827","DELETE","<unnamed> (id 2541)  DAPS_AssignAPS (no vanilla equivalent)","","2541","DAPS_AssignAPS","","Template Modules","[132, 5545]",""
+"2026-12-18 17:49:32","Apply","CO@38_Merkava_Showdown.tem_anizay","mission.sqm","62","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:49:32","Apply","CO@38_Merkava_Showdown.tem_anizay","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_174931\CO@38_Merkava_Showdown.tem_anizay\mission.sqm"

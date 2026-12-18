@@ -12,7 +12,7 @@
 
 
 
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -38,7 +38,7 @@ private _Vehicles = [
 switch (_case) do {
 
 	case 1: {
-		[Group HVT_1,getPos HVT_1,west,false,nil] remoteExec ["OKS_Evacuate_HVT",0]; sleep 5;
+		[Group HVT_1,getPos HVT_1,west,false,nil] remoteExec ["OKS_fnc_Evacuate_HVT",0]; sleep 5;
 
 		// Hostage Room
 		[[[[2431.09,2103.12,4.42505],345,"Up",[]],[[2435.29,2101.9,4.42505],277,"Up",[]],[[2432.24,2100.83,4.42505],153,"Middle",[]],[[2428.22,2100.65,4.42505],116,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
@@ -146,9 +146,9 @@ switch (_case) do {
 			["UK3CB_CW_SOV_O_EARLY_BRDM2",[4559.26,526.074,1],268,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",0,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_r1_unhide",0,"crate_r2_unhide",0,"crate_r3_unhide",0,"wood_1_unhide",0,"maljutka_hide_source",0]]]]
 		],[]] call GW_Common_fnc_spawnGroup;
 
-		[ehelo_1,"Neutralize Mi-24P","Mi-24P","A %1 is located in the area of operations. It will make swift work of our motorised force, neutralize the threat.","heli","task_1",true,true] spawn OKS_Destroy_Task; sleep 5;
-		[ehelo_2,"Neutralize Mi-24P","Mi-24P","A %1 is located in the area of operations. It will make swift work of our motorised force, neutralize the threat.","heli","task_1",true,true] spawn OKS_Destroy_Task; sleep 5;
-		[ehelo_4,"Neutralize Mi-24P","Mi-24P","A %1 is located in the area of operations. It will make swift work of our motorised force, neutralize the threat.","heli","task_2",true,true] spawn OKS_Destroy_Task;
+		[ehelo_1,"Neutralize Mi-24P","Mi-24P","A %1 is located in the area of operations. It will make swift work of our motorised force, neutralize the threat.","heli","task_1",true,true] spawn OKS_fnc_Destroy_Task; sleep 5;
+		[ehelo_2,"Neutralize Mi-24P","Mi-24P","A %1 is located in the area of operations. It will make swift work of our motorised force, neutralize the threat.","heli","task_1",true,true] spawn OKS_fnc_Destroy_Task; sleep 5;
+		[ehelo_4,"Neutralize Mi-24P","Mi-24P","A %1 is located in the area of operations. It will make swift work of our motorised force, neutralize the threat.","heli","task_2",true,true] spawn OKS_fnc_Destroy_Task;
 		
 		// AA Guarding Airfield North
 		[[],[["rhs_Igla_AA_pod_msv",[681.005,7592.77,0],185,[["gunner",-1,[0]]],[]],["rhs_Igla_AA_pod_msv",[426.869,6993.63,0],118,[["gunner",-1,[0]]],[]]],[]] call GW_Common_fnc_spawnGroup;
@@ -170,18 +170,18 @@ switch (_case) do {
 			["UK3CB_CHD_O_UAZ_MG",[3392.53,2970.28,0],299,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]]
 		],[]] call GW_Common_fnc_spawnGroup;
 
-		[radio_1,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_CreateObjectives; sleep 3;
-		[radio_2,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_CreateObjectives; sleep 2;
-		[radio_3,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_CreateObjectives; sleep 3;
-		[radio_4,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_CreateObjectives; sleep 2;
-		[radio_5,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_CreateObjectives;
+		[radio_1,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_fnc_CreateObjectives; sleep 3;
+		[radio_2,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_fnc_CreateObjectives; sleep 2;
+		[radio_3,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_fnc_CreateObjectives; sleep 3;
+		[radio_4,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_fnc_CreateObjectives; sleep 2;
+		[radio_5,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_fnc_CreateObjectives;
 
 	};
 
 
 	case 2: {
 
-		["hq","side","1-1 Be advised, new intel suggests charges are planted at our FARP. Defuse the explosives before they cripple our air-assets on the ground. Godspeed, HQ out."] remoteExec ["OKS_Chat",0];
+		["hq","side","1-1 Be advised, new intel suggests charges are planted at our FARP. Defuse the explosives before they cripple our air-assets on the ground. Godspeed, HQ out."] remoteExec ["OKS_fnc_Chat",0];
 
 		// Charges Set.
 		private _i = 1;
@@ -193,7 +193,7 @@ switch (_case) do {
 				_notify = false;
 			};
 			_i = _i + 1;
-			[_X,1200,nil,"Task_01",_notify] spawn OKS_Defuse_Explosive; sleep 2.5;
+			[_X,1200,nil,"Task_01",_notify] spawn OKS_fnc_Defuse_Explosive; sleep 2.5;
 		} foreach [
 			bomb_1, bomb_2,
 			bomb_3, bomb_4, bomb_5, bomb_6
@@ -208,9 +208,9 @@ switch (_case) do {
 		// ],[]] call GW_Common_fnc_spawnGroup;
 
 		// Hunt Bases
-		[Spawn_1, Spawn_1, NEKY_Hunt_Trigger_1, 3,45,east,_Vehicles,30] spawn NEKY_Hunt_HuntBase;
-		[Spawn_2, Spawn_2, NEKY_Hunt_Trigger_1, 3,45,east,_Vehicles,30] spawn NEKY_Hunt_HuntBase;
-		[Spawn_3, Spawn_3, NEKY_Hunt_Trigger_1, 3,45,east,_Vehicles,30] spawn NEKY_Hunt_HuntBase;
+		[Spawn_1, Spawn_1, NEKY_Hunt_Trigger_1, 3,45,east,_Vehicles,30] spawn OKS_fnc_Huntbase;
+		[Spawn_2, Spawn_2, NEKY_Hunt_Trigger_1, 3,45,east,_Vehicles,30] spawn OKS_fnc_Huntbase;
+		[Spawn_3, Spawn_3, NEKY_Hunt_Trigger_1, 3,45,east,_Vehicles,30] spawn OKS_fnc_Huntbase;
 
 	};
 
@@ -290,10 +290,10 @@ switch (_case) do {
 	};
 
 	case 3: {
-		["hq","side","1-1 Be advised, air surveillance has confirmed a large contingent of infantry is moving out of the houses due east and heading your way. Repel the counter-attack!"] remoteExec ["OKS_Chat",0];	
+		["hq","side","1-1 Be advised, air surveillance has confirmed a large contingent of infantry is moving out of the houses due east and heading your way. Repel the counter-attack!"] remoteExec ["OKS_fnc_Chat",0];	
 		[true, ["defendtask", "task_2"], ["A large infantry contingent is heading our way to try and retake Rostok. Repel the invaders!", "Defend Rostok", "Defend"], [2998.98,2618.17,0], 1, 3, true,"defend"] call BIS_fnc_taskCreate;		
 		sleep 15;
-		[ehelo_3,"Neutralize Mi-24P","Mi-24P","A %1 is located in the area of operations. It will make swift work of our motorised force, neutralize the threat.","heli","defendtask",true,true] spawn OKS_Destroy_Task;
+		[ehelo_3,"Neutralize Mi-24P","Mi-24P","A %1 is located in the area of operations. It will make swift work of our motorised force, neutralize the threat.","heli","defendtask",true,true] spawn OKS_fnc_Destroy_Task;
 		["hq","side","1-1 Be advised, enemy aircraft spotted heading in from the north-west airfield. We suspect its another Mi-24P. Take it out!"] spawn OKS_Chat;
 		sleep 15;
 		[[artyStrike_1,artyStrike_2,artyStrike_3,artyStrike_4],"rhs_ammo_3of56",1.5,15,30,true,"defendtask"] spawn OKS_Fallback_Artillery;
@@ -305,19 +305,19 @@ switch (_case) do {
 		sleep (140 * _TimeMultiplier);
 
 		Attack_1_Clear = false; Attack_2_Clear = false; Attack_3_Clear = false; Attack_4_Clear = false; Attack_5_Clear = false;
-		[rush_1,5,2,independent,1500,"Attack_1_Clear"] spawn OKS_Lambs_ChargeSpawn; sleep 5;
-		[rush_2,5,2,independent,1500,"Attack_2_Clear"] spawn OKS_Lambs_ChargeSpawn; sleep 5;
-		[rush_3,5,2,independent,1500,"Attack_3_Clear"] spawn OKS_Lambs_ChargeSpawn; sleep 5;
-		[rush_4,5,2,independent,1500,"Attack_4_Clear"] spawn OKS_Lambs_ChargeSpawn; sleep 5;
-		[rush_5,5,2,independent,1500,"Attack_5_Clear"] spawn OKS_Lambs_ChargeSpawn; sleep 5;
+		[rush_1,5,2,independent,1500,"Attack_1_Clear"] spawn OKS_fnc_LambsChargeSpawn; sleep 5;
+		[rush_2,5,2,independent,1500,"Attack_2_Clear"] spawn OKS_fnc_LambsChargeSpawn; sleep 5;
+		[rush_3,5,2,independent,1500,"Attack_3_Clear"] spawn OKS_fnc_LambsChargeSpawn; sleep 5;
+		[rush_4,5,2,independent,1500,"Attack_4_Clear"] spawn OKS_fnc_LambsChargeSpawn; sleep 5;
+		[rush_5,5,2,independent,1500,"Attack_5_Clear"] spawn OKS_fnc_LambsChargeSpawn; sleep 5;
 
-		["hq","side","1-1 Be advised, air surveillance has confirmed a BRDM-platoon heading in from the MSR due east. Repel them! HQ out."] remoteExec ["OKS_Chat",0];	
+		["hq","side","1-1 Be advised, air surveillance has confirmed a BRDM-platoon heading in from the MSR due east. Repel them! HQ out."] remoteExec ["OKS_fnc_Chat",0];	
 		{
-			[_X,NEKY_Hunt_Trigger_3,"UK3CB_CW_SOV_O_LATE_BRDM2",8,east,1500] spawn OKS_Mechanized_Spawn
+			[_X,NEKY_Hunt_Trigger_3,"UK3CB_CW_SOV_O_LATE_BRDM2",8,east,1500] spawn OKS_fnc_Mechanized_Spawn
 		} foreach [mech_1,mech_2];
 
 		sleep 240;
-		["hq","side","1-1 Be advised, air surveillance has confirmed a company of motorised infantry is heading in from the road north-west. Repel them!"] remoteExec ["OKS_Chat",0];	
+		["hq","side","1-1 Be advised, air surveillance has confirmed a company of motorised infantry is heading in from the road north-west. Repel them!"] remoteExec ["OKS_fnc_Chat",0];	
 		[[],[["rhs_tigr_msv",[2360.05,3800.2,0],204,[["driver",-1,[]],["cargo",0,[]],["cargo",1,[]],["cargo",2,[]],["cargo",3,[]],["cargo",4,[]],["cargo",7,[0]],["cargo",5,[1]]],[[6,["standard",1]],[7,["spare_hide",0]]]]],[[[2534.21,3275.99,0],[[0,"Move"],[1,"SAFE"]]],[[3041.12,2698.25,0],[[0,"GetOut"]]],[[3074.47,2642.03,0],[[0,"SAD"],[1,"AWARE"],[5,"FULL"]]]]] call GW_Common_fnc_spawnGroup;
 		[[],[["rhs_tigr_msv",[2373.85,3841.36,0],190,[["driver",-1,[]],["cargo",0,[]],["cargo",1,[]],["cargo",2,[]],["cargo",3,[]],["cargo",4,[]],["cargo",7,[0]],["cargo",5,[1]]],[[6,["standard",1]],[7,["spare_hide",0]]]]],[[[2534.21,3275.99,0],[[0,"Move"],[1,"SAFE"]]],[[3043.81,2733.15,0],[[0,"GetOut"]]],[[3045.09,2617.48,0],[[0,"SAD"],[1,"AWARE"],[5,"FULL"]]]]] call GW_Common_fnc_spawnGroup;
 		[[],[["rhs_tigr_msv",[2377.71,3888.37,-6.10352e-05],194,[["driver",-1,[]],["cargo",0,[]],["cargo",1,[]],["cargo",2,[]],["cargo",3,[]],["cargo",4,[]],["cargo",7,[0]],["cargo",5,[1]]],[[6,["standard",1]],[7,["spare_hide",0]]]]],[[[2534.21,3275.99,0],[[0,"Move"],[1,"SAFE"]]],[[3004.67,2784.64,0],[[0,"GetOut"]]],[[3010.41,2632.1,0],[[0,"SAD"],[1,"AWARE"],[5,"FULL"]]]]] call GW_Common_fnc_spawnGroup;
@@ -365,11 +365,11 @@ switch (_case) do {
 		[[[[4278.48,3453.73,1.33307],349,"Middle",[]],[[4281.03,3455.51,1.18121],349,"Middle",[]],[[4292.24,3451.99,0.725525],349,"Middle",[]],[[4296.38,3454.64,0.50293],349,"Middle",[]],[[4268.04,3454.4,2.05353],349,"Middle",[]],[[4264.87,3450.33,2.48279],318,"Middle",[]]],[["UK3CB_LNM_O_KORD_high",[4288.78,3453.35,0],6,[["gunner",-1,[0]]],[]],["UK3CB_LNM_O_KORD_high",[4274.53,3455.13,0],6,[["gunner",-1,[0]]],[]]],[]] call GW_Common_fnc_spawnGroup;
 
 		// Hunters
-		[Spawn_4, Spawn_4, NEKY_Hunt_Trigger_2, 8,600,east,_Vehicles,200] spawn NEKY_Hunt_HuntBase;
-		[Spawn_5, Spawn_5, NEKY_Hunt_Trigger_2, 8,600,east,_Vehicles,200] spawn NEKY_Hunt_HuntBase;
-		[Spawn_6, Spawn_6, NEKY_Hunt_Trigger_2, 8,600,east,_Vehicles,200] spawn NEKY_Hunt_HuntBase;
-		[Spawn_7, Spawn_7, NEKY_Hunt_Trigger_2, 8,600,east,_Vehicles,200] spawn NEKY_Hunt_HuntBase;
-		[Spawn_8, Spawn_8, NEKY_Hunt_Trigger_2, 8,600,east,_Vehicles,200] spawn NEKY_Hunt_HuntBase;		
+		[Spawn_4, Spawn_4, NEKY_Hunt_Trigger_2, 8,600,east,_Vehicles,200] spawn OKS_fnc_Huntbase;
+		[Spawn_5, Spawn_5, NEKY_Hunt_Trigger_2, 8,600,east,_Vehicles,200] spawn OKS_fnc_Huntbase;
+		[Spawn_6, Spawn_6, NEKY_Hunt_Trigger_2, 8,600,east,_Vehicles,200] spawn OKS_fnc_Huntbase;
+		[Spawn_7, Spawn_7, NEKY_Hunt_Trigger_2, 8,600,east,_Vehicles,200] spawn OKS_fnc_Huntbase;
+		[Spawn_8, Spawn_8, NEKY_Hunt_Trigger_2, 8,600,east,_Vehicles,200] spawn OKS_fnc_Huntbase;		
 
 	};
 
@@ -418,13 +418,13 @@ switch (_case) do {
 		   All Locations are not required, the script will find its own locations, however for the best experience and best result, help the dynamic script by placing these logics.
 
 		   Example:
-		   [Trigger_1,false,[0,0,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
+		   [Trigger_1,false,[0,0,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
 		*/
 
 		/* Example of Dynamic Scripts */
 		/*
 		if(isServer) then {
-			waitUntil{sleep 5; !(isNil "OKS_CreateZone")};
+			waitUntil{sleep 5; !(isNil "OKS_fnc_CreateZone")};
 
 			//// START OF ZONE /////
 			[	Trigger_1,  // Name of Trigger used as Spawn Area
@@ -454,7 +454,7 @@ switch (_case) do {
 				],
 				[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 				,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-			] spawn OKS_CreateZone;
+			] spawn OKS_fnc_CreateZone;
 			//// END OF ZONE ////
 
 		};
@@ -472,15 +472,15 @@ switch (_case) do {
 		   	6 - Unit Selection - (Integer/String/Array with Strings)
 		   	7 - Refresh Rate in Seconds (Integer/Number)
 
-			[Base_1, Spawn_1, NEKY_Hunt_Trigger_1, 5,30,independent,6,30] spawn NEKY_Hunt_HuntBase;
-			[Base_2, Spawn_2, NEKY_Hunt_Trigger_1, 5,30,independent,"CUP_I_LR_MG_AAF",30] spawn NEKY_Hunt_HuntBase;
-			[Base_2, Spawn_2, NEKY_Hunt_Trigger_1, 5,30,independent,["CUP_I_LR_MG_AAF","CUP_I_LR_MG_AAF"],30] spawn NEKY_Hunt_HuntBase;
+			[Base_1, Spawn_1, NEKY_Hunt_Trigger_1, 5,30,independent,6,30] spawn OKS_fnc_Huntbase;
+			[Base_2, Spawn_2, NEKY_Hunt_Trigger_1, 5,30,independent,"CUP_I_LR_MG_AAF",30] spawn OKS_fnc_Huntbase;
+			[Base_2, Spawn_2, NEKY_Hunt_Trigger_1, 5,30,independent,["CUP_I_LR_MG_AAF","CUP_I_LR_MG_AAF"],30] spawn OKS_fnc_Huntbase;
 		*/
 		/* Example of Hunt Bases */
 		/*
 		if(isServer && GOL_NEKY_HUNT isEqualTo 1) then {
-			waitUntil{sleep 5; !(isNil "NEKY_Hunt_HuntBase")};
-			[Base_1, Spawn_1, NEKY_Hunt_Trigger_1, 5,600+(random 300),east,6,120+(120)] spawn NEKY_Hunt_HuntBase;
+			waitUntil{sleep 5; !(isNil "OKS_fnc_Huntbase")};
+			[Base_1, Spawn_1, NEKY_Hunt_Trigger_1, 5,600+(random 300),east,6,120+(120)] spawn OKS_fnc_Huntbase;
 		};
 
 /*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
@@ -496,11 +496,11 @@ switch (_case) do {
 		   5 - Type of Insert (Unload ONLY) (String)
 		   6 - gunner Split - [How many teams,Procent of gunner] (Array)
 
-		   [Base_3,Spawn_3, NEKY_Hunt_Trigger_1,independent,"I_Heli_Transport_02_F","Random",[2,1]] spawn NEKY_Airbase;
+		   [Base_3,Spawn_3, NEKY_Hunt_Trigger_1,independent,"I_Heli_Transport_02_F","Random",[2,1]] spawn OKS_fnc_Airbase;
 		*/
 		/* Example of Air Bases */
 		/*
 		if(isServer && GOL_NEKY_AIRDROP isEqualTo 1) then {
-			waitUntil{sleep 5; !(isNil "NEKY_Airbase")};
-			[Base_3,Spawn_3, NEKY_Hunt_Trigger_1,independent,"I_Heli_Transport_02_F","Random",[2,1]] spawn NEKY_Airbase;
+			waitUntil{sleep 5; !(isNil "OKS_fnc_Airbase")};
+			[Base_3,Spawn_3, NEKY_Hunt_Trigger_1,independent,"I_Heli_Transport_02_F","Random",[2,1]] spawn OKS_fnc_Airbase;
 		};

@@ -9,7 +9,7 @@
 	Returning Value:
 		None
 */
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -23,14 +23,14 @@ switch (_case) do {
 	case 0: {
 		CONVOY_DEAD = false;
 		publicVariable "CONVOY_DEAD";
-		["hq","side","1-1 be advised, the enemy armored column is inbound from the south. ETA 4 minutes! The column is led by two T-72 tanks, followed by 4 IFVs, drone surveilance will give you an early warning when they are nearby, HQ out!"] remoteExec ["OKS_Chat",0];
+		["hq","side","1-1 be advised, the enemy armored column is inbound from the south. ETA 4 minutes! The column is led by two T-72 tanks, followed by 4 IFVs, drone surveilance will give you an early warning when they are nearby, HQ out!"] remoteExec ["OKS_fnc_Chat",0];
 		"ambush1" remoteExec ["playSound",0];
 		sleep 240;
-		["hq","side","1-1 be advised, the enemy armored column in your area. ETA momentarily! Good luck! HQ out."] remoteExec ["OKS_Chat",0];
+		["hq","side","1-1 be advised, the enemy armored column in your area. ETA momentarily! Good luck! HQ out."] remoteExec ["OKS_fnc_Chat",0];
 		"ambush2" remoteExec ["playSound",0];
 		setAccTime 1;
 		// Convoy Ambush
-		[convoy_1,convoy_2,convoy_3,east,[6,["UK3CB_CHD_W_O_T72BA","UK3CB_CHD_W_O_T72BA","UK3CB_CHD_O_BMP1","UK3CB_CHD_O_BMP1","UK3CB_CHD_O_MTLB_PKT","UK3CB_CHD_O_MTLB_PKT"], 6, 20],[true,6],ENEMY_CONVOY_ARRAY, false, false] spawn OKS_Convoy_Spawn;
+		[convoy_1,convoy_2,convoy_3,east,[6,["UK3CB_CHD_W_O_T72BA","UK3CB_CHD_W_O_T72BA","UK3CB_CHD_O_BMP1","UK3CB_CHD_O_BMP1","UK3CB_CHD_O_MTLB_PKT","UK3CB_CHD_O_MTLB_PKT"], 6, 20],[true,6],ENEMY_CONVOY_ARRAY, false, false] spawn OKS_fnc_Convoy_Spawn;
 		sleep 30;
 		waitUntil { sleep 5; {{!Alive _X || !([_X] call ace_common_fnc_isAwake)} count units _X == count units _X} count ENEMY_CONVOY_ARRAY == count ENEMY_CONVOY_ARRAY};
 		CONVOY_DEAD = true;
@@ -40,7 +40,7 @@ switch (_case) do {
 	case 1: {
 
 		/// Dynamic + Static
-		[Trigger_1,false,[0,14,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
+		[Trigger_1,false,[0,14,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
 
 		// BMP-1
 		[[],[["UK3CB_CHD_O_BMP1",[4241.65,4686.77,-4.76837e-007],32,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["crate_l1_unhide",0,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_r1_unhide",1,"crate_r2_unhide",0,"crate_r3_unhide",1,"wood_1_unhide",1,"maljutka_hide_source",0]]]],["UK3CB_CHD_O_BMP1",[4384.97,4470.69,0.692341],321,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["crate_l1_unhide",0,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_r1_unhide",1,"crate_r2_unhide",0,"crate_r3_unhide",1,"wood_1_unhide",1,"maljutka_hide_source",0]]]]],[]] call GW_Common_fnc_spawnGroup;
@@ -76,15 +76,15 @@ switch (_case) do {
 		};
 		
 		// Officer
-		 [officer_1,0.5,50,true,true] spawn OKS_Surrender;
-		  [officer_2,0.5,50,true,true] spawn OKS_Surrender;
-		   [officer_3,0.5,50,true,true] spawn OKS_Surrender;
+		 [o] spawn OKS_fnc_Surrender;
+		  [o] spawn OKS_fnc_Surrender;
+		   [o] spawn OKS_fnc_Surrender;
 	};
 
 	case 2: {
 
 		/// Sawmill Objective
-		[Trigger_2,false,[0,20,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
+		[Trigger_2,false,[0,20,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
 
 		/// Static Infantry
 		[[[[3436.19,7045.2,0],43,"Up",[]],[[3480.89,7042.59,0],43,"Middle",[]],[[3492.29,7046.23,0],43,"Middle",[]],[[3504.48,7049.21,3.24143],115,"Middle",[]],[[3504.44,7059.46,4.07391],110,"Middle",[]]],[],[]] call GW_Common_fnc_spawnGroup;
@@ -104,7 +104,7 @@ switch (_case) do {
 	case 3: {
 
 		// Ammo Stockpile Objective
-		[Trigger_3,false,[0,25,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
+		[Trigger_3,false,[0,25,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
 
 		// Infantry Static
 		[[[[7291.65,5394.43,0],297,"Auto",[]],[[7290.62,5390.95,0.0637169],87,"Auto",[]],[[7268.39,5390.08,0.255505],28,"Auto",[]],[[7266.67,5379.89,0.644205],359,"Auto",[]],[[7270.74,5375.87,0.69313],26,"Auto",[]]],[],[]] call GW_Common_fnc_spawnGroup;
@@ -137,7 +137,7 @@ switch (_case) do {
 		};
 
 		// Officer
-		[officer_4,0.5,50,true,true] spawn OKS_Surrender;
+		[o] spawn OKS_fnc_Surrender;
 	};
 
 
@@ -147,11 +147,11 @@ switch (_case) do {
 		_Vehicles = ["UK3CB_CHD_O_MTLB_BMP", "UK3CB_CHD_O_MTLB_Cannon", "UK3CB_CHD_O_BRM1K", "UK3CB_CHD_O_BMP2K", "UK3CB_CHD_O_BMD1", "UK3CB_CHD_O_BMP1"];
 
 		// Infantry
-		[[3510.13,7526.03,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 20;
-		[[3312,7425.3,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 20;
-		[[3012.24,7100.75,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 20;
-		[[3256.82,6712.19,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 20;
-		[[2674.06,7106.76,0],5,east,000,[]] spawn OKS_Rush_SpawnGroup; sleep 20;
+		[[3510.13,7526.03,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 20;
+		[[3312,7425.3,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 20;
+		[[3012.24,7100.75,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 20;
+		[[3256.82,6712.19,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 20;
+		[[2674.06,7106.76,0],"rush",5,east,000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 20;
 
 		// Vehicle
 		[VehicleCounter_1,nil,selectRandom _Vehicles,east,3000] spawn OKS_Hunt_SpawnGroup; sleep 60;
@@ -165,10 +165,10 @@ switch (_case) do {
 		_Vehicles = ["UK3CB_CHD_O_MTLB_BMP", "UK3CB_CHD_O_MTLB_Cannon", "UK3CB_CHD_O_BRM1K", "UK3CB_CHD_O_BMP2K", "UK3CB_CHD_O_BMD1", "UK3CB_CHD_O_BMP1"];
 
 		// Infantry
-		[[4473.17,7385.67,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[4258.13,7258.74,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[4383.52,6948.04,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[3991.55,6901.19,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
+		[[4473.17,7385.67,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[4258.13,7258.74,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[4383.52,6948.04,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[3991.55,6901.19,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
 
 		// Vehicle
 		[VehicleCounter_3,nil,selectRandom _Vehicles,east,3000] spawn OKS_Hunt_SpawnGroup;
@@ -180,10 +180,10 @@ switch (_case) do {
 		_Vehicles = ["UK3CB_CHD_O_MTLB_BMP", "UK3CB_CHD_O_MTLB_Cannon", "UK3CB_CHD_O_BRM1K", "UK3CB_CHD_O_BMP2K", "UK3CB_CHD_O_BMD1", "UK3CB_CHD_O_BMP1"];
 
 		// Infantry
-		[[2708.96,6096.1,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[3469.76,6450.7,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[3501.54,6487.3,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[3527.79,6535.67,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
+		[[2708.96,6096.1,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[3469.76,6450.7,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[3501.54,6487.3,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[3527.79,6535.67,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
 
 		// Vehicle
 		[VehicleCounter_1,nil,selectRandom _Vehicles,east,3000] spawn OKS_Hunt_SpawnGroup;	
@@ -196,10 +196,10 @@ switch (_case) do {
 		_Vehicles = ["UK3CB_CHD_O_MTLB_BMP", "UK3CB_CHD_O_MTLB_Cannon", "UK3CB_CHD_O_BRM1K", "UK3CB_CHD_O_BMP2K", "UK3CB_CHD_O_BMD1", "UK3CB_CHD_O_BMP1"];
 
 		// Infantry
-		[[7674.12,5705.14,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[7836.08,5870.96,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[7835.63,5952.59,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[7309.72,5908.96,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
+		[[7674.12,5705.14,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[7836.08,5870.96,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[7835.63,5952.59,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[7309.72,5908.96,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
 
 		// Vehicle
 		[VehicleCounter_4,nil,selectRandom _Vehicles,east,3000] spawn OKS_Hunt_SpawnGroup;	
@@ -212,10 +212,10 @@ switch (_case) do {
 		_Vehicles = ["UK3CB_CHD_O_MTLB_BMP", "UK3CB_CHD_O_MTLB_Cannon", "UK3CB_CHD_O_BRM1K", "UK3CB_CHD_O_BMP2K", "UK3CB_CHD_O_BMD1", "UK3CB_CHD_O_BMP1"];
 
 		// Infantry
-		[[8134.31,4905.34,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[8047.73,4910.06,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[7978.37,5792.84,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[7775.71,5590.13,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
+		[[8134.31,4905.34,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[8047.73,4910.06,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[7978.37,5792.84,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[7775.71,5590.13,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
 
 		// Vehicle
 		[VehicleCounter_5,nil,selectRandom _Vehicles,east,3000] spawn OKS_Hunt_SpawnGroup;			
@@ -228,10 +228,10 @@ switch (_case) do {
 		_Vehicles = ["UK3CB_CHD_O_MTLB_BMP", "UK3CB_CHD_O_MTLB_Cannon", "UK3CB_CHD_O_BRM1K", "UK3CB_CHD_O_BMP2K", "UK3CB_CHD_O_BMD1", "UK3CB_CHD_O_BMP1"];
 
 		// Infantry
-		[[5665.56,2506.81,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[6022.67,2343.37,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[6283.76,2349.66,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[6446.66,2310.14,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
+		[[5665.56,2506.81,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[6022.67,2343.37,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[6283.76,2349.66,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[6446.66,2310.14,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
 
 		// Vehicle
 		[VehicleCounter_6,nil,selectRandom _Vehicles,east,3000] spawn OKS_Hunt_SpawnGroup;			
@@ -243,10 +243,10 @@ switch (_case) do {
 		_Vehicles = ["UK3CB_CHD_O_MTLB_BMP", "UK3CB_CHD_O_MTLB_Cannon", "UK3CB_CHD_O_BRM1K", "UK3CB_CHD_O_BMP2K", "UK3CB_CHD_O_BMD1", "UK3CB_CHD_O_BMP1"];
 
 		// Infantry
-		[[6539.28,3484.07,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[6673.15,3344.46,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[6409.02,2781.41,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[6134.15,3048.96,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
+		[[6539.28,3484.07,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[6673.15,3344.46,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[6409.02,2781.41,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[6134.15,3048.96,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
 
 		// Vehicle
 		[VehicleCounter_7,nil,selectRandom _Vehicles,east,3000] spawn OKS_Hunt_SpawnGroup;			
@@ -258,10 +258,10 @@ switch (_case) do {
 		_Vehicles = ["UK3CB_CHD_O_MTLB_BMP", "UK3CB_CHD_O_MTLB_Cannon", "UK3CB_CHD_O_BRM1K", "UK3CB_CHD_O_BMP2K", "UK3CB_CHD_O_BMD1", "UK3CB_CHD_O_BMP1"];
 
 		// Infantry
-		[[5597.48,3123.08,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[5563.54,3267.16,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[5785.53,2948.26,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[5246.84,3387.45,0],5,east,2000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
+		[[5597.48,3123.08,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[5563.54,3267.16,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[5785.53,2948.26,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[5246.84,3387.45,0],"rush",5,east,2000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
 
 		// Vehicle
 		[VehicleCounter_6,nil,selectRandom _Vehicles,east,3000] spawn OKS_Hunt_SpawnGroup;	sleep 90;	

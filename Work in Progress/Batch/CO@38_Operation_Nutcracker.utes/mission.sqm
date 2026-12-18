@@ -418,7 +418,7 @@ class CustomAttributes
 				class data
 				{
 					singleType="BOOL";
-					value=1;
+					value=0;
 				};
 			};
 		};
@@ -13400,7 +13400,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="USA-W";
+														value="CUSTOM-I";
 													};
 												};
 												class Item1
@@ -21417,7 +21417,7 @@ class Mission
 										name="flag_east_1";
 									};
 									id=337;
-									type="Flag_Red_F";
+									type="GOL_Flag_Hellfish";
 									atlOffset=124.11543;
 									class CustomAttributes
 									{
@@ -21462,7 +21462,7 @@ class Mission
 										name="flag_east_2";
 									};
 									id=15407;
-									type="Flag_Red_F";
+									type="GOL_Flagpole_AAC";
 									atlOffset=124.12764;
 									class CustomAttributes
 									{
@@ -21706,10 +21706,9 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{null = [This] spawn OKS_fnc_ServiceStation;}";
 									};
 									id=267;
-									type="Land_HelipadCivil_F";
+									type="GOL_Helipad";
 								};
 								class Item1
 								{
@@ -21735,10 +21734,9 @@ class Mission
 									side="Empty";
 									class Attributes
 									{
-										init="call{null = [This] spawn OKS_fnc_ServiceStation;}";
 									};
 									id=15357;
-									type="Land_HelipadCivil_F";
+									type="GOL_Helipad";
 									atlOffset=120.90764;
 								};
 								class Item3
@@ -21752,10 +21750,9 @@ class Mission
 									side="Empty";
 									class Attributes
 									{
-										init="call{null = [This] spawn OKS_fnc_ServiceStation;}";
 									};
 									id=15359;
-									type="Land_HelipadCivil_F";
+									type="GOL_Helipad";
 									atlOffset=124.12766;
 								};
 							};
@@ -22361,7 +22358,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 5";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [5] spawn GW_Fnc_spawnList;}";
 						sizeC=0;
 						activationBy="ANYPLAYER";
@@ -22379,7 +22376,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 6";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [6] spawn GW_Fnc_spawnList;}";
 						sizeC=0;
 						activationBy="ANYPLAYER";
@@ -22397,7 +22394,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 4";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [4] spawn GW_Fnc_spawnList;}";
 						sizeC=0;
 						activationBy="ANYPLAYER";

@@ -1,0 +1,7 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:48:35","Apply","CO@38_Desert_Cougar.fata","mission.sqm","34073","DELETE","<unnamed> (id 2073)  DAPS_AssignAPS (no vanilla equivalent)","","2073","DAPS_AssignAPS","","","[960, 5628]",""
+"2026-12-18 17:48:35","Apply","CO@38_Desert_Cougar.fata","mission.sqm","34201","UNLINK","Sync link: <unnamed> (id 2073) DAPS_AssignAPS <-> <unnamed> (id 2072) rhsusf_m1240a1_m240_uik_usarmy_d","","","","","","","removed because the linked object was deleted"
+"2026-12-18 17:48:35","Apply","CO@38_Desert_Cougar.fata","mission.sqm","34211","UNLINK","Sync link: <unnamed> (id 2073) DAPS_AssignAPS <-> <unnamed> (id 2070) rhsusf_m1240a1_m2_uik_usarmy_d","","","","","","","removed because the linked object was deleted"
+"2026-12-18 17:48:35","Apply","CO@38_Desert_Cougar.fata","mission.sqm","34221","UNLINK","Sync link: <unnamed> (id 2069) rhsusf_m1245_m2crows_socom_deploy <-> <unnamed> (id 2073) DAPS_AssignAPS","","","","","","","removed because the linked object was deleted"
+"2026-12-18 17:48:35","Apply","CO@38_Desert_Cougar.fata","mission.sqm","60","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:48:35","Apply","CO@38_Desert_Cougar.fata","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_174835\CO@38_Desert_Cougar.fata\mission.sqm"

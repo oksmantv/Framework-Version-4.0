@@ -1,0 +1,139 @@
+﻿[2026-12-18 17:48:15] ====================================================================
+[2026-12-18 17:48:15]  GOL Framework 4 - Mission update
+[2026-12-18 17:48:15] ====================================================================
+[2026-12-18 17:48:15] Mission      : CO@38_Africa_Beat.swu_public_rhode_map
+[2026-12-18 17:48:15] Path         : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Africa_Beat.swu_public_rhode_map
+[2026-12-18 17:48:15] Detected     : Framework 3 (no FW4 version.hpp)  ->  FULL MIGRATION
+[2026-12-18 17:48:15] Template     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\GOL_FRAMEWORK_2021\GOL_Framework_2021.VR  (Framework 4.0.0.151226) (from batch)
+[2026-12-18 17:48:15] Backup       : none (skipped by user)
+[2026-12-18 17:48:15] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Africa_Beat.swu_public_rhode_map.log
+[2026-12-18 17:48:15] 
+[2026-12-18 17:48:15] Steps:
+[2026-12-18 17:48:15]   1. Stage selected FW3 gear kits
+[2026-12-18 17:48:15]   2. Remove FW3 folders
+[2026-12-18 17:48:15]   3. Remove FW3 files
+[2026-12-18 17:48:15]   4. Copy FW4 template files
+[2026-12-18 17:48:15]   5. Check init.sqf (keep mission code / replace old framework init)
+[2026-12-18 17:48:15]   6. Restore selected kits into CustomGear
+[2026-12-18 17:48:15]   7. Convert legacy objects (flags, crates, helipads, HCs, triggers)
+[2026-12-18 17:48:15]   8. Update mission.sqm, spawnList.sqf, init.sqf, Description.ext
+[2026-12-18 17:48:15]   9. Repair text damaged by older updaters (special characters, renamed settings)
+[2026-12-18 17:48:15]   10. Replace banned gear in CustomGear kits (HLC)
+[2026-12-18 17:48:15]   11. Obsolete mod sweep (v4\ObsoleteMods)
+[2026-12-18 17:48:15] 
+[2026-12-18 17:48:15] Deleted      : Core\ Modules\ Gear\ Scripts\, FW3 root files, loadimage.jpg, CurrentAddonOptionsImportSettings.txt
+[2026-12-18 17:48:15] Replaced     : Gear\, version.hpp, Description.ext (from template)
+[2026-12-18 17:48:15] Kept         : CustomGear\ (selected FW3 kits go into CUSTOM-W/E/I), spawnList.sqf, mission.sqm (updated in place)
+[2026-12-18 17:48:15] init.sqf     : kept if it has the "Initialization script for FW." header, otherwise replaced (original in v4\Logs)
+[2026-12-18 17:48:15] 
+[2026-12-18 17:48:15] === Step 1/11: Stage selected FW3 gear kits ===
+[2026-12-18 17:48:15]   Created temporary selected-kit backup directory.
+[2026-12-18 17:48:15]   Staged gw_gear_blufor kit 'USMC-D' for CustomGear\CUSTOM-W.sqf.
+[2026-12-18 17:48:15]   Staged gw_gear_opfor kit 'INSURGENT-ME' for CustomGear\CUSTOM-E.sqf.
+[2026-12-18 17:48:15]   Staged gw_gear_independent kit 'AAF-W' for CustomGear\CUSTOM-I.sqf.
+[2026-12-18 17:48:15] 
+[2026-12-18 17:48:15] === Step 2/11: Remove FW3 folders ===
+[2026-12-18 17:48:15]   DELETE       Modules\  | 70 file(s)
+[2026-12-18 17:48:15] 
+[2026-12-18 17:48:15] === Step 3/11: Remove FW3 files ===
+[2026-12-18 17:48:15]   Nothing to delete.
+[2026-12-18 17:48:15] 
+[2026-12-18 17:48:15] === Step 4/11: Copy FW4 template files ===
+[2026-12-18 17:48:15]   COPY         CustomGear\  | 7 file(s) from template
+[2026-12-18 17:48:16]   COPY         Gear\  | 8 file(s) from template
+[2026-12-18 17:48:16]   COPY         Description.ext  | fresh FW4 copy (briefing name + author are filled in later)
+[2026-12-18 17:48:16]   KEEP         mission.sqm  | mission file - not touched
+[2026-12-18 17:48:16]   KEEP         spawnList.sqf  | mission file - not touched
+[2026-12-18 17:48:16]   COPY         version.hpp  | from template
+[2026-12-18 17:48:16] 
+[2026-12-18 17:48:16] === Step 5/11: Check init.sqf (keep mission code / replace old framework init) ===
+[2026-12-18 17:48:16]   REPLACE      init.sqf  | old framework init (no 'Initialization script for FW.' header) - fresh template copy
+[2026-12-18 17:48:16]   WARN         Old init.sqf replaced - move mission-specific code (tasks etc.) back by hand  | original: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\init_original_20261218_174816.sqf
+[2026-12-18 17:48:16] 
+[2026-12-18 17:48:16] === Step 6/11: Restore selected kits into CustomGear ===
+[2026-12-18 17:48:16]   RESTORE      CustomGear\CUSTOM-W.sqf  | selected FW3 kit
+[2026-12-18 17:48:16]   UPDATE       gw_gear_blufor = CUSTOM-W  | mission.sqm
+[2026-12-18 17:48:16]   RESTORE      CustomGear\CUSTOM-E.sqf  | selected FW3 kit
+[2026-12-18 17:48:16]   UPDATE       gw_gear_opfor = CUSTOM-E  | mission.sqm
+[2026-12-18 17:48:16]   RESTORE      CustomGear\CUSTOM-I.sqf  | selected FW3 kit
+[2026-12-18 17:48:16]   UPDATE       gw_gear_independent = CUSTOM-I  | mission.sqm
+[2026-12-18 17:48:16]   Saved updated GW Gear addon options to mission.sqm.
+[2026-12-18 17:48:16]   Removed temporary selected-kit backup directory.
+[2026-12-18 17:48:16] 
+[2026-12-18 17:48:16] === Step 7/11: Convert legacy objects (flags, crates, helipads, HCs, triggers) ===
+[2026-12-18 17:48:17]   REPLACE      mission.sqm:22180  Land_HelipadCivil_F -> GOL_Helipad  | Service helipad
+[2026-12-18 17:48:17]   REPLACE      mission.sqm:23500  Box_Syndicate_Ammo_F -> GOL_TeamResupplybox_WEST  | Team resupply; init cleared (set by the class)
+[2026-12-18 17:48:17]   REPLACE      mission.sqm:23536  Box_Syndicate_Ammo_F -> GOL_TeamResupplybox_WEST  | Team resupply; init cleared (set by the class)
+[2026-12-18 17:48:17]   REPLACE      mission.sqm:23572  Box_Syndicate_Ammo_F -> GOL_TeamResupplybox_WEST  | Team resupply; init cleared (set by the class)
+[2026-12-18 17:48:17]   REPLACE      mission.sqm:23609  Box_Syndicate_Ammo_F -> GOL_TeamResupplybox_WEST  | Team resupply; init cleared (set by the class)
+[2026-12-18 17:48:17]   REPLACE      mission.sqm:24981  'flag_west_1' Flag_US_F -> GOL_Flag_Hellfish  | Staging flag
+[2026-12-18 17:48:17]   REPLACE      mission.sqm:25016  'flag_west_2' Flag_US_F -> GOL_Flagpole_AAC  | FARP flag
+[2026-12-18 17:48:17]   DELETE       mission.sqm:26441  'GOL_Arsenal_GL' Logic  | Arsenal logic - not used in FW4
+[2026-12-18 17:48:17]   DELETE       mission.sqm:26453  'GOL_Arsenal_LMG' Logic  | Arsenal logic - not used in FW4
+[2026-12-18 17:48:17]   DELETE       mission.sqm:26601  SAN_HeadlampSettings  | Headlamp module - not used in FW4
+[2026-12-18 17:48:17]   UPDATE       mission.sqm:21185  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:17]   UPDATE       mission.sqm:21204  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:17]   UPDATE       mission.sqm:21225  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:17]   UPDATE       mission.sqm:21246  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:17]   UPDATE       mission.sqm:21267  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:17]   UPDATE       mission.sqm:21289  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:17]   UPDATE       mission.sqm:21311  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:17]   WARN         mission.sqm:21333  trigger  | old player-in-vehicle condition combined with other code - update by hand
+[2026-12-18 17:48:17] 
+[2026-12-18 17:48:17] === Step 8/11: Update mission.sqm, spawnList.sqf, init.sqf, Description.ext ===
+[2026-12-18 17:48:17]   Starting mission processing in: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Africa_Beat.swu_public_rhode_map
+[2026-12-18 17:48:17]   Loaded mission.sqm
+[2026-12-18 17:48:17]   Loaded Description.ext
+[2026-12-18 17:48:17]   Parsed folder name: CO@38_Africa_Beat.swu_public_rhode_map
+[2026-12-18 17:48:17]   Extracted briefingName: Africa Beat
+[2026-12-18 17:48:17]   Map: swu_public_rhode_map
+[2026-12-18 17:48:17]   init.sqf: no legacy calls found
+[2026-12-18 17:48:17]   spawnList.sqf: no legacy calls found
+[2026-12-18 17:48:17]   Processing mission.sqm rewrites...
+[2026-12-18 17:48:17]   mission.sqm: structured rewrites done
+[2026-12-18 17:48:17]   mission.sqm: removed confirmed unused addon references
+[2026-12-18 17:48:17]   mission.sqm: string replacements done
+[2026-12-18 17:48:18]   mission.sqm: structured rewrites (post-replacements) done
+[2026-12-18 17:48:18]   mission.sqm: image path fixes done
+[2026-12-18 17:48:18]   mission.sqm: legacy line removal done
+[2026-12-18 17:48:18]   Reset GW_isConfigured to 0 (false) to trigger first-time setup
+[2026-12-18 17:48:18]   Extracted author from mission.sqm: Oksman
+[2026-12-18 17:48:18]   Updated BRIEFING_NAME to 'Africa Beat' in Description.ext
+[2026-12-18 17:48:18]   Updated author to 'Oksman' in Description.ext
+[2026-12-18 17:48:18]   UPDATE       Description.ext  | briefing name / author filled in
+[2026-12-18 17:48:18]   Saving mission.sqm...
+[2026-12-18 17:48:18]   UPDATE       mission.sqm  | legacy classnames, inits and images rewritten
+[2026-12-18 17:48:18] 
+[2026-12-18 17:48:18] === Step 9/11: Repair text damaged by older updaters (special characters, renamed settings) ===
+[2026-12-18 17:48:18]   Nothing to repair.
+[2026-12-18 17:48:18] 
+[2026-12-18 17:48:18] === Step 10/11: Replace banned gear in CustomGear kits (HLC) ===
+[2026-12-18 17:48:18]   No banned gear found.
+[2026-12-18 17:48:18] 
+[2026-12-18 17:48:18] === Step 11/11: Obsolete mod sweep (v4\ObsoleteMods) ===
+[2026-12-18 17:48:19]   UPDATE       mission.sqm  | 7 obsolete mod change(s)
+[2026-12-18 17:48:19]   UPDATE       CustomGear\CUSTOM-W.sqf  | 1 obsolete mod change(s)
+[2026-12-18 17:48:19]   Sweep log: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Africa_Beat.swu_public_rhode_map.log
+[2026-12-18 17:48:19] 
+[2026-12-18 17:48:19] === Summary ===
+[2026-12-18 17:48:19] Step Title                                                                        Changes Status      
+[2026-12-18 17:48:19] ---- -----                                                                        ------- ------      
+[2026-12-18 17:48:19]    1 Stage selected FW3 gear kits                                                       0 ok          
+[2026-12-18 17:48:19]    2 Remove FW3 folders                                                                 1 ok          
+[2026-12-18 17:48:19]    3 Remove FW3 files                                                                   0 ok          
+[2026-12-18 17:48:19]    4 Copy FW4 template files                                                            4 ok          
+[2026-12-18 17:48:19]    5 Check init.sqf (keep mission code / replace old framework init)                    1 warnings (1)
+[2026-12-18 17:48:19]    6 Restore selected kits into CustomGear                                              6 ok          
+[2026-12-18 17:48:19]    7 Convert legacy objects (flags, crates, helipads, HCs, triggers)                   17 warnings (1)
+[2026-12-18 17:48:19]    8 Update mission.sqm, spawnList.sqf, init.sqf, Description.ext                       2 ok          
+[2026-12-18 17:48:19]    9 Repair text damaged by older updaters (special characters, renamed settings)       0 ok          
+[2026-12-18 17:48:19]   10 Replace banned gear in CustomGear kits (HLC)                                       0 ok          
+[2026-12-18 17:48:19]   11 Obsolete mod sweep (v4\ObsoleteMods)                                               2 ok          
+[2026-12-18 17:48:19] Actions      : COPY 4, DELETE 4, KEEP 2, REPLACE 8, RESTORE 3, UPDATE 14, WARN 2
+[2026-12-18 17:48:19] Warnings     : 2
+[2026-12-18 17:48:19] Errors       : 0
+[2026-12-18 17:48:19] Backup       : none (skipped by user)
+[2026-12-18 17:48:19] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Africa_Beat.swu_public_rhode_map.log
+[2026-12-18 17:48:19] CSV (Excel)  : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Africa_Beat.swu_public_rhode_map.csv
+[2026-12-18 17:48:19] 
+[2026-12-18 17:48:19] Next: open the mission in 3DEN, save once and run Configure Mission (GW validation).

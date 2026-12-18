@@ -9,7 +9,7 @@
 	Returning Value:
 		None
 */
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -80,7 +80,7 @@ switch (_case) do {
 				],
 				[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 				,true      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-			] spawn OKS_CreateZone;
+			] spawn OKS_fnc_CreateZone;
 			//// END OF ZONE ////
 
 		/// Village
@@ -112,12 +112,12 @@ switch (_case) do {
 		];
 
 
-		[Base_1, Spawn_1, NEKY_Hunt_Trigger_1, 3,900,west,_VehicleArray,100] spawn NEKY_Hunt_HuntBase;
-		[Base_2, Spawn_2, NEKY_Hunt_Trigger_1, 3,900,west,_VehicleArray,100] spawn NEKY_Hunt_HuntBase;
-		[Base_3, Spawn_3, NEKY_Hunt_Trigger_1, 3,900,west,_VehicleArray,100] spawn NEKY_Hunt_HuntBase;
-		[Base_4, Spawn_4, NEKY_Hunt_Trigger_1, 3,900,west,5,100] spawn NEKY_Hunt_HuntBase;
-		[Base_5, Spawn_5, NEKY_Hunt_Trigger_1, 3,600,west,5,100] spawn NEKY_Hunt_HuntBase;
-		[Base_6, Spawn_6, NEKY_Hunt_Trigger_1, 3,900,west,_VehicleArray,100] spawn NEKY_Hunt_HuntBase;
+		[Base_1, Spawn_1, NEKY_Hunt_Trigger_1, 3,900,west,_VehicleArray,100] spawn OKS_fnc_Huntbase;
+		[Base_2, Spawn_2, NEKY_Hunt_Trigger_1, 3,900,west,_VehicleArray,100] spawn OKS_fnc_Huntbase;
+		[Base_3, Spawn_3, NEKY_Hunt_Trigger_1, 3,900,west,_VehicleArray,100] spawn OKS_fnc_Huntbase;
+		[Base_4, Spawn_4, NEKY_Hunt_Trigger_1, 3,900,west,5,100] spawn OKS_fnc_Huntbase;
+		[Base_5, Spawn_5, NEKY_Hunt_Trigger_1, 3,600,west,5,100] spawn OKS_fnc_Huntbase;
+		[Base_6, Spawn_6, NEKY_Hunt_Trigger_1, 3,900,west,_VehicleArray,100] spawn OKS_fnc_Huntbase;
 	};
 
 	case 3: {

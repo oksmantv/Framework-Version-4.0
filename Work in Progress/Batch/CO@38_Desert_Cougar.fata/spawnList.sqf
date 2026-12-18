@@ -9,7 +9,7 @@
 	Returning Value:
 		None
 */
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -21,7 +21,7 @@ params [
 switch (_case) do {
 
 	case 1: {
-		[convoySpawn_1,convoyWP_1,convoyEnd_1,EAST,[4,["UK3CB_TKM_O_BTR40_MG","UK3CB_TKM_O_BTR40","UK3CB_TKM_O_BTR40_MG"]],[true,4]] spawn OKS_Convoy_Spawn;
+		[convoySpawn_1,convoyWP_1,convoyEnd_1,EAST,[4,["UK3CB_TKM_O_BTR40_MG","UK3CB_TKM_O_BTR40","UK3CB_TKM_O_BTR40_MG"]],[true,4]] spawn OKS_fnc_Convoy_Spawn;
 		sleep 30;
 		[[ambush_1,ambush_2,ambush_3,ambush_4,ambush_5],5,EAST,700,true,true,30] spawn OKS_Rush_Spawn;		
 	};

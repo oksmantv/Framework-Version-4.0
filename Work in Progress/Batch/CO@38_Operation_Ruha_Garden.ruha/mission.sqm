@@ -80,7 +80,6 @@ addons[]=
 	"UK3CB_BAF_Vehicles_Husky",
 	"ACV",
 	"A3_Props_F_Decade_Objectives",
-	"USAF_F35A_C",
 	"UK3CB_Factions_CSAT_W_O",
 	"CUP_Misc3_Config",
 	"rhs_c_kamaz",
@@ -105,18 +104,16 @@ addons[]=
 	"A3_Ui_F_Enoch",
 	"A3_Props_F_Orange_Humanitarian_Garbage",
 	"UK3CB_BAF_Vehicles_Coyote_Jackal",
-	"Bro_Structures_Suburban",
 	"trencher_main",
 	"A3_Structures_F_Civ_Accessories",
 	"UK3CB_Factions_CW_SOV_O_EARLY",
-	"Bro_Structures",
 	"A3_Structures_F_Civ_Garbage"
 };
 class AddonsMetaData
 {
 	class List
 	{
-		items=60;
+		items=58;
 		class Item0
 		{
 			className="A3_Characters_F";
@@ -351,164 +348,150 @@ class AddonsMetaData
 		};
 		class Item35
 		{
-			className="USAF_F35A_C";
-			name="USAF_F35A_C";
-			author="USAF Mod Team";
-			url="https://gitlab.com/usaf-a3/usaf-mod";
-		};
-		class Item36
-		{
 			className="UK3CB_Factions_CST";
 			name="3CB Factions - CSAT";
 			author="3 Commando Brigade";
 			url="www.3commandobrigade.com";
 		};
-		class Item37
+		class Item36
 		{
 			className="CUP_Misc3_Config";
 			name="CUP_Misc3_Config";
 		};
-		class Item38
+		class Item37
 		{
 			className="rhs_c_kamaz";
 			name="KamAZ 5350";
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item39
+		class Item38
 		{
 			className="A3_Static_F_Sams";
 			name="Arma 3 Sams - Turrets";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item40
+		class Item39
 		{
 			className="A3_Structures_F_Exp";
 			name="Arma 3 Apex - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item41
+		class Item40
 		{
 			className="A3_Structures_F_EPA";
 			name="Arma 3 Survive Episode - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item42
+		class Item41
 		{
 			className="grad_trenches_assets";
 			name="grad_trenches_assets";
 		};
-		class Item43
+		class Item42
 		{
 			className="grad_trenches_functions";
 			name="grad_trenches_functions";
 		};
-		class Item44
+		class Item43
 		{
 			className="A3_Rocks_F";
 			name="Arma 3 - Rocks and Stones";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item45
+		class Item44
 		{
 			className="CUP_CAMisc";
 			name="CUP_CAMisc";
 		};
-		class Item46
+		class Item45
 		{
 			className="emr_main";
 			name="Enhanced Movement Rework";
 			author="Simplex Team";
 			url="https://github.com/SceptreOfficial/Enhanced-Movement-Rework";
 		};
-		class Item47
+		class Item46
 		{
 			className="A3_Structures_F_Orange";
 			name="Arma 3 Orange - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item48
+		class Item47
 		{
 			className="A3_Soft_F_Gamma";
 			name="Arma 3 - Unarmored Land Vehicles";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item49
+		class Item48
 		{
 			className="ace_explosives";
 			name="ACE3 - Explosives";
 			author="ACE-Team";
 			url="https://ace3.acemod.org/";
 		};
-		class Item50
+		class Item49
 		{
 			className="A3_Structures_F_Enoch_Industrial";
 			name="Arma 3 Contact Platform - Industrial Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item51
+		class Item50
 		{
 			className="A3_Structures_F_Enoch";
 			name="Arma 3 Contact Platform - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item52
+		class Item51
 		{
 			className="A3_Structures_F_Argo";
 			name="Arma 3 Malden - Buildings and Structures";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item53
+		class Item52
 		{
 			className="UK3CB_Factions_CHD";
 			name="3CB Factions - CHD";
 			author="3 Commando Brigade";
 			url="www.3commandobrigade.com";
 		};
-		class Item54
+		class Item53
 		{
 			className="A3_Ui_F_Enoch";
 			name="Arma 3 Enoch - User Interface";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item55
+		class Item54
 		{
 			className="A3_Props_F_Orange";
 			name="Arma 3 Orange - Decorative and Mission Objects";
 			author="Bohemia Interactive";
 			url="https://www.arma3.com";
 		};
-		class Item56
+		class Item55
 		{
 			className="UK3CB_BAF_Vehicles_Coyote_Jackal";
 			name="3CB BAF Vehicles - Coyote and Jackal";
 			author="3 Commando Brigade";
 			url="www.3commandobrigade.com";
 		};
-		class Item57
-		{
-			className="Bro_Structures";
-			name="[Bro] Milsim Structures";
-			author="Bromine";
-			url="https://steamcommunity.com/id/Brominum/myworkshopfiles/?appid=107410";
-		};
-		class Item58
+		class Item56
 		{
 			className="trencher_main";
 			name="main";
 			author="Seb";
 		};
-		class Item59
+		class Item57
 		{
 			className="UK3CB_Factions_CW_SOV";
 			name="3CB Factions - CW_SOV";
@@ -581,7 +564,7 @@ class CustomAttributes
 				class data
 				{
 					singleType="BOOL";
-					value=1;
+					value=0;
 				};
 			};
 		};
@@ -13631,7 +13614,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="BAF-W";
+														value="CUSTOM-W";
 													};
 												};
 												class Item1
@@ -13658,7 +13641,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="INSURGENT-CHDKZ";
+														value="CUSTOM-E";
 													};
 												};
 												class Item1
@@ -13685,7 +13668,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="RUSSIAN-W";
+														value="CUSTOM-I";
 													};
 												};
 												class Item1
@@ -20649,7 +20632,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 3";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="call{null = [3] spawn GW_Fnc_spawnList;}";
 								sizeA=919.15997;
 								sizeB=1423.504;
@@ -20670,7 +20653,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 1";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="null = [1] spawn GW_Fnc_spawnList;";
 								sizeC=0;
 								timeout[]={25,25,25};
@@ -20688,7 +20671,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 5";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="call{null = [5] spawn GW_Fnc_spawnList;}";
 								sizeA=1681.897;
 								sizeB=887.85303;
@@ -20710,7 +20693,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 6";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="call{null = [6] spawn GW_Fnc_spawnList;}";
 								sizeA=1577.504;
 								sizeB=1291.098;
@@ -20733,7 +20716,7 @@ class Mission
 							{
 								name="SpawnTrigger_4";
 								text="Spawn Trigger 4";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="call{null = [4] spawn GW_Fnc_spawnList;}";
 								sizeA=1068.286;
 								sizeB=3086.5959;
@@ -20756,7 +20739,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 2";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="call{null = [2] spawn GW_Fnc_spawnList;}";
 								sizeA=161.18492;
 								sizeB=174.47333;
@@ -20779,7 +20762,7 @@ class Mission
 							{
 								name="spawnTrigger_7";
 								text="Spawn Trigger 7";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="call{null = [7] spawn GW_Fnc_spawnList;}";
 								sizeA=155;
 								sizeB=155;
@@ -20801,7 +20784,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 11";
-								condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 								onActivation="null = [11] spawn GW_Fnc_spawnList;";
 								sizeA=498.03;
 								sizeB=1368.469;
@@ -21087,7 +21070,7 @@ class Mission
 					class Attributes
 					{
 						condition="triggerActivated spawnTrigger_4";
-						onActivation="[thisTrigger] spawn OKS_DeleteDeadAndObjects;";
+						onActivation="[thisTrigger] spawn OKS_fnc_DeleteDeadAndObjects;";
 						sizeA=1005.886;
 						sizeB=1172.595;
 					};
@@ -21103,7 +21086,7 @@ class Mission
 					class Attributes
 					{
 						condition="triggerActivated spawnTrigger_7";
-						onActivation="[thisTrigger] spawn OKS_DeleteDeadAndObjects;";
+						onActivation="[thisTrigger] spawn OKS_fnc_DeleteDeadAndObjects;";
 						sizeA=1383.6689;
 						sizeB=1172.595;
 					};
@@ -21212,7 +21195,7 @@ class Mission
 					class Attributes
 					{
 						condition="time > 5";
-						onActivation="  { " \n "    [_x, 1, 0.1, 100, 20, true, true, 30] spawn OKS_fnc_Surrender;" \n "  } foreach [officer_1,officer_2,officer_3,officer_4];";
+						onActivation="  { " \n "    [_] spawn OKS_fnc_Surrender;" \n "  } foreach [officer_1,officer_2,officer_3,officer_4];";
 						sizeA=0;
 						sizeB=0;
 					};
@@ -21234,7 +21217,7 @@ class Mission
 						name="AirSpawn_1";
 					};
 					id=5897;
-					type="Land_HelipadCivil_F";
+					type="GOL_Helipad";
 					atlOffset=1.9073486e-06;
 					class CustomAttributes
 					{
@@ -21269,7 +21252,7 @@ class Mission
 						name="AirSpawn_2";
 					};
 					id=5900;
-					type="Land_HelipadCivil_F";
+					type="GOL_Helipad";
 					atlOffset=1.9073486e-06;
 					class CustomAttributes
 					{
@@ -21304,7 +21287,7 @@ class Mission
 						name="AirSpawn_3";
 					};
 					id=5903;
-					type="Land_HelipadCivil_F";
+					type="GOL_Helipad";
 					atlOffset=-1.9073486e-06;
 					class CustomAttributes
 					{
@@ -23642,7 +23625,7 @@ class Mission
 								name="flag_west_1";
 							};
 							id=5357;
-							type="Flag_Blue_F";
+							type="GOL_Flag_Hellfish";
 							class CustomAttributes
 							{
 								class Attribute0
@@ -23738,7 +23721,7 @@ class Mission
 								name="flag_west_2";
 							};
 							id=5364;
-							type="Flag_Blue_F";
+							type="GOL_Flagpole_AAC";
 							class CustomAttributes
 							{
 								class Attribute0
@@ -23791,7 +23774,7 @@ class Mission
 										class data
 										{
 											singleType="STRING";
-											value="[(_this select 0), false,false] execVM ""Scripts\OKS_Vehicles\OKS_Helicopter.sqf"";";
+											value="[(_this select 0), false,false] spawn OKS_fnc_Helicopter;";
 										};
 									};
 								};
@@ -27998,10 +27981,9 @@ class Mission
 					flags=4;
 					class Attributes
 					{
-						pylons="USAF_PylonRack_2Rnd_AIM9X;USAF_PylonRack_4Rnd_GBU53;USAF_PylonRack_3Rnd_GBU12;USAF_Missile_1Rnd_AIM120;USAF_PylonRack_4Rnd_GBU53;USAF_PylonRack_4Rnd_GBU53;USAF_Missile_1Rnd_AIM120;USAF_PylonRack_3Rnd_GBU12;USAF_PylonRack_4Rnd_GBU53;USAF_PylonRack_2Rnd_AIM9X;";
 					};
 					id=5383;
-					type="USAF_F35A";
+					type="B_Plane_Fighter_01_F";
 				};
 				class Item8
 				{
@@ -28015,10 +27997,9 @@ class Mission
 					flags=4;
 					class Attributes
 					{
-						pylons="USAF_PylonRack_2Rnd_AIM9X;USAF_PylonRack_4Rnd_GBU53;USAF_PylonRack_3Rnd_GBU12;USAF_Missile_1Rnd_AIM120;USAF_PylonRack_4Rnd_GBU53;USAF_PylonRack_4Rnd_GBU53;USAF_Missile_1Rnd_AIM120;USAF_PylonRack_3Rnd_GBU12;USAF_PylonRack_4Rnd_GBU53;USAF_PylonRack_2Rnd_AIM9X;";
 					};
 					id=5384;
-					type="USAF_F35A";
+					type="B_Plane_Fighter_01_F";
 				};
 				class Item9
 				{
@@ -28032,10 +28013,9 @@ class Mission
 					flags=4;
 					class Attributes
 					{
-						pylons="USAF_PylonRack_2Rnd_AIM9X;USAF_PylonRack_4Rnd_GBU53;USAF_PylonRack_3Rnd_GBU12;USAF_Missile_1Rnd_AIM120;USAF_PylonRack_4Rnd_GBU53;USAF_PylonRack_4Rnd_GBU53;USAF_Missile_1Rnd_AIM120;USAF_PylonRack_3Rnd_GBU12;USAF_PylonRack_4Rnd_GBU53;USAF_PylonRack_2Rnd_AIM9X;";
 					};
 					id=5385;
-					type="USAF_F35A";
+					type="B_Plane_Fighter_01_F";
 				};
 				class Item10
 				{
@@ -35704,7 +35684,7 @@ class Mission
 										class data
 										{
 											singleType="STRING";
-											value="A Chedaki blocking position is located near the village of JÃ¤rvelÃ¤.  To make sure the 1 Rifles have a clear route to 2PARA, we must neutralize the blocking point! Destroy all hostiles and secure the site.";
+											value="A Chedaki blocking position is located near the village of Järvelä.  To make sure the 1 Rifles have a clear route to 2PARA, we must neutralize the blocking point! Destroy all hostiles and secure the site.";
 										};
 									};
 								};
@@ -38787,7 +38767,7 @@ class Mission
 					name="2PARA";
 					class Entities
 					{
-						items=53;
+						items=51;
 						class Item0
 						{
 							dataType="Object";
@@ -39519,41 +39499,6 @@ class Mission
 						};
 						class Item39
 						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={2229.3938,19.752981,2702.9021};
-								angles[]={0,0.45209426,0};
-							};
-							side="Empty";
-							flags=1;
-							class Attributes
-							{
-							};
-							id=4185;
-							type="Land_Bro_Suburb_1";
-							atlOffset=0.48253059;
-						};
-						class Item40
-						{
-							dataType="Object";
-							class PositionInfo
-							{
-								position[]={2278.241,21.615738,2660.5129};
-								angles[]={0,6.062139,0};
-							};
-							side="Empty";
-							flags=1;
-							class Attributes
-							{
-								name="para_2";
-							};
-							id=4184;
-							type="Land_Bro_Suburb_2";
-							atlOffset=0.37800026;
-						};
-						class Item41
-						{
 							dataType="Logic";
 							class PositionInfo
 							{
@@ -39563,7 +39508,7 @@ class Mission
 							id=4181;
 							type="Logic";
 						};
-						class Item42
+						class Item40
 						{
 							dataType="Logic";
 							class PositionInfo
@@ -39574,7 +39519,7 @@ class Mission
 							id=4183;
 							type="Logic";
 						};
-						class Item43
+						class Item41
 						{
 							dataType="Object";
 							class PositionInfo
@@ -39590,7 +39535,7 @@ class Mission
 							type="Land_HelipadEmpty_F";
 							atlOffset=3.8146973e-06;
 						};
-						class Item44
+						class Item42
 						{
 							dataType="Object";
 							class PositionInfo
@@ -39606,7 +39551,7 @@ class Mission
 							type="Land_HelipadEmpty_F";
 							atlOffset=3.8146973e-06;
 						};
-						class Item45
+						class Item43
 						{
 							dataType="Object";
 							class PositionInfo
@@ -39622,7 +39567,7 @@ class Mission
 							type="Land_HelipadEmpty_F";
 							atlOffset=3.8146973e-06;
 						};
-						class Item46
+						class Item44
 						{
 							dataType="Object";
 							class PositionInfo
@@ -39638,7 +39583,7 @@ class Mission
 							type="Land_HelipadEmpty_F";
 							atlOffset=3.8146973e-06;
 						};
-						class Item47
+						class Item45
 						{
 							dataType="Object";
 							class PositionInfo
@@ -39654,7 +39599,7 @@ class Mission
 							type="Land_HelipadEmpty_F";
 							atlOffset=3.8146973e-06;
 						};
-						class Item48
+						class Item46
 						{
 							dataType="Object";
 							class PositionInfo
@@ -39670,7 +39615,7 @@ class Mission
 							type="Land_HelipadEmpty_F";
 							atlOffset=9.5367432e-06;
 						};
-						class Item49
+						class Item47
 						{
 							dataType="Object";
 							class PositionInfo
@@ -39686,7 +39631,7 @@ class Mission
 							type="Land_HelipadEmpty_F";
 							atlOffset=3.8146973e-06;
 						};
-						class Item50
+						class Item48
 						{
 							dataType="Object";
 							class PositionInfo
@@ -39702,7 +39647,7 @@ class Mission
 							type="Land_HelipadEmpty_F";
 							atlOffset=3.8146973e-06;
 						};
-						class Item51
+						class Item49
 						{
 							dataType="Object";
 							class PositionInfo
@@ -39718,7 +39663,7 @@ class Mission
 							type="Land_HelipadEmpty_F";
 							atlOffset=3.8146973e-06;
 						};
-						class Item52
+						class Item50
 						{
 							dataType="Object";
 							class PositionInfo
@@ -45897,7 +45842,7 @@ class Mission
 			state=1;
 			class Entities
 			{
-				items=13;
+				items=11;
 				class Item0
 				{
 					dataType="Trigger";
@@ -46226,22 +46171,6 @@ class Mission
 					dataType="Object";
 					class PositionInfo
 					{
-						position[]={2737.7339,15.040774,4334.146};
-						angles[]={0,4.7422338,0};
-					};
-					side="Empty";
-					class Attributes
-					{
-					};
-					id=5168;
-					type="Land_Bro_Barracks_2";
-					atlOffset=0.25300026;
-				};
-				class Item9
-				{
-					dataType="Object";
-					class PositionInfo
-					{
 						position[]={2659.3967,17.92304,4291.7466};
 					};
 					side="Empty";
@@ -46253,23 +46182,7 @@ class Mission
 					type="Flag_CHD_Red_Star";
 					atlOffset=2.2090464;
 				};
-				class Item10
-				{
-					dataType="Object";
-					class PositionInfo
-					{
-						position[]={2660.1563,15.198246,4300.2778};
-						angles[]={0,1.5019703,0};
-					};
-					side="Empty";
-					class Attributes
-					{
-					};
-					id=5170;
-					type="Land_Bro_Barracks_2";
-					atlOffset=0.42105961;
-				};
-				class Item11
+				class Item9
 				{
 					dataType="Layer";
 					name="Officers";
@@ -46531,7 +46444,7 @@ class Mission
 					id=5183;
 					atlOffset=-19.15;
 				};
-				class Item12
+				class Item10
 				{
 					dataType="Logic";
 					class PositionInfo
@@ -46618,7 +46531,7 @@ class Mission
 								class data
 								{
 									singleType="STRING";
-									value="The OPFOR command compound is located west of Ruha in the village of HyyppÃ¤. Destroy all HQ equipment and capture of kill any officers.";
+									value="The OPFOR command compound is located west of Ruha in the village of Hyyppä. Destroy all HQ equipment and capture of kill any officers.";
 								};
 							};
 						};

@@ -9,7 +9,7 @@
 	Returning Value:
 		None
 */
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -28,7 +28,7 @@ switch (_case) do {
 		};
 
 		/// First line of defence
-		[Trigger_1,false,[0,14,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;	
+		[Trigger_1,false,[0,14,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;	
 
 		// Ambush Blockhouse 1
 		[[[[776.887,5113.2,2.93285],337,"Middle",[]],[[780.804,5113.5,2.00612],321,"Middle",[]],[[788.474,5113.24,1.10367],322,"Middle",[]],[[797.014,5104.88,2.47101],326,"Middle",[]]],[],[]] call GW_Common_fnc_spawnGroup;
@@ -60,9 +60,9 @@ switch (_case) do {
 
 		// Counter-Attack Block 1
 		// Infantry
-		[[1102.43,5115.81,0],3,east,1000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[1147.37,5245.02,0],3,east,1000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[1042.04,5382.1,0],3,east,1000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
+		[[1102.43,5115.81,0],"rush",3,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[1147.37,5245.02,0],"rush",3,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[1042.04,5382.1,0],"rush",3,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
 
 		// Flanking Vehicle
 		[[1123.17,4887.66,0],nil,"UK3CB_ARD_O_BMP1",east,1000] spawn OKS_Hunt_SpawnGroup; sleep 30;
@@ -77,9 +77,9 @@ switch (_case) do {
 
 		// Counter-Attack Block 2
 		// Infantry
-		[[1073.6,5461.68,0],4,east,1000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[1053.17,5569.46,0],4,east,1000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[997.228,5723.64,0],4,east,1000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
+		[[1073.6,5461.68,0],"rush",4,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[1053.17,5569.46,0],"rush",4,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[997.228,5723.64,0],"rush",4,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
 
 		// Flanking Vehicle
 		[[980.573,6036.67,0],nil,"UK3CB_ARD_O_BMP1",east,1000] spawn OKS_Hunt_SpawnGroup; sleep 30;
@@ -95,24 +95,24 @@ switch (_case) do {
 		// Second Objective
 		// Artillery 2.
 		[[[[2250.69,5234.89,0],209,"Up",[]],[[2254.7,5224.35,0.39624],83,"Up",[]],[[2267.27,5230.71,-7.62939e-006],193,"Up",[]],[[2278.35,5231.79,-1.52588e-005],174,"Up",[]],[[2275.58,5212.31,0.790611],209,"Up",[]],[[2281.27,5213.99,0.438629],209,"Up",[]],[[2280.1,5220.76,0.163963],346,"Up",[]],[[2257.41,5213.28,3.07684],52,"Up",[]],[[2253.65,5210.47,0.611534],11,"Middle",[]],[[2257.28,5212.66,0.440712],109,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
-		[east,arty_1,getpos target_1,6,300,180] spawn OKS_ArtyFire; sleep 7;
-		[east,arty_2,getpos target_1,6,300,180] spawn OKS_ArtyFire; sleep 9;
+		[east,arty_1,getpos target_1,6,300,180] spawn OKS_fnc_ArtyFire; sleep 7;
+		[east,arty_2,getpos target_1,6,300,180] spawn OKS_fnc_ArtyFire; sleep 9;
 
 		// Artillery 1
 		[[[[2323.09,5505.78,-1.52588e-005],118,"Up",[]],[[2318.88,5501.76,1.52588e-005],88,"Up",[]],[[2326.75,5492.03,0],25,"Up",[]],[[2336.6,5490.52,-1.52588e-005],287,"Up",[]],[[2346.68,5489.11,3.02043],154,"Up",[]],[[2338.97,5488.26,2.99748],180,"Up",[]],[[2337.28,5494.68,3.20659],256,"Up",[]],[[2344.56,5490.38,0.341415],118,"Up",[]],[[2340.1,5494.69,0.314972],2,"Up",[]],[[2341.2,5489.51,0.339645],327,"Up",[]],[[2351.99,5505.22,0],207,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
-		[east,arty_3,getpos target_1,6,300,180] spawn OKS_ArtyFire; sleep 6;
-		[east,arty_4,getpos target_1,6,300,180] spawn OKS_ArtyFire; sleep 8;
+		[east,arty_3,getpos target_1,6,300,180] spawn OKS_fnc_ArtyFire; sleep 6;
+		[east,arty_4,getpos target_1,6,300,180] spawn OKS_fnc_ArtyFire; sleep 8;
 
 		// Artillery HQ
 		[[[[2401.48,5018.01,0],307,"Up",[]],[[2407.36,5025.1,0],345,"Up",[]],[[2427.54,5024.32,3.67394],325,"Up",[]],[[2425.27,5024.17,3.62134],307,"Up",[]],[[2415.56,5007.1,0],326,"Up",[]],[[2427.46,5011.58,0],269,"Up",[]],[[2425.71,5019.72,0.502434],307,"Up",[]],[[2426.26,5024.13,0.508522],257,"Up",[]],[[2430.12,5014.34,3.66811],40,"Up",[]],[[2424.78,5021.15,3.61572],115,"Middle",[]],[[2425.35,5014.35,3.66655],56,"Middle",[]],[[2430.38,5028.51,0],262,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
-		[east,arty_5,getpos target_1,6,300,180] spawn OKS_ArtyFire;
+		[east,arty_5,getpos target_1,6,300,180] spawn OKS_fnc_ArtyFire;
 
-		[officer_1,0.5,50,true,true] spawn OKS_Surrender;
-		[officer_2,0.5,50,true,true] spawn OKS_Surrender;
+		[o] spawn OKS_fnc_Surrender;
+		[o] spawn OKS_fnc_Surrender;
 
 		// Dynamic
-		[Trigger_2,false,[0,24,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;	
-		[Trigger_3,false,[0,10,false,false],east,0,2,1,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;	
+		[Trigger_2,false,[0,24,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;	
+		[Trigger_3,false,[0,10,false,false],east,0,2,1,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;	
 	
 
 		// HuntBases
@@ -126,10 +126,10 @@ switch (_case) do {
 			"UK3CB_ARD_O_T34", 
 			"UK3CB_ARD_O_T55"
 		];
-		[Base_1, Spawn_1, NEKY_Hunt_Trigger_1, 5,900,east,_Vehicles,300] spawn NEKY_Hunt_HuntBase;
-		[Base_5, Spawn_5, NEKY_Hunt_Trigger_1, 5,900,east,_Vehicles,300] spawn NEKY_Hunt_HuntBase;
-		[Base_7, Spawn_7, NEKY_Hunt_Trigger_1, 5,900,east,_Vehicles,300] spawn NEKY_Hunt_HuntBase;
-		[Base_3, Spawn_3, NEKY_Hunt_Trigger_1, 5,900,east,_Vehicles,300] spawn NEKY_Hunt_HuntBase;
+		[Base_1, Spawn_1, NEKY_Hunt_Trigger_1, 5,900,east,_Vehicles,300] spawn OKS_fnc_Huntbase;
+		[Base_5, Spawn_5, NEKY_Hunt_Trigger_1, 5,900,east,_Vehicles,300] spawn OKS_fnc_Huntbase;
+		[Base_7, Spawn_7, NEKY_Hunt_Trigger_1, 5,900,east,_Vehicles,300] spawn OKS_fnc_Huntbase;
+		[Base_3, Spawn_3, NEKY_Hunt_Trigger_1, 5,900,east,_Vehicles,300] spawn OKS_fnc_Huntbase;
 
 	};
 
@@ -154,21 +154,21 @@ switch (_case) do {
 			"UK3CB_ARD_O_T34", 
 			"UK3CB_ARD_O_T55"
 		];
-		[Base_2, Spawn_2, NEKY_Hunt_Trigger_2, 5,900,east,_Vehicles,300] spawn NEKY_Hunt_HuntBase;
-		[Base_4, Spawn_4, NEKY_Hunt_Trigger_2, 5,900,east,_Vehicles,300] spawn NEKY_Hunt_HuntBase;
-		[Base_6, Spawn_6, NEKY_Hunt_Trigger_2, 5,900,east,_Vehicles,300] spawn NEKY_Hunt_HuntBase;
+		[Base_2, Spawn_2, NEKY_Hunt_Trigger_2, 5,900,east,_Vehicles,300] spawn OKS_fnc_Huntbase;
+		[Base_4, Spawn_4, NEKY_Hunt_Trigger_2, 5,900,east,_Vehicles,300] spawn OKS_fnc_Huntbase;
+		[Base_6, Spawn_6, NEKY_Hunt_Trigger_2, 5,900,east,_Vehicles,300] spawn OKS_fnc_Huntbase;
 
-		[Trigger_4,false,[0,24,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
+		[Trigger_4,false,[0,24,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
 	};
 
 	case 6: {
 
 		// Trench Counter-Attack
 		// Infantry
-		[[3523.03,5263.73,0],4,east,1000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[3471.56,5342.01,0],4,east,1000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[3421.01,5416.96,0],4,east,1000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
-		[[3352.74,5486.35,0],4,east,1000,[]] spawn OKS_Rush_SpawnGroup; sleep 5;
+		[[3523.03,5263.73,0],"rush",4,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[3471.56,5342.01,0],"rush",4,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[3421.01,5416.96,0],"rush",4,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
+		[[3352.74,5486.35,0],"rush",4,east,1000,[]] spawn OKS_fnc_Lambs_SpawnGroup; sleep 5;
 
 		// Flanking Vehicle
 		[[3328.35,5856.82,0],nil,"UK3CB_ARD_O_BMP1",east,1000] spawn OKS_Hunt_SpawnGroup; sleep 60;
@@ -195,8 +195,8 @@ switch (_case) do {
 		[[[[4530.65,5791.84,0],293,"Up",[]],[[4537.41,5771.91,0],242,"Up",[]],[[4532.08,5779.83,0],88,"Up",[]],[[4529.75,5774.59,0.536255],76,"Up",[]],[[4529.06,5783.42,0.536774],82,"Up",[]],[[4516.89,5819.4,0.536819],83,"Up",[]],[[4517.68,5810.89,0.536377],75,"Up",[]],[[4485.09,5757.55,6.79893],254,"Up",[]],[[4563.97,5754.67,6.53127],250,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
 		[[[[4537.33,5874.09,4.09344],277,"Up",[]],[[4548.19,5859.65,0.762085],293,"Up",[]],[[4539.19,5874.1,0.762375],301,"Up",[]],[[4546.64,5875.13,0.762375],171,"Up",[]],[[4542.95,5869.75,0.762375],176,"Up",[]],[[4543.14,5867.38,4.10901],293,"Up",[]],[[4546.91,5865.85,4.10901],302,"Up",[]],[[4545.34,5872.32,4.10901],30,"Up",[]],[[4565.19,5892.59,6.45718],254,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
 	
-		[officer_3,0.5,50,true,true] spawn OKS_Surrender;
-		[officer_4,0.5,50,true,true] spawn OKS_Surrender;
+		[o] spawn OKS_fnc_Surrender;
+		[o] spawn OKS_fnc_Surrender;
 
 	};
 

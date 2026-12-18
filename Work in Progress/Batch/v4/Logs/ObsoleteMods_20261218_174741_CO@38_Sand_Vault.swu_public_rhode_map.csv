@@ -1,0 +1,5 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:52:25","Apply","CO@38_Sand_Vault.swu_public_rhode_map","mission.sqm","17541","DELETE","<unnamed> (id 2540)  DAPS_Options (no vanilla equivalent)","","2540","DAPS_Options","","","[2590, 307]",""
+"2026-12-18 17:52:25","Apply","CO@38_Sand_Vault.swu_public_rhode_map","mission.sqm","17596","DELETE","<unnamed> (id 2541)  DAPS_AssignAPS (no vanilla equivalent)","","2541","DAPS_AssignAPS","","","[2590, 295]",""
+"2026-12-18 17:52:25","Apply","CO@38_Sand_Vault.swu_public_rhode_map","mission.sqm","52","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:52:25","Apply","CO@38_Sand_Vault.swu_public_rhode_map","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_175225\CO@38_Sand_Vault.swu_public_rhode_map\mission.sqm"

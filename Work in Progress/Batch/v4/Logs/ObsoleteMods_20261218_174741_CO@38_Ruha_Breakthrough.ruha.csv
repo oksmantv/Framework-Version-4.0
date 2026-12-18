@@ -1,0 +1,5 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:51:32","Apply","CO@38_Ruha_Breakthrough.ruha","mission.sqm","21262","DELETE","<unnamed> (id 2540)  DAPS_Options (no vanilla equivalent)","","2540","DAPS_Options","","","[3492, 164]",""
+"2026-12-18 17:51:32","Apply","CO@38_Ruha_Breakthrough.ruha","mission.sqm","21368","DELETE","<unnamed> (id 2541)  DAPS_AssignAPS (no vanilla equivalent)","","2541","DAPS_AssignAPS","","","[3492, 152]",""
+"2026-12-18 17:51:33","Apply","CO@38_Ruha_Breakthrough.ruha","mission.sqm","62","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:51:33","Apply","CO@38_Ruha_Breakthrough.ruha","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_175132\CO@38_Ruha_Breakthrough.ruha\mission.sqm"

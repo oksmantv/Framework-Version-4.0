@@ -63,14 +63,13 @@ addons[]=
 	"po_factions_fic",
 	"UK3CB_Factions_TKM",
 	"RHS_US_A2_AirImport",
-	"rhsusf_c_stryker",
-	"drongosaps"
+	"rhsusf_c_stryker"
 };
 class AddonsMetaData
 {
 	class List
 	{
-		items=26;
+		items=25;
 		class Item0
 		{
 			className="A3_Characters_F";
@@ -237,12 +236,6 @@ class AddonsMetaData
 			author="Red Hammer Studios";
 			url="http://www.rhsmods.org/";
 		};
-		class Item25
-		{
-			className="DrongosAPS";
-			name="Drongo's APS";
-			author="Drongo";
-		};
 	};
 };
 class DynamicSimulation
@@ -312,7 +305,7 @@ class CustomAttributes
 							"BOOL"
 						};
 					};
-					value=1;
+					value=0;
 				};
 			};
 		};
@@ -23299,7 +23292,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=139;
+		items=138;
 		class Item0
 		{
 			dataType="Layer";
@@ -24821,12 +24814,11 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{[this, [""gearbox"",""west""]] call GW_Gear_Fnc_Init;}";
 										name="gearbox";
 										description="Gearbox";
 									};
 									id=263;
-									type="Box_NATO_Equip_F";
+									type="GOL_GearBox_WEST";
 									class CustomAttributes
 									{
 										class Attribute0
@@ -24905,11 +24897,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="[this, [""small_box"",""west""]] call GW_Gear_Fnc_Init;";
 										description="Resupplie Small";
 									};
 									id=261;
-									type="B_supplyCrate_F";
+									type="GOL_SquadResupplybox_WEST";
 									atlOffset=-0.0011062622;
 								};
 								class Item3
@@ -24927,7 +24918,7 @@ class Mission
 										name="flag_west_1";
 									};
 									id=262;
-									type="Flag_Blue_F";
+									type="GOL_Flag_Hellfish";
 									class CustomAttributes
 									{
 										class Attribute0
@@ -25998,11 +25989,10 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="[this, [""small_box"",""west""]] call GW_Gear_Fnc_Init;";
 										description="Resupplie Small";
 									};
 									id=2669;
-									type="B_supplyCrate_F";
+									type="GOL_SquadResupplybox_WEST";
 									atlOffset=1.5258789e-005;
 								};
 							};
@@ -26329,7 +26319,7 @@ class Mission
 									{
 										health=0.89999998;
 										lock="UNLOCKED";
-										init="[this, ""medium""] call GW_MHQ_Fnc_Handler; null = [This,25,true] ExecVM ""Scripts\NEKY_ServiceStation\MobileSS.sqf""; [this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+										init="[this, ""medium""] call GW_MHQ_Fnc_Handler; null = [This,25,true] spawn OKS_fnc_MobileSS;";
 										name="mhq_1";
 										textures="rhs_desert";
 									};
@@ -26901,7 +26891,7 @@ class Mission
 									{
 										health=0.89999998;
 										lock="UNLOCKED";
-										init="[this, ""medium""] call GW_MHQ_Fnc_Handler; null = [This,25,true] ExecVM ""Scripts\NEKY_ServiceStation\MobileSS.sqf""; [this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+										init="[this, ""medium""] call GW_MHQ_Fnc_Handler; null = [This,25,true] spawn OKS_fnc_MobileSS;";
 										name="mhq_2";
 										textures="rhs_desert";
 									};
@@ -27473,7 +27463,7 @@ class Mission
 									{
 										health=0.89999998;
 										lock="UNLOCKED";
-										init="[this, ""medium""] call GW_MHQ_Fnc_Handler; null = [This,25,true] ExecVM ""Scripts\NEKY_ServiceStation\MobileSS.sqf""; [this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+										init="[this, ""medium""] call GW_MHQ_Fnc_Handler; null = [This,25,true] spawn OKS_fnc_MobileSS;";
 										name="mhq_3";
 										textures="rhs_desert";
 									};
@@ -28041,10 +28031,9 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{null = [This,25,true] ExecVM ""Scripts\NEKY_ServiceStation\MobileSS.sqf""; this setVariable [""ace_rearm_isSupplyVehicle"", true]}";
 									};
 									id=268;
-									type="CargoNet_01_box_F";
+									type="GOL_MobileServiceStation";
 									atlOffset=-0.00019836426;
 									class CustomAttributes
 									{
@@ -28082,10 +28071,9 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{null = [This] ExecVM ""Scripts\NEKY_ServiceStation\ServiceStation.sqf"";}";
 									};
 									id=267;
-									type="Land_HelipadCivil_F";
+									type="GOL_Helipad";
 									atlOffset=7.6293945e-006;
 								};
 								class Item2
@@ -28140,10 +28128,9 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="call{null = [This] ExecVM ""Scripts\NEKY_ServiceStation\ServiceStation.sqf"";}";
 									};
 									id=1952;
-									type="Land_HelipadCivil_F";
+									type="GOL_Helipad";
 								};
 								class Item6
 								{
@@ -28181,7 +28168,7 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+										init="[this] spawn OKS_fnc_Mechanized;";
 										textures="rhs_desert";
 									};
 									id=2506;
@@ -28737,7 +28724,7 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init=" [this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+										init=" [this] spawn OKS_fnc_Mechanized;";
 										textures="rhs_desert";
 									};
 									id=2507;
@@ -29293,7 +29280,7 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+										init="[this] spawn OKS_fnc_Mechanized;";
 										textures="rhs_desert";
 									};
 									id=2514;
@@ -29849,7 +29836,7 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init=" [this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+										init=" [this] spawn OKS_fnc_Mechanized;";
 										textures="rhs_desert";
 									};
 									id=2515;
@@ -30405,7 +30392,7 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+										init="[this] spawn OKS_fnc_Mechanized;";
 										textures="rhs_desert";
 									};
 									id=2525;
@@ -30960,7 +30947,7 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init=" [this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+										init=" [this] spawn OKS_fnc_Mechanized;";
 										textures="rhs_desert";
 									};
 									id=2526;
@@ -31531,7 +31518,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 2";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [2] spawn GW_Fnc_spawnList;}";
 						sizeA=120;
 						sizeB=120;
@@ -31551,7 +31538,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 3";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [3] spawn GW_Fnc_spawnList;}";
 						sizeA=794.77881;
 						sizeB=798.66553;
@@ -31571,7 +31558,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 1";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="null = [1] spawn GW_Fnc_spawnList;";
 						sizeA=1524.7372;
 						sizeB=1658.603;
@@ -31591,7 +31578,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 5";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [5] spawn GW_Fnc_spawnList;}";
 						sizeA=330.09702;
 						sizeB=223.23491;
@@ -31611,7 +31598,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 6";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [6] spawn GW_Fnc_spawnList;}";
 						sizeA=19.910999;
 						sizeB=22.868999;
@@ -31632,7 +31619,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 4";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [4] spawn GW_Fnc_spawnList;}";
 						sizeA=705.45892;
 						sizeB=884.35254;
@@ -33718,7 +33705,7 @@ class Mission
 			flags=4;
 			class Attributes
 			{
-				init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+				init="[this] spawn OKS_fnc_Mechanized;";
 				textures="rhs_desert";
 				reportRemoteTargets=1;
 				receiveRemoteTargets=1;
@@ -34155,7 +34142,7 @@ class Mission
 			flags=4;
 			class Attributes
 			{
-				init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+				init="[this] spawn OKS_fnc_Mechanized;";
 				textures="rhs_desert";
 				reportRemoteTargets=1;
 				receiveRemoteTargets=1;
@@ -34592,7 +34579,7 @@ class Mission
 			flags=4;
 			class Attributes
 			{
-				init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+				init="[this] spawn OKS_fnc_Mechanized;";
 				textures="rhs_desert";
 				reportRemoteTargets=1;
 				receiveRemoteTargets=1;
@@ -35029,7 +35016,7 @@ class Mission
 			flags=4;
 			class Attributes
 			{
-				init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+				init="[this] spawn OKS_fnc_Mechanized;";
 				textures="rhs_desert";
 				reportRemoteTargets=1;
 				receiveRemoteTargets=1;
@@ -35466,7 +35453,7 @@ class Mission
 			flags=4;
 			class Attributes
 			{
-				init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+				init="[this] spawn OKS_fnc_Mechanized;";
 				textures="rhs_desert";
 				reportRemoteTargets=1;
 				receiveRemoteTargets=1;
@@ -35903,7 +35890,7 @@ class Mission
 			flags=4;
 			class Attributes
 			{
-				init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+				init="[this] spawn OKS_fnc_Mechanized;";
 				textures="rhs_desert";
 				reportRemoteTargets=1;
 				receiveRemoteTargets=1;
@@ -36340,7 +36327,7 @@ class Mission
 			flags=4;
 			class Attributes
 			{
-				init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+				init="[this] spawn OKS_fnc_Mechanized;";
 				reportRemoteTargets=1;
 				receiveRemoteTargets=1;
 				reportOwnPosition=1;
@@ -36384,7 +36371,7 @@ class Mission
 			flags=4;
 			class Attributes
 			{
-				init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+				init="[this] spawn OKS_fnc_Mechanized;";
 				reportRemoteTargets=1;
 				receiveRemoteTargets=1;
 				reportOwnPosition=1;
@@ -36428,7 +36415,7 @@ class Mission
 			flags=4;
 			class Attributes
 			{
-				init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+				init="[this] spawn OKS_fnc_Mechanized;";
 				reportRemoteTargets=1;
 				receiveRemoteTargets=1;
 				reportOwnPosition=1;
@@ -36472,7 +36459,7 @@ class Mission
 			flags=4;
 			class Attributes
 			{
-				init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+				init="[this] spawn OKS_fnc_Mechanized;";
 				reportRemoteTargets=1;
 				receiveRemoteTargets=1;
 				reportOwnPosition=1;
@@ -36516,7 +36503,7 @@ class Mission
 			flags=4;
 			class Attributes
 			{
-				init="[this] execVM ""Scripts\OKS_Vehicles\OKS_Mechanized.sqf"";";
+				init="[this] spawn OKS_fnc_Mechanized;";
 				reportRemoteTargets=1;
 				receiveRemoteTargets=1;
 				reportOwnPosition=1;
@@ -36548,41 +36535,6 @@ class Mission
 				nAttributes=1;
 			};
 		};
-		class Item138
-		{
-			dataType="Logic";
-			class PositionInfo
-			{
-				position[]={9839.0449,124.50999,14799.837};
-				angles[]={6.2046804,0,6.2245865};
-			};
-			id=2667;
-			type="DAPS_AssignAPS";
-			atlOffset=9.9182129e-005;
-			class CustomAttributes
-			{
-				class Attribute0
-				{
-					property="DAPS_AssignAPS_dapsAPSType";
-					expression="_this setVariable ['dapsAPSType',_value,true];";
-					class Value
-					{
-						class data
-						{
-							class type
-							{
-								type[]=
-								{
-									"STRING"
-								};
-							};
-							value="TrophyLV";
-						};
-					};
-				};
-				nAttributes=1;
-			};
-		};
 	};
 	class Connections
 	{
@@ -36592,17 +36544,7 @@ class Mission
 		};
 		class Links
 		{
-			items=1;
-			class Item0
-			{
-				linkID=0;
-				item0=2667;
-				item1=2666;
-				class CustomData
-				{
-					type="Sync";
-				};
-			};
+			items=0;
 		};
 	};
 };

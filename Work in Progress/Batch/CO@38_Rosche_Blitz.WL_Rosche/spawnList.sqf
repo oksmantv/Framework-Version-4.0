@@ -9,7 +9,7 @@
 	Returning Value:
 		None
 */
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -22,7 +22,7 @@ switch (_case) do {
 
 	case 1: {
 
-		[Trigger_1,false,[0,25,false,false],east,2,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],true] spawn OKS_CreateZone;
+		[Trigger_1,false,[0,25,false,false],east,2,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],true] spawn OKS_fnc_CreateZone;
 
 
 		/// Village 1 Strongpoints
@@ -41,7 +41,7 @@ switch (_case) do {
 
 	case 2: {
 
-		[Trigger_2,false,[0,25,false,false],east,2,2,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],true] spawn OKS_CreateZone;
+		[Trigger_2,false,[0,25,false,false],east,2,2,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],true] spawn OKS_fnc_CreateZone;
 
 		// North
 		[[[[8088.05,951.596,1.90735e-006],250,"Middle",[]],[[8126.86,966.01,0.0385208],263,"Middle",[]],[[8127.11,969.953,0.0385208],249,"Up",[]],[[8108.12,983.216,0.609314],127,"Up",[]],[[8105.88,978.032,0.609314],272,"Up",[]],[[8106.42,968.776,0.609314],201,"Up",[]],[[8100.91,969.474,0.609314],180,"Up",[]],[[8096.55,972.58,0.609314],263,"Up",[]],[[8099.34,982.351,0.609314],207,"Up",[]],[[8103.31,975.015,0.609314],281,"Up",[]],[[8098.75,979.743,3.31818],246,"Up",[]],[[8108.17,970.516,3.31818],92,"Up",[]],[[8097.81,971.626,3.31818],261,"Up",[]],[[8090,987.635,0],225,"Middle",[]],[[8095.59,983.505,0],179,"Up",[]],[[8066.83,982.824,0.573185],270,"Up",[]],[[8071.31,978.82,0.573259],172,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
@@ -55,7 +55,7 @@ switch (_case) do {
 
 	case 3: {
 
-		[Trigger_3,false,[0,25,false,false],east,1,2,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
+		[Trigger_3,false,[0,25,false,false],east,1,2,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
 
 		/// South Mechs
 		[[],[["UK3CB_CW_SOV_O_LATE_BMP1",[8211.84,1760.43,-1.90735e-006],191,[["driver",-1,[]],["cargo",-1,[0]]],[[6,["Olive",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_r1_unhide",0,"crate_r2_unhide",0,"crate_r3_unhide",0,"wood_1_unhide",0,"maljutka_hide_source",0]]]],["UK3CB_CW_SOV_O_LATE_BMP1",[8404.78,1675.26,0],215,[["driver",-1,[]],["cargo",-1,[0]]],[[6,["Olive",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_r1_unhide",0,"crate_r2_unhide",0,"crate_r3_unhide",0,"wood_1_unhide",0,"maljutka_hide_source",0]]]]],[]] call GW_Common_fnc_spawnGroup;
@@ -76,7 +76,7 @@ switch (_case) do {
 
 	case 4: {
 
-		[Trigger_4,false,[0,25,false,false],east,1,2,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;		
+		[Trigger_4,false,[0,25,false,false],east,1,2,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;		
 
 		// North Mechs
 		[[],[["UK3CB_CW_SOV_O_LATE_BTR80a",[9434.37,1940.95,1.90735e-006],222,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["SOV",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_l4_unhide",1,"crate_r1_unhide",0,"crate_r2_unhide",0,"crate_r3_unhide",1,"crate_r4_unhide",0,"water_1_unhide",0,"water_2_unhide",0,"wheel_1_unhide",0,"wheel_2_unhide",0]]]],["UK3CB_CW_SOV_O_EARLY_BMP1",[9455.79,2128.84,-3.8147e-006],312,[["driver",-1,[]],["cargo",-1,[0]]],[[6,["Olive",1]],[7,["crate_l1_unhide",0,"crate_l2_unhide",0,"crate_l3_unhide",0,"crate_r1_unhide",0,"crate_r2_unhide",1,"crate_r3_unhide",0,"wood_1_unhide",1,"maljutka_hide_source",1]]]],["UK3CB_CW_SOV_O_EARLY_BMP1",[9458.06,2072.37,0],196,[["driver",-1,[]],["cargo",-1,[0]]],[[6,["Olive",1]],[7,["crate_l1_unhide",0,"crate_l2_unhide",0,"crate_l3_unhide",0,"crate_r1_unhide",0,"crate_r2_unhide",1,"crate_r3_unhide",0,"wood_1_unhide",1,"maljutka_hide_source",1]]]],["UK3CB_CW_SOV_O_LATE_BTR80a",[9226.02,2233.93,0],307,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["SOV",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_l4_unhide",1,"crate_r1_unhide",0,"crate_r2_unhide",0,"crate_r3_unhide",1,"crate_r4_unhide",0,"water_1_unhide",1,"water_2_unhide",0,"wheel_1_unhide",0,"wheel_2_unhide",1]]]]],[]] call GW_Common_fnc_spawnGroup;
@@ -97,14 +97,14 @@ switch (_case) do {
 	case 5: {
 
 		/// Ambush 1
-		[ambush_1,6,east,1500] spawn OKS_Rush_SpawnGroup;
-		[ambush_2,6,east,1500] spawn OKS_Rush_SpawnGroup;
+		[ambush_1,"rush",6,east,1500,[]] spawn OKS_fnc_Lambs_SpawnGroup;
+		[ambush_2,"rush",6,east,1500,[]] spawn OKS_fnc_Lambs_SpawnGroup;
 	};
 
 	case 6: {
 		/// Ambush 2
-		[ambush_3,6,east,1500] spawn OKS_Rush_SpawnGroup;
-		[ambush_4,6,east,1500] spawn OKS_Rush_SpawnGroup;
+		[ambush_3,"rush",6,east,1500,[]] spawn OKS_fnc_Lambs_SpawnGroup;
+		[ambush_4,"rush",6,east,1500,[]] spawn OKS_fnc_Lambs_SpawnGroup;
 	};
 
 	default {

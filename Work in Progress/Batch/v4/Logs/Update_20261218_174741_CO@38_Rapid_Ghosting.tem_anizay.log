@@ -1,0 +1,126 @@
+﻿[2026-12-18 17:51:08] ====================================================================
+[2026-12-18 17:51:08]  GOL Framework 4 - Mission update
+[2026-12-18 17:51:08] ====================================================================
+[2026-12-18 17:51:08] Mission      : CO@38_Rapid_Ghosting.tem_anizay
+[2026-12-18 17:51:08] Path         : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Rapid_Ghosting.tem_anizay
+[2026-12-18 17:51:08] Detected     : Framework 3 (no FW4 version.hpp)  ->  FULL MIGRATION
+[2026-12-18 17:51:08] Template     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\GOL_FRAMEWORK_2021\GOL_Framework_2021.VR  (Framework 4.0.0.151226) (from batch)
+[2026-12-18 17:51:08] Backup       : none (skipped by user)
+[2026-12-18 17:51:08] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Rapid_Ghosting.tem_anizay.log
+[2026-12-18 17:51:08] 
+[2026-12-18 17:51:08] Steps:
+[2026-12-18 17:51:08]   1. Stage selected FW3 gear kits
+[2026-12-18 17:51:08]   2. Remove FW3 folders
+[2026-12-18 17:51:08]   3. Remove FW3 files
+[2026-12-18 17:51:08]   4. Copy FW4 template files
+[2026-12-18 17:51:08]   5. Check init.sqf (keep mission code / replace old framework init)
+[2026-12-18 17:51:08]   6. Restore selected kits into CustomGear
+[2026-12-18 17:51:08]   7. Convert legacy objects (flags, crates, helipads, HCs, triggers)
+[2026-12-18 17:51:08]   8. Update mission.sqm, spawnList.sqf, init.sqf, Description.ext
+[2026-12-18 17:51:08]   9. Repair text damaged by older updaters (special characters, renamed settings)
+[2026-12-18 17:51:08]   10. Replace banned gear in CustomGear kits (HLC)
+[2026-12-18 17:51:08]   11. Obsolete mod sweep (v4\ObsoleteMods)
+[2026-12-18 17:51:08] 
+[2026-12-18 17:51:08] Deleted      : Core\ Modules\ Gear\ Scripts\, FW3 root files, loadimage.jpg, CurrentAddonOptionsImportSettings.txt
+[2026-12-18 17:51:08] Replaced     : Gear\, version.hpp, Description.ext (from template)
+[2026-12-18 17:51:08] Kept         : CustomGear\ (selected FW3 kits go into CUSTOM-W/E/I), spawnList.sqf, mission.sqm (updated in place)
+[2026-12-18 17:51:08] init.sqf     : kept if it has the "Initialization script for FW." header, otherwise replaced (original in v4\Logs)
+[2026-12-18 17:51:08] 
+[2026-12-18 17:51:08] === Step 1/11: Stage selected FW3 gear kits ===
+[2026-12-18 17:51:08]   Created temporary selected-kit backup directory.
+[2026-12-18 17:51:08]   Staged gw_gear_blufor kit 'TAKISTAN-D' for CustomGear\CUSTOM-W.sqf.
+[2026-12-18 17:51:08]   Staged gw_gear_opfor kit 'CSAT-H' for CustomGear\CUSTOM-E.sqf.
+[2026-12-18 17:51:08]   Staged gw_gear_independent kit 'TAKISTAN-SF-D' for CustomGear\CUSTOM-I.sqf.
+[2026-12-18 17:51:08] 
+[2026-12-18 17:51:08] === Step 2/11: Remove FW3 folders ===
+[2026-12-18 17:51:08]   DELETE       Modules\  | 70 file(s)
+[2026-12-18 17:51:08] 
+[2026-12-18 17:51:08] === Step 3/11: Remove FW3 files ===
+[2026-12-18 17:51:08]   Nothing to delete.
+[2026-12-18 17:51:08] 
+[2026-12-18 17:51:08] === Step 4/11: Copy FW4 template files ===
+[2026-12-18 17:51:08]   COPY         CustomGear\  | 7 file(s) from template
+[2026-12-18 17:51:08]   COPY         Gear\  | 8 file(s) from template
+[2026-12-18 17:51:08]   COPY         Description.ext  | fresh FW4 copy (briefing name + author are filled in later)
+[2026-12-18 17:51:08]   KEEP         mission.sqm  | mission file - not touched
+[2026-12-18 17:51:08]   KEEP         spawnList.sqf  | mission file - not touched
+[2026-12-18 17:51:08]   COPY         version.hpp  | from template
+[2026-12-18 17:51:08] 
+[2026-12-18 17:51:08] === Step 5/11: Check init.sqf (keep mission code / replace old framework init) ===
+[2026-12-18 17:51:08]   KEEP         init.sqf  | framework init with mission code (12 lines) - kept
+[2026-12-18 17:51:08] 
+[2026-12-18 17:51:08] === Step 6/11: Restore selected kits into CustomGear ===
+[2026-12-18 17:51:09]   RESTORE      CustomGear\CUSTOM-W.sqf  | selected FW3 kit
+[2026-12-18 17:51:09]   UPDATE       gw_gear_blufor = CUSTOM-W  | mission.sqm
+[2026-12-18 17:51:09]   RESTORE      CustomGear\CUSTOM-E.sqf  | selected FW3 kit
+[2026-12-18 17:51:09]   UPDATE       gw_gear_opfor = CUSTOM-E  | mission.sqm
+[2026-12-18 17:51:09]   RESTORE      CustomGear\CUSTOM-I.sqf  | selected FW3 kit
+[2026-12-18 17:51:09]   UPDATE       gw_gear_independent = CUSTOM-I  | mission.sqm
+[2026-12-18 17:51:09]   Saved updated GW Gear addon options to mission.sqm.
+[2026-12-18 17:51:09]   Removed temporary selected-kit backup directory.
+[2026-12-18 17:51:09] 
+[2026-12-18 17:51:09] === Step 7/11: Convert legacy objects (flags, crates, helipads, HCs, triggers) ===
+[2026-12-18 17:51:10]   REPLACE      mission.sqm:37557  'flag_east_1' Flag_Red_F -> GOL_Flag_Hellfish  | Staging flag
+[2026-12-18 17:51:10]   REPLACE      mission.sqm:37782  'flag_east_2' Flag_Red_F -> GOL_Flagpole_AAC  | FARP flag
+[2026-12-18 17:51:10]   UPDATE       mission.sqm:34726  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:51:10]   UPDATE       mission.sqm:34744  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:51:10]   UPDATE       mission.sqm:34764  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:51:10]   UPDATE       mission.sqm:34784  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:51:10]   UPDATE       mission.sqm:34804  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:51:10]   UPDATE       mission.sqm:34821  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:51:10] 
+[2026-12-18 17:51:10] === Step 8/11: Update mission.sqm, spawnList.sqf, init.sqf, Description.ext ===
+[2026-12-18 17:51:10]   Starting mission processing in: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Rapid_Ghosting.tem_anizay
+[2026-12-18 17:51:10]   Loaded mission.sqm
+[2026-12-18 17:51:10]   Loaded Description.ext
+[2026-12-18 17:51:10]   Parsed folder name: CO@38_Rapid_Ghosting.tem_anizay
+[2026-12-18 17:51:10]   Extracted briefingName: Rapid Ghosting
+[2026-12-18 17:51:10]   Map: tem_anizay
+[2026-12-18 17:51:10]   init.sqf: no legacy calls found
+[2026-12-18 17:51:10]   spawnList.sqf: no legacy calls found
+[2026-12-18 17:51:10]   Processing mission.sqm rewrites...
+[2026-12-18 17:51:10]   mission.sqm: structured rewrites done
+[2026-12-18 17:51:10]   mission.sqm: removed confirmed unused addon references
+[2026-12-18 17:51:10]   mission.sqm: string replacements done
+[2026-12-18 17:51:10]   mission.sqm: structured rewrites (post-replacements) done
+[2026-12-18 17:51:10]   mission.sqm: image path fixes done
+[2026-12-18 17:51:11]   mission.sqm: legacy line removal done
+[2026-12-18 17:51:11]   Reset GW_isConfigured to 0 (false) to trigger first-time setup
+[2026-12-18 17:51:11]   Extracted author from mission.sqm: Oksman
+[2026-12-18 17:51:11]   Updated BRIEFING_NAME to 'Rapid Ghosting' in Description.ext
+[2026-12-18 17:51:11]   Updated author to 'Oksman' in Description.ext
+[2026-12-18 17:51:11]   UPDATE       Description.ext  | briefing name / author filled in
+[2026-12-18 17:51:11]   Saving mission.sqm...
+[2026-12-18 17:51:11]   UPDATE       mission.sqm  | legacy classnames, inits and images rewritten
+[2026-12-18 17:51:11] 
+[2026-12-18 17:51:11] === Step 9/11: Repair text damaged by older updaters (special characters, renamed settings) ===
+[2026-12-18 17:51:11]   Nothing to repair.
+[2026-12-18 17:51:11] 
+[2026-12-18 17:51:11] === Step 10/11: Replace banned gear in CustomGear kits (HLC) ===
+[2026-12-18 17:51:11]   No banned gear found.
+[2026-12-18 17:51:11] 
+[2026-12-18 17:51:11] === Step 11/11: Obsolete mod sweep (v4\ObsoleteMods) ===
+[2026-12-18 17:51:12]   Sweep log: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Rapid_Ghosting.tem_anizay.log
+[2026-12-18 17:51:12] 
+[2026-12-18 17:51:12] === Summary ===
+[2026-12-18 17:51:12] Step Title                                                                        Changes Status
+[2026-12-18 17:51:12] ---- -----                                                                        ------- ------
+[2026-12-18 17:51:12]    1 Stage selected FW3 gear kits                                                       0 ok    
+[2026-12-18 17:51:12]    2 Remove FW3 folders                                                                 1 ok    
+[2026-12-18 17:51:12]    3 Remove FW3 files                                                                   0 ok    
+[2026-12-18 17:51:12]    4 Copy FW4 template files                                                            4 ok    
+[2026-12-18 17:51:12]    5 Check init.sqf (keep mission code / replace old framework init)                    0 ok    
+[2026-12-18 17:51:12]    6 Restore selected kits into CustomGear                                              6 ok    
+[2026-12-18 17:51:12]    7 Convert legacy objects (flags, crates, helipads, HCs, triggers)                    8 ok    
+[2026-12-18 17:51:12]    8 Update mission.sqm, spawnList.sqf, init.sqf, Description.ext                       2 ok    
+[2026-12-18 17:51:12]    9 Repair text damaged by older updaters (special characters, renamed settings)       0 ok    
+[2026-12-18 17:51:12]   10 Replace banned gear in CustomGear kits (HLC)                                       0 ok    
+[2026-12-18 17:51:12]   11 Obsolete mod sweep (v4\ObsoleteMods)                                               0 ok    
+[2026-12-18 17:51:12] Actions      : COPY 4, DELETE 1, KEEP 3, REPLACE 2, RESTORE 3, UPDATE 11
+[2026-12-18 17:51:12] Warnings     : 0
+[2026-12-18 17:51:12] Errors       : 0
+[2026-12-18 17:51:12] Backup       : none (skipped by user)
+[2026-12-18 17:51:12] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Rapid_Ghosting.tem_anizay.log
+[2026-12-18 17:51:12] CSV (Excel)  : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Rapid_Ghosting.tem_anizay.csv
+[2026-12-18 17:51:12] 
+[2026-12-18 17:51:12] Next: open the mission in 3DEN, save once and run Configure Mission (GW validation).

@@ -9,7 +9,7 @@
 	Returning Value:
 		None
 */
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -22,18 +22,18 @@ switch (_case) do {
 
 	case 0: {
 
-		["hq","side","1-1 be advised, friendly INDEP forces are starting their attack from the north and south. Check your fire, out."] remoteExec ["OKS_Chat",0];
+		["hq","side","1-1 be advised, friendly INDEP forces are starting their attack from the north and south. Check your fire, out."] remoteExec ["OKS_fnc_Chat",0];
 
 		// Friendly Attack
-		[friendly_1,attack_1,8,independent,true] spawn OKS_Attack_SpawnGroup; 
-		[friendly_2,attack_2,5,independent,true] spawn OKS_Attack_SpawnGroup; 
-		[friendly_3,attack_3,5,independent,true] spawn OKS_Attack_SpawnGroup; 
-		[friendly_4,attack_4,5,independent,true] spawn OKS_Attack_SpawnGroup;
+		[friendly_1,attack_1,8,independent,true] spawn OKS_fnc_Attack_SpawnGroup; 
+		[friendly_2,attack_2,5,independent,true] spawn OKS_fnc_Attack_SpawnGroup; 
+		[friendly_3,attack_3,5,independent,true] spawn OKS_fnc_Attack_SpawnGroup; 
+		[friendly_4,attack_4,5,independent,true] spawn OKS_fnc_Attack_SpawnGroup;
 		sleep 30;
 
-		[friendly_5,attack_5,"UK3CB_ADA_I_LR_SF_M2",independent,false] spawn OKS_Attack_SpawnGroup; 
-		[friendly_6,attack_6,"UK3CB_ADA_I_LR_SF_M2",independent,false] spawn OKS_Attack_SpawnGroup;
-		[friendly_7,attack_7,"UK3CB_ADA_I_BRDM2",independent,false] spawn OKS_Attack_SpawnGroup;
+		[friendly_5,attack_5,"UK3CB_ADA_I_LR_SF_M2",independent,false] spawn OKS_fnc_Attack_SpawnGroup; 
+		[friendly_6,attack_6,"UK3CB_ADA_I_LR_SF_M2",independent,false] spawn OKS_fnc_Attack_SpawnGroup;
+		[friendly_7,attack_7,"UK3CB_ADA_I_BRDM2",independent,false] spawn OKS_fnc_Attack_SpawnGroup;
 	};
 
 	case 1: {
@@ -54,10 +54,10 @@ switch (_case) do {
 		// Roadblock Rear Bunker
 		[[[[1939.29,1860.63,2.09808e-005],252,"Up",[]],[[1936.99,1865.58,2.09808e-005],259,"Up",[]],[[1941.14,1867.51,2.09808e-005],252,"Up",[]],[[1890.89,1874.15,1.18967],252,"Middle",[]],[[1891.01,1875.5,1.248],252,"Middle",[]]],[],[]] call GW_Common_fnc_spawnGroup;
 	
-		[aaa_1,east,false,1500,true] spawn GW_Ambient_AAA;
+		[aaa_1,east,false,1500,true] spawn OKS_fnc_Ambient_AAA;
 
-		[officer_6,0.5,50,true,false] spawn OKS_Surrender;
-		[officer_5,0.5,50,true,false] spawn OKS_Surrender;
+		[o] spawn OKS_fnc_Surrender;
+		[o] spawn OKS_fnc_Surrender;
 
 	};
 
@@ -73,17 +73,17 @@ switch (_case) do {
 		// North Trench
 		[[[[2629.18,1255.47,0.955693],284,"Up",[]],[[2623.58,1269.93,1.52179],294,"Up",[]],[[2629.52,1278.81,2.08385],294,"Up",[]],[[2625.16,1272.37,3.12296],294,"Middle",[]],[[2645.22,1273.16,9.53674e-006],179,"Up",[]],[[2639.09,1266.39,0],294,"Up",[]],[[2629.86,1269.2,4.76837e-007],90,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
 	
-		[Trigger_2,false,[0,16,false,false],east,0,1,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
+		[Trigger_2,false,[0,16,false,false],east,0,1,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
 
-		[officer_4,0.5,50,true,false] spawn OKS_Surrender;
-		[officer_3,0.5,50,true,false] spawn OKS_Surrender;
+		[o] spawn OKS_fnc_Surrender;
+		[o] spawn OKS_fnc_Surrender;
 
-		[east,arty_1,getMarkerPos "marker_23",5,300,300] spawn OKS_ArtyFire; sleep 3;
-		[east,arty_2,getMarkerPos "marker_23",5,300,300] spawn OKS_ArtyFire; sleep 3;
-		[east,arty_3,getMarkerPos "marker_23",5,300,300] spawn OKS_ArtyFire; sleep 3;
-		[east,arty_4,getMarkerPos "marker_23",5,300,300] spawn OKS_ArtyFire; sleep 3;
+		[east,arty_1,getMarkerPos "marker_23",5,300,300] spawn OKS_fnc_ArtyFire; sleep 3;
+		[east,arty_2,getMarkerPos "marker_23",5,300,300] spawn OKS_fnc_ArtyFire; sleep 3;
+		[east,arty_3,getMarkerPos "marker_23",5,300,300] spawn OKS_fnc_ArtyFire; sleep 3;
+		[east,arty_4,getMarkerPos "marker_23",5,300,300] spawn OKS_fnc_ArtyFire; sleep 3;
 
-		[aaa_2,east,false,1500,true] spawn GW_Ambient_AAA;
+		[aaa_2,east,false,1500,true] spawn OKS_fnc_Ambient_AAA;
 	};
 
 	case 3: {
@@ -101,13 +101,13 @@ switch (_case) do {
 		/// Village Interior West
 		[[[[3090.22,904.392,7.30478],270,"Up",[]],[[3094.38,911.206,7.23345],308,"Up",[]],[[3096.11,890.613,3.7607],302,"Up",[]],[[3101.4,906.614,3.75437],146,"Up",[]],[[3094.25,907.059,3.75437],299,"Up",[]],[[3096.63,903.306,3.75437],223,"Up",[]],[[3101.02,905.456,0.171567],145,"Up",[]],[[3094.58,904.388,0.171614],356,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
 	
-		[Trigger_3,false,[0,18,false,false],east,0,1,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
+		[Trigger_3,false,[0,18,false,false],east,0,1,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
 
-		[officer_2,0.5,50,true,false] spawn OKS_Surrender;
-		[officer_1,0.5,50,true,false] spawn OKS_Surrender;
+		[o] spawn OKS_fnc_Surrender;
+		[o] spawn OKS_fnc_Surrender;
 		
-		[aaa_3,east,false,1500,true] spawn GW_Ambient_AAA;
-		[aaa_4,east,false,1500,true] spawn GW_Ambient_AAA;
+		[aaa_3,east,false,1500,true] spawn OKS_fnc_Ambient_AAA;
+		[aaa_4,east,false,1500,true] spawn OKS_fnc_Ambient_AAA;
 	};
 
 	case 4: {
@@ -118,7 +118,7 @@ switch (_case) do {
 		[[[[3829.99,637.635,3.74018],336,"Up",[]],[[3828.38,651.893,1.20708],223,"Up",[]],[[3819.98,644.488,10.0755],223,"Up",[]],[[3826.91,632.107,3.62287],339,"Up",[]],[[3824.58,641.082,12.676],223,"Up",[]],[[3823.53,640.985,8.08037],347,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
 		[[[[3809.08,631.902,0.446312],336,"Up",[]],[[3818.26,637.67,13.3757],223,"Up",[]],[[3824.02,640.557,4.70051],334,"Up",[]],[[3817.03,640.242,5.63409],85,"Up",[]],[[3821.3,644.527,1.60525],223,"Up",[]],[[3817.23,640.863,2.35415],81,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
 	
-		[Trigger_4,false,[0,16,false,false],east,0,2,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],true] spawn OKS_CreateZone;
+		[Trigger_4,false,[0,16,false,false],east,0,2,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],true] spawn OKS_fnc_CreateZone;
 	
 	};
 

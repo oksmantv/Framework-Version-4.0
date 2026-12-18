@@ -1,0 +1,103 @@
+// *	DO NOT CHANCE THE ORDER/STRUCTIOR OF THE FILE
+//	https://community.bistudio.com/wiki/description.ext
+// ==============================================================================
+// *	Includes the most nessasary configs for the framework to work
+#define	isDescription
+#define QUOTE(var1) #var1
+#define DOUBLES(var1,var2) ##var1##_##var2
+#define TRIPLES(var1,var2,var3) ##var1##_##var2##_##var3
+#include "\OKS_GOL_Misc\script_Component.hpp"
+#undef VERSION
+#include "version.hpp"
+#define VERSION FRAMEWORK_VERSION
+
+class GW_FRAMEWORK {	// NOTE: SENSETIVE, UPPERCASE ONLY FOR BOOL
+	class Core {
+		Version = QUOTE(VERSION);
+	};
+	class Naming {		
+		//	NOTE: Changing any of these settings will require mission reload for it to be affected
+		#define GAME_MODE "COOP"								// GameMode
+		#define PLAYER_COUNT "38"								// Player Count - Do not go above 38 per side - Server Limit 40 incl. headless + spectator
+		#define BRIEFING_NAME "Urban Skirmish"					// Mission Name
+		#define LOBBY_DESCRIPTION ""							// Description in mission select
+		#define ON_LOAD_TEXT __EVAL("Framework Version " + QUOTE(VERSION))	// Description on loading
+		#define MISSION_VERSION 1								// Version of mission
+		#define SELECT_PICTURE ""								// Path to loading screen
+		Author = "Oksman";				// Author
+		AuthorUID[] = {"_SP_PLAYER_"};			// UIDs with admin access
+
+		Name = __EVAL(GAME_MODE + PLAYER_COUNT + " " + BRIEFING_NAME);
+		Description = LOBBY_DESCRIPTION;
+		onLoad = ON_LOAD_TEXT;
+		Picture = SELECT_PICTURE;
+		version = MISSION_VERSION;
+		GameMode = GAME_MODE;
+	};
+
+};
+
+// *	DO NOT EDIT BELOW
+// Global Mission Settings
+briefingName = __EVAL(GAME_MODE + "@" + PLAYER_COUNT + " " + BRIEFING_NAME);
+#include "\x\GW\addons\main\CfgMissionSettings.hpp"
+
+class Params {
+	#define LOAD_PARAMS
+		#include "Gear\Module.hpp"
+	#undef LOAD_PARAMS
+
+	#include "\OKS_GOL_Misc\configs\CfgMissionParams.hpp"
+
+	// Note: spawnList.sqf loops "from 0 to value", so the actual count is value + 1.
+	class NumberOfBuildings {
+		title = "Number of Occupied Buildings";
+		values[] = {0,1,2,3,4,5,6,7,8,9};
+		texts[] = {"1","2","3","4","5","6","7","8","9","10"};
+		default = 4;
+	};
+	class NumberOfPatrols {
+		title = "Number of Patrols";
+		values[] = {0,1,2,3,4,5,6,7,8,9,10,11,12,13,14};
+		texts[] = {"1","2","3","4","5","6","7","8","9","10","11","12","13","14","15"};
+		default = 5;
+	};
+	class PatrolSize {
+		title = "Patrol Size (Units per Patrol)";
+		values[] = {2,3,4,5,6,8};
+		texts[] = {"2","3","4","5","6","8"};
+		default = 4;
+	};
+	class HuntersActive {
+		title = "Number of Hunter Groups";
+		values[] = {0,1,2,3,4};
+		texts[] = {"1","2","3","4","5"};
+		default = 2;
+	};
+	class HunterSize {
+		title = "Hunter Group Size (Units per Group)";
+		values[] = {4,6,8,10,12};
+		texts[] = {"4","6","8","10","12"};
+		default = 6;
+	};
+};
+
+#include "\x\GW\addons\admin\CfgDebriefing.hpp"
+
+class CfgFunctions {
+};
+
+class GW_Modules {
+	#define LOAD_MODULES
+		#include "Gear\Module.hpp"
+	#undef LOAD_MODULES
+};
+
+
+class ACE_Settings {
+	#define LOAD_ACE
+		#include "Gear\Module.hpp"
+	#undef LOAD_ACE
+};
+
+

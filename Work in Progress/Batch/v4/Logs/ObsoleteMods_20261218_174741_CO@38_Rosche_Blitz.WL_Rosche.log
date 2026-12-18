@@ -1,0 +1,54 @@
+﻿[2026-12-18 17:51:23] =====================================================================
+[2026-12-18 17:51:23]  GOL Framework - Obsolete mod cleanup
+[2026-12-18 17:51:23] =====================================================================
+[2026-12-18 17:51:23] Removed mods : LHA, Milsim Structures, RHICC, USAF Mod - Fighters, FPV Drone Crocus Enhanced,
+[2026-12-18 17:51:23]                AI Paths, Chemlight Weight Reduction, Munitions Armoury (AltMun_ / _AltMun), Drongo's APS,
+[2026-12-18 17:51:23]                JSRS 2025, Blastcore VEP
+[2026-12-18 17:51:23] Data set     : ObsoleteClassnames.psd1 (29 replacements, 23 delete classes + 6 prefixes + 1 suffixes, 35 addons + 1 prefixes + 1 suffixes)
+[2026-12-18 17:51:23] Started      : 2026-12-18 17:51:23
+[2026-12-18 17:51:23] 
+[2026-12-18 17:51:23] Target       : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Rosche_Blitz.WL_Rosche
+[2026-12-18 17:51:23] Missions     : 1 found
+[2026-12-18 17:51:23]   - CO@38_Rosche_Blitz.WL_Rosche
+[2026-12-18 17:51:23] 
+[2026-12-18 17:51:23] Mode         : APPLY (changed files are backed up first)
+[2026-12-18 17:51:23] Log file     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Rosche_Blitz.WL_Rosche.log
+[2026-12-18 17:51:23] 
+[2026-12-18 17:51:23] Legend: REPLACE      placed object swapped to its vanilla equivalent
+[2026-12-18 17:51:23]         DELETE       placed object removed (no vanilla equivalent)
+[2026-12-18 17:51:23]         UNLINK       sync / crew link to a deleted object removed
+[2026-12-18 17:51:23]         ADDON        mod dependency removed from mission.sqm
+[2026-12-18 17:51:23]         TEXT-REPLACE classname replaced inside text (inventory, init, scripts)
+[2026-12-18 17:51:23]         LIST-DELETE  entry removed from a script array (e.g. spawnList.sqf)
+[2026-12-18 17:51:23]         MANUAL       obsolete reference left in place - check it by hand
+[2026-12-18 17:51:23]         SAVED        file written (original kept in Backups)
+[2026-12-18 17:51:23] 
+[2026-12-18 17:51:23] === [1/1] CO@38_Rosche_Blitz.WL_Rosche ===
+[2026-12-18 17:51:23]     C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Rosche_Blitz.WL_Rosche
+[2026-12-18 17:51:23]   DELETE       mission.sqm:19123    <unnamed> (id 2540)  DAPS_Options (no vanilla equivalent)  | pos [3466, 1060]
+[2026-12-18 17:51:23]   DELETE       mission.sqm:19176    <unnamed> (id 2541)  DAPS_AssignAPS (no vanilla equivalent)  | pos [3466, 1048]
+[2026-12-18 17:51:23]   DELETE       mission.sqm:20514    <unnamed> (id 2978)  DAPS_AssignAPS (no vanilla equivalent)  | pos [3080, 1069]
+[2026-12-18 17:51:23]   UNLINK       mission.sqm:25106    Sync link: 'mhq_4' (id 2977) rhsusf_m113_usarmy_supply <-> <unnamed> (id 2978) DAPS_AssignAPS  | removed because the linked object was deleted
+[2026-12-18 17:51:23]   UNLINK       mission.sqm:25116    Sync link: <unnamed> (id 2976) rhsusf_stryker_m1132_m2_wd <-> <unnamed> (id 2978) DAPS_AssignAPS  | removed because the linked object was deleted
+[2026-12-18 17:51:23]   ADDON        mission.sqm:56       dependency 'drongosaps' removed from addons[] + AddonsMetaData  | mod: Drongo's APS by Drongo
+[2026-12-18 17:51:24]   SAVED        mission.sqm          file updated  | original backed up to Backups\20261218_175123\CO@38_Rosche_Blitz.WL_Rosche\mission.sqm
+[2026-12-18 17:51:24]   Result: 0 replaced, 3 deleted, 2 link(s) removed, 1 addon(s) removed, 0 text edit(s), 0 manual check(s) -> updated
+[2026-12-18 17:51:24] 
+[2026-12-18 17:51:24] === Summary per mission ===
+[2026-12-18 17:51:24] Mission                      Replaced Deleted Links Addons TextEdits Manual Status 
+[2026-12-18 17:51:24] -------                      -------- ------- ----- ------ --------- ------ ------ 
+[2026-12-18 17:51:24] CO@38_Rosche_Blitz.WL_Rosche        0       3     2      1         0      0 updated
+[2026-12-18 17:51:24] === Totals ===
+[2026-12-18 17:51:24] Missions scanned       : 1
+[2026-12-18 17:51:24] Objects replaced       : 0
+[2026-12-18 17:51:24] Objects deleted        : 3
+[2026-12-18 17:51:24] Links removed          : 2
+[2026-12-18 17:51:24] Addon deps removed     : 1
+[2026-12-18 17:51:24] Text / script edits    : 0
+[2026-12-18 17:51:24] Files changed          : 1
+[2026-12-18 17:51:24] Manual checks          : 0 line(s)
+[2026-12-18 17:51:24] Backups                : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\ObsoleteMods\Backups\20261218_175123
+[2026-12-18 17:51:24] Log                    : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Rosche_Blitz.WL_Rosche.log
+[2026-12-18 17:51:24] CSV (Excel)            : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Rosche_Blitz.WL_Rosche.csv
+[2026-12-18 17:51:24] 
+[2026-12-18 17:51:24] Next step: open each updated mission in 3DEN and save once to refresh its addon list.

@@ -565,7 +565,7 @@ class CustomAttributes
 				class data
 				{
 					singleType="BOOL";
-					value=1;
+					value=0;
 				};
 			};
 		};
@@ -13625,7 +13625,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="UKRAINE-W";
+														value="CUSTOM-W";
 													};
 												};
 												class Item1
@@ -13652,7 +13652,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="RUSSIAN-W";
+														value="CUSTOM-E";
 													};
 												};
 												class Item1
@@ -13679,7 +13679,7 @@ class CustomAttributes
 													class data
 													{
 														singleType="STRING";
-														value="RUSSIAN-W";
+														value="CUSTOM-I";
 													};
 												};
 												class Item1
@@ -22301,7 +22301,7 @@ class Mission
 										name="flag_west_1";
 									};
 									id=5751;
-									type="Flag_Blue_F";
+									type="GOL_Flag_Hellfish";
 									atlOffset=0.001999855;
 									class CustomAttributes
 									{
@@ -22412,7 +22412,7 @@ class Mission
 										name="flag_west_2";
 									};
 									id=5792;
-									type="Flag_Blue_F";
+									type="GOL_Flagpole_AAC";
 									atlOffset=-4.7683716e-07;
 									class CustomAttributes
 									{
@@ -22480,7 +22480,7 @@ class Mission
 												class data
 												{
 													singleType="STRING";
-													value="[(_this select 0), false,false] execVM ""Scripts\OKS_Vehicles\OKS_Helicopter.sqf"";";
+													value="[(_this select 0), false,false] spawn OKS_fnc_Helicopter;";
 												};
 											};
 										};
@@ -22608,7 +22608,7 @@ class Mission
 										pylons="rhsusf_mag_gau19_melb_left;rhs_mag_M229_19;rhs_mag_M229_19;rhsusf_mag_gau19_melb_right;";
 									};
 									id=5800;
-									type="RHS_MELB_AH6M";
+									type="GOL_MELB_AH6M";
 									atlOffset=0.0050001144;
 									class CustomAttributes
 									{
@@ -23156,7 +23156,6 @@ class Mission
 									{
 										health=0.89999998;
 										lock="UNLOCKED";
-										init="" \n "this spawn {" \n "waitUntil {!isNil ""GW_MHQ_Fnc_Handler"" && !isNil ""OKS_fnc_MobileSS"" && !isNil ""OKS_fnc_Mechanized""};" \n "[_this, ""medium""] call GW_MHQ_Fnc_Handler; null = [_this,25,true] spawn OKS_fnc_MobileSS; [_this] spawn OKS_fnc_Mechanized;" \n "};" \n "";
 										name="mhq_9";
 										textures="Sand";
 									};
@@ -23377,7 +23376,6 @@ class Mission
 									{
 										health=0.89999998;
 										lock="UNLOCKED";
-										init="" \n "this spawn {" \n "waitUntil {!isNil ""GW_MHQ_Fnc_Handler"" && !isNil ""OKS_fnc_MobileSS"" && !isNil ""OKS_fnc_Mechanized""};" \n "[_this, ""medium""] call GW_MHQ_Fnc_Handler; null = [_this,25,true] spawn OKS_fnc_MobileSS; [_this] spawn OKS_fnc_Mechanized;" \n "};" \n "";
 										name="mhq_8";
 										textures="Sand";
 									};
@@ -23598,7 +23596,6 @@ class Mission
 									{
 										health=0.89999998;
 										lock="UNLOCKED";
-										init="" \n "this spawn {" \n "waitUntil {!isNil ""GW_MHQ_Fnc_Handler"" && !isNil ""OKS_fnc_MobileSS"" && !isNil ""OKS_fnc_Mechanized""};" \n "[_this, ""medium""] call GW_MHQ_Fnc_Handler; null = [_this,25,true] spawn OKS_fnc_MobileSS; [_this] spawn OKS_fnc_Mechanized;" \n "};" \n "";
 										name="mhq_7";
 										textures="Sand";
 									};
@@ -23820,7 +23817,6 @@ class Mission
 									{
 										health=0.89999998;
 										lock="UNLOCKED";
-										init="" \n "this spawn {" \n "waitUntil {!isNil ""GW_MHQ_Fnc_Handler"" && !isNil ""OKS_fnc_MobileSS"" && !isNil ""OKS_fnc_Mechanized""};" \n "[_this, ""medium""] call GW_MHQ_Fnc_Handler; null = [_this,25,true] spawn OKS_fnc_MobileSS; [_this] spawn OKS_fnc_Mechanized;" \n "};" \n "";
 										name="mhq_1";
 										textures="Sand";
 									};
@@ -24058,7 +24054,6 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="this spawn {" \n "waitUntil {!isNil ""OKS_fnc_Mechanized""};" \n "[_this] spawn OKS_fnc_Mechanized;" \n "};";
 										name="Vehicle_1";
 										textures="Sand";
 									};
@@ -24255,7 +24250,6 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="this spawn {" \n "waitUntil {!isNil ""OKS_fnc_Mechanized""};" \n "[_this] spawn OKS_fnc_Mechanized;" \n "};";
 										name="Vehicle_9";
 										textures="Sand";
 									};
@@ -24452,7 +24446,6 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="this spawn {" \n "waitUntil {!isNil ""OKS_fnc_Mechanized""};" \n "[_this] spawn OKS_fnc_Mechanized;" \n "};";
 										name="Vehicle_11";
 										textures="Sand";
 									};
@@ -24649,7 +24642,6 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="this spawn {" \n "waitUntil {!isNil ""OKS_fnc_Mechanized""};" \n "[_this] spawn OKS_fnc_Mechanized;" \n "};";
 										name="Vehicle_10";
 										textures="Sand";
 									};
@@ -24845,7 +24837,6 @@ class Mission
 									flags=4;
 									class Attributes
 									{
-										init="this spawn {" \n "waitUntil {!isNil ""OKS_fnc_Mechanized""};" \n "[_this] spawn OKS_fnc_Mechanized;" \n "};";
 										name="Vehicle_12";
 										textures="Sand";
 									};
@@ -25123,7 +25114,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 2 - Trench 1 Counter";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [2] spawn GW_Fnc_spawnList;}";
 						sizeC=0;
 						timeout[]={120,120,120};
@@ -25143,7 +25134,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 3 - Ambush";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [3] spawn GW_Fnc_spawnList;}";
 						sizeA=1069.6765;
 						sizeB=1238.7731;
@@ -25164,7 +25155,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 1 - First Objective";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="null = [1] spawn GW_Fnc_spawnList;";
 						sizeA=2022.7581;
 						sizeB=1232.981;
@@ -25186,7 +25177,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 5 - Counter-Attack Evac";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [5] spawn GW_Fnc_spawnList;}";
 						sizeC=0;
 						timeout[]={30,30,30};
@@ -25207,7 +25198,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 6 - Convoy Counter-Attack";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [6] spawn GW_Fnc_spawnList;}";
 						sizeC=0;
 						timeout[]={5,5,5};
@@ -25227,7 +25218,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 4 - Trench 2 Counter";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [4] spawn GW_Fnc_spawnList;}";
 						sizeC=0;
 						timeout[]={120,120,120};
@@ -25247,7 +25238,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 7 - Objective 2";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [7] spawn GW_Fnc_spawnList;}";
 						sizeA=983.6554;
 						sizeB=1140.3557;
@@ -25269,7 +25260,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 9 - Objective 3";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [9] spawn GW_Fnc_spawnList;}";
 						sizeA=1402.7373;
 						sizeB=1104.624;
@@ -25307,7 +25298,7 @@ class Mission
 					class Attributes
 					{
 						text="Spawn Trigger 10 - Objective 3 Counter-Attack";
-						condition="call{!({(isNull (objectParent _x))} count thislist isEqualTo 0) && isServer}";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
 						onActivation="call{null = [10] spawn GW_Fnc_spawnList;}";
 						sizeA=50.817993;
 						sizeB=55.960381;
@@ -32444,11 +32435,10 @@ class Mission
 							flags=4;
 							class Attributes
 							{
-								init="call{[this, [""tiny_box"",""west""]] call GW_Gear_Fnc_Init;}";
 								description="Resupplie Small";
 							};
 							id=5205;
-							type="Box_Syndicate_Ammo_F";
+							type="GOL_TeamResupplybox_WEST";
 							atlOffset=-0.0044641495;
 							class CustomAttributes
 							{
@@ -40496,11 +40486,10 @@ class Mission
 							flags=4;
 							class Attributes
 							{
-								init="call{[this, [""tiny_box"",""west""]] call GW_Gear_Fnc_Init;}";
 								description="Resupplie Small";
 							};
 							id=5203;
-							type="Box_Syndicate_Ammo_F";
+							type="GOL_TeamResupplybox_WEST";
 							atlOffset=0.0061850548;
 							class CustomAttributes
 							{
@@ -41335,11 +41324,10 @@ class Mission
 							flags=4;
 							class Attributes
 							{
-								init="call{[this, [""tiny_box"",""west""]] call GW_Gear_Fnc_Init;}";
 								description="Resupplie Small";
 							};
 							id=5200;
-							type="Box_Syndicate_Ammo_F";
+							type="GOL_TeamResupplybox_WEST";
 							atlOffset=-9.9182129e-05;
 							class CustomAttributes
 							{
@@ -41371,11 +41359,10 @@ class Mission
 							flags=4;
 							class Attributes
 							{
-								init="call{[this, [""tiny_box"",""west""]] call GW_Gear_Fnc_Init;}";
 								description="Resupplie Small";
 							};
 							id=5202;
-							type="Box_Syndicate_Ammo_F";
+							type="GOL_TeamResupplybox_WEST";
 							atlOffset=-0.00054931641;
 							class CustomAttributes
 							{
@@ -41832,11 +41819,10 @@ class Mission
 							flags=4;
 							class Attributes
 							{
-								init="call{[this, [""tiny_box"",""west""]] call GW_Gear_Fnc_Init;}";
 								description="Resupplie Small";
 							};
 							id=5274;
-							type="Box_Syndicate_Ammo_F";
+							type="GOL_TeamResupplybox_WEST";
 							class CustomAttributes
 							{
 								class Attribute0
@@ -42196,11 +42182,10 @@ class Mission
 							flags=4;
 							class Attributes
 							{
-								init="call{[this, [""tiny_box"",""west""]] call GW_Gear_Fnc_Init;}";
 								description="Resupplie Small";
 							};
 							id=5273;
-							type="Box_Syndicate_Ammo_F";
+							type="GOL_TeamResupplybox_WEST";
 							class CustomAttributes
 							{
 								class Attribute0

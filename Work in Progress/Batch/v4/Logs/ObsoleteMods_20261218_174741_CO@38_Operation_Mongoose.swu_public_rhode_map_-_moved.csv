@@ -1,0 +1,5 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:50:29","Apply","CO@38_Operation_Mongoose.swu_public_rhode_map - moved","mission.sqm","18368","DELETE","<unnamed> (id 15414)  DAPS_Options (no vanilla equivalent)","","15414","DAPS_Options","","Framework Playable","[650, 1930]",""
+"2026-12-18 17:50:29","Apply","CO@38_Operation_Mongoose.swu_public_rhode_map - moved","mission.sqm","18423","DELETE","<unnamed> (id 15415)  DAPS_AssignAPS (no vanilla equivalent)","","15415","DAPS_AssignAPS","","Framework Playable","[651, 1918]",""
+"2026-12-18 17:50:30","Apply","CO@38_Operation_Mongoose.swu_public_rhode_map - moved","mission.sqm","58","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:50:30","Apply","CO@38_Operation_Mongoose.swu_public_rhode_map - moved","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_175029\CO@38_Operation_Mongoose.swu_public_rhode_map - moved\mission.sqm"

@@ -1,0 +1,5 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:48:54","Apply","CO@38_Flank_Steak.ruha","mission.sqm","47242","DELETE","<unnamed> (id 4689)  DAPS_Options (no vanilla equivalent)","","4689","DAPS_Options","","Updated Entities (Replay Updating)","[1293, 201]",""
+"2026-12-18 17:48:54","Apply","CO@38_Flank_Steak.ruha","mission.sqm","47348","DELETE","<unnamed> (id 4690)  DAPS_AssignAPS (no vanilla equivalent)","","4690","DAPS_AssignAPS","","Updated Entities (Replay Updating)","[1294, 189]",""
+"2026-12-18 17:48:55","Apply","CO@38_Flank_Steak.ruha","mission.sqm","153","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:48:55","Apply","CO@38_Flank_Steak.ruha","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_174854\CO@38_Flank_Steak.ruha\mission.sqm"

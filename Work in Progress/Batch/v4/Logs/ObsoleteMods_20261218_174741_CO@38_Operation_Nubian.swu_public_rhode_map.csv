@@ -1,0 +1,4 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:50:40","Apply","CO@38_Operation_Nubian.swu_public_rhode_map","mission.sqm","43034","DELETE","<unnamed> (id 3609)  DAPS_Options (no vanilla equivalent)","","3609","DAPS_Options","","","[187, 555]",""
+"2026-12-18 17:50:40","Apply","CO@38_Operation_Nubian.swu_public_rhode_map","mission.sqm","109","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:50:40","Apply","CO@38_Operation_Nubian.swu_public_rhode_map","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_175039\CO@38_Operation_Nubian.swu_public_rhode_map\mission.sqm"

@@ -1,0 +1,5 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:52:12","Apply","CO@38_Ruha_Lapimurto.Ruha","mission.sqm","52591","DELETE","<unnamed> (id 2540)  DAPS_Options (no vanilla equivalent)","","2540","DAPS_Options","","Template Modules","[6640, 7806]",""
+"2026-12-18 17:52:12","Apply","CO@38_Ruha_Lapimurto.Ruha","mission.sqm","52645","DELETE","<unnamed> (id 2541)  DAPS_AssignAPS (no vanilla equivalent)","","2541","DAPS_AssignAPS","","Template Modules","[6641, 7794]",""
+"2026-12-18 17:52:12","Apply","CO@38_Ruha_Lapimurto.Ruha","mission.sqm","84","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:52:13","Apply","CO@38_Ruha_Lapimurto.Ruha","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_175212\CO@38_Ruha_Lapimurto.Ruha\mission.sqm"

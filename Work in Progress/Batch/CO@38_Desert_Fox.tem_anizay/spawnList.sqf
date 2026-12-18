@@ -9,7 +9,7 @@
 	Returning Value:
 		None
 */
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -22,9 +22,9 @@ switch (_case) do {
 
 	case 0: {
 
-		["HQ","Side","Be advised, large armored column heading in from the north-west, looks to be 7 vehicles in total supported by Infantry. Good luck, out."] remoteExec ["OKS_Chat",0];
+		["HQ","Side","Be advised, large armored column heading in from the north-west, looks to be 7 vehicles in total supported by Infantry. Good luck, out."] remoteExec ["OKS_fnc_Chat",0];
 		// Counter-Attack
-		[convoy_1,convoy_2,convoy_3,east,[7,["UK3CB_TKA_O_T72A","UK3CB_TKA_O_T55", "UK3CB_TKA_O_T55", "UK3CB_TKA_O_BMP1", "UK3CB_TKA_O_BMP1", "UK3CB_TKM_O_MTLB_PKT", "UK3CB_TKM_O_MTLB_PKT"], 10, 30],[true,4]] spawn OKS_Convoy_Spawn;
+		[convoy_1,convoy_2,convoy_3,east,[7,["UK3CB_TKA_O_T72A","UK3CB_TKA_O_T55", "UK3CB_TKA_O_T55", "UK3CB_TKA_O_BMP1", "UK3CB_TKA_O_BMP1", "UK3CB_TKM_O_MTLB_PKT", "UK3CB_TKM_O_MTLB_PKT"], 10, 30],[true,4]] spawn OKS_fnc_Convoy_Spawn;
 	};
 
 	case 1: {
@@ -71,7 +71,7 @@ switch (_case) do {
 				],
 				[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 				,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-			] spawn OKS_CreateZone;
+			] spawn OKS_fnc_CreateZone;
 			//// END OF ZONE ////	
 
 
@@ -117,7 +117,7 @@ switch (_case) do {
 				],
 				[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
 				,true      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-			] spawn OKS_CreateZone;
+			] spawn OKS_fnc_CreateZone;
 			//// END OF ZONE ////	
 	};
 

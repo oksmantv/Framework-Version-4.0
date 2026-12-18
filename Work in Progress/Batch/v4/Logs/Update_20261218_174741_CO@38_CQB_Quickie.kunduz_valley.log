@@ -1,0 +1,122 @@
+﻿[2026-12-18 17:48:26] ====================================================================
+[2026-12-18 17:48:26]  GOL Framework 4 - Mission update
+[2026-12-18 17:48:26] ====================================================================
+[2026-12-18 17:48:26] Mission      : CO@38_CQB_Quickie.kunduz_valley
+[2026-12-18 17:48:26] Path         : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_CQB_Quickie.kunduz_valley
+[2026-12-18 17:48:26] Detected     : Framework 3 (no FW4 version.hpp)  ->  FULL MIGRATION
+[2026-12-18 17:48:26] Template     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\GOL_FRAMEWORK_2021\GOL_Framework_2021.VR  (Framework 4.0.0.151226) (from batch)
+[2026-12-18 17:48:26] Backup       : none (skipped by user)
+[2026-12-18 17:48:26] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_CQB_Quickie.kunduz_valley.log
+[2026-12-18 17:48:26] 
+[2026-12-18 17:48:26] Steps:
+[2026-12-18 17:48:27]   1. Stage selected FW3 gear kits
+[2026-12-18 17:48:27]   2. Remove FW3 folders
+[2026-12-18 17:48:27]   3. Remove FW3 files
+[2026-12-18 17:48:27]   4. Copy FW4 template files
+[2026-12-18 17:48:27]   5. Check init.sqf (keep mission code / replace old framework init)
+[2026-12-18 17:48:27]   6. Restore selected kits into CustomGear
+[2026-12-18 17:48:27]   7. Convert legacy objects (flags, crates, helipads, HCs, triggers)
+[2026-12-18 17:48:27]   8. Update mission.sqm, spawnList.sqf, init.sqf, Description.ext
+[2026-12-18 17:48:27]   9. Repair text damaged by older updaters (special characters, renamed settings)
+[2026-12-18 17:48:27]   10. Replace banned gear in CustomGear kits (HLC)
+[2026-12-18 17:48:27]   11. Obsolete mod sweep (v4\ObsoleteMods)
+[2026-12-18 17:48:27] 
+[2026-12-18 17:48:27] Deleted      : Core\ Modules\ Gear\ Scripts\, FW3 root files, loadimage.jpg, CurrentAddonOptionsImportSettings.txt
+[2026-12-18 17:48:27] Replaced     : Gear\, version.hpp, Description.ext (from template)
+[2026-12-18 17:48:27] Kept         : CustomGear\ (selected FW3 kits go into CUSTOM-W/E/I), spawnList.sqf, mission.sqm (updated in place)
+[2026-12-18 17:48:27] init.sqf     : kept if it has the "Initialization script for FW." header, otherwise replaced (original in v4\Logs)
+[2026-12-18 17:48:27] 
+[2026-12-18 17:48:27] === Step 1/11: Stage selected FW3 gear kits ===
+[2026-12-18 17:48:27]   Created temporary selected-kit backup directory.
+[2026-12-18 17:48:27]   Staged gw_gear_blufor kit 'NATO-D' for CustomGear\CUSTOM-W.sqf.
+[2026-12-18 17:48:27]   Staged gw_gear_opfor kit 'ISLAMICSTATE' for CustomGear\CUSTOM-E.sqf.
+[2026-12-18 17:48:27]   Staged gw_gear_independent kit 'AAF-W' for CustomGear\CUSTOM-I.sqf.
+[2026-12-18 17:48:27] 
+[2026-12-18 17:48:27] === Step 2/11: Remove FW3 folders ===
+[2026-12-18 17:48:27]   DELETE       Modules\  | 70 file(s)
+[2026-12-18 17:48:27] 
+[2026-12-18 17:48:27] === Step 3/11: Remove FW3 files ===
+[2026-12-18 17:48:27]   Nothing to delete.
+[2026-12-18 17:48:27] 
+[2026-12-18 17:48:27] === Step 4/11: Copy FW4 template files ===
+[2026-12-18 17:48:27]   COPY         CustomGear\  | 7 file(s) from template
+[2026-12-18 17:48:27]   COPY         Gear\  | 8 file(s) from template
+[2026-12-18 17:48:27]   COPY         Description.ext  | fresh FW4 copy (briefing name + author are filled in later)
+[2026-12-18 17:48:27]   KEEP         mission.sqm  | mission file - not touched
+[2026-12-18 17:48:27]   KEEP         spawnList.sqf  | mission file - not touched
+[2026-12-18 17:48:27]   COPY         version.hpp  | from template
+[2026-12-18 17:48:27] 
+[2026-12-18 17:48:27] === Step 5/11: Check init.sqf (keep mission code / replace old framework init) ===
+[2026-12-18 17:48:27]   COPY         init.sqf  | missing - fresh template copy
+[2026-12-18 17:48:27] 
+[2026-12-18 17:48:27] === Step 6/11: Restore selected kits into CustomGear ===
+[2026-12-18 17:48:27]   RESTORE      CustomGear\CUSTOM-W.sqf  | selected FW3 kit
+[2026-12-18 17:48:27]   UPDATE       gw_gear_blufor = CUSTOM-W  | mission.sqm
+[2026-12-18 17:48:27]   RESTORE      CustomGear\CUSTOM-E.sqf  | selected FW3 kit
+[2026-12-18 17:48:27]   UPDATE       gw_gear_opfor = CUSTOM-E  | mission.sqm
+[2026-12-18 17:48:27]   RESTORE      CustomGear\CUSTOM-I.sqf  | selected FW3 kit
+[2026-12-18 17:48:27]   UPDATE       gw_gear_independent = CUSTOM-I  | mission.sqm
+[2026-12-18 17:48:27]   Saved updated GW Gear addon options to mission.sqm.
+[2026-12-18 17:48:27]   Removed temporary selected-kit backup directory.
+[2026-12-18 17:48:27] 
+[2026-12-18 17:48:27] === Step 7/11: Convert legacy objects (flags, crates, helipads, HCs, triggers) ===
+[2026-12-18 17:48:28]   REPLACE      mission.sqm:23973  'flag_west_1' Flag_Blue_F -> GOL_Flag_Hellfish  | Staging flag
+[2026-12-18 17:48:28]   REPLACE      mission.sqm:24183  'flag_west_2' Flag_Blue_F -> GOL_Flagpole_AAC  | FARP flag
+[2026-12-18 17:48:28]   UPDATE       mission.sqm:19786  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:28]   UPDATE       mission.sqm:19805  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:48:28] 
+[2026-12-18 17:48:28] === Step 8/11: Update mission.sqm, spawnList.sqf, init.sqf, Description.ext ===
+[2026-12-18 17:48:28]   Starting mission processing in: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_CQB_Quickie.kunduz_valley
+[2026-12-18 17:48:28]   Loaded mission.sqm
+[2026-12-18 17:48:28]   Loaded Description.ext
+[2026-12-18 17:48:28]   Parsed folder name: CO@38_CQB_Quickie.kunduz_valley
+[2026-12-18 17:48:28]   Extracted briefingName: CQB Quickie
+[2026-12-18 17:48:28]   Map: kunduz_valley
+[2026-12-18 17:48:28]   init.sqf: no legacy calls found
+[2026-12-18 17:48:28]   spawnList.sqf: no legacy calls found
+[2026-12-18 17:48:28]   Processing mission.sqm rewrites...
+[2026-12-18 17:48:28]   mission.sqm: structured rewrites done
+[2026-12-18 17:48:28]   mission.sqm: removed confirmed unused addon references
+[2026-12-18 17:48:28]   mission.sqm: string replacements done
+[2026-12-18 17:48:28]   mission.sqm: structured rewrites (post-replacements) done
+[2026-12-18 17:48:28]   mission.sqm: image path fixes done
+[2026-12-18 17:48:29]   mission.sqm: legacy line removal done
+[2026-12-18 17:48:29]   Reset GW_isConfigured to 0 (false) to trigger first-time setup
+[2026-12-18 17:48:29]   Extracted author from mission.sqm: Oksman
+[2026-12-18 17:48:29]   Updated BRIEFING_NAME to 'CQB Quickie' in Description.ext
+[2026-12-18 17:48:29]   Updated author to 'Oksman' in Description.ext
+[2026-12-18 17:48:29]   UPDATE       Description.ext  | briefing name / author filled in
+[2026-12-18 17:48:29]   Saving mission.sqm...
+[2026-12-18 17:48:29]   UPDATE       mission.sqm  | legacy classnames, inits and images rewritten
+[2026-12-18 17:48:29] 
+[2026-12-18 17:48:29] === Step 9/11: Repair text damaged by older updaters (special characters, renamed settings) ===
+[2026-12-18 17:48:29]   Nothing to repair.
+[2026-12-18 17:48:29] 
+[2026-12-18 17:48:29] === Step 10/11: Replace banned gear in CustomGear kits (HLC) ===
+[2026-12-18 17:48:29]   No banned gear found.
+[2026-12-18 17:48:29] 
+[2026-12-18 17:48:29] === Step 11/11: Obsolete mod sweep (v4\ObsoleteMods) ===
+[2026-12-18 17:48:29]   Sweep log: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_CQB_Quickie.kunduz_valley.log
+[2026-12-18 17:48:29] 
+[2026-12-18 17:48:29] === Summary ===
+[2026-12-18 17:48:29] Step Title                                                                        Changes Status
+[2026-12-18 17:48:29] ---- -----                                                                        ------- ------
+[2026-12-18 17:48:29]    1 Stage selected FW3 gear kits                                                       0 ok    
+[2026-12-18 17:48:29]    2 Remove FW3 folders                                                                 1 ok    
+[2026-12-18 17:48:29]    3 Remove FW3 files                                                                   0 ok    
+[2026-12-18 17:48:29]    4 Copy FW4 template files                                                            4 ok    
+[2026-12-18 17:48:29]    5 Check init.sqf (keep mission code / replace old framework init)                    1 ok    
+[2026-12-18 17:48:29]    6 Restore selected kits into CustomGear                                              6 ok    
+[2026-12-18 17:48:29]    7 Convert legacy objects (flags, crates, helipads, HCs, triggers)                    4 ok    
+[2026-12-18 17:48:29]    8 Update mission.sqm, spawnList.sqf, init.sqf, Description.ext                       2 ok    
+[2026-12-18 17:48:29]    9 Repair text damaged by older updaters (special characters, renamed settings)       0 ok    
+[2026-12-18 17:48:29]   10 Replace banned gear in CustomGear kits (HLC)                                       0 ok    
+[2026-12-18 17:48:29]   11 Obsolete mod sweep (v4\ObsoleteMods)                                               0 ok    
+[2026-12-18 17:48:29] Actions      : COPY 5, DELETE 1, KEEP 2, REPLACE 2, RESTORE 3, UPDATE 7
+[2026-12-18 17:48:29] Warnings     : 0
+[2026-12-18 17:48:29] Errors       : 0
+[2026-12-18 17:48:29] Backup       : none (skipped by user)
+[2026-12-18 17:48:29] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_CQB_Quickie.kunduz_valley.log
+[2026-12-18 17:48:29] CSV (Excel)  : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_CQB_Quickie.kunduz_valley.csv
+[2026-12-18 17:48:29] 
+[2026-12-18 17:48:29] Next: open the mission in 3DEN, save once and run Configure Mission (GW validation).

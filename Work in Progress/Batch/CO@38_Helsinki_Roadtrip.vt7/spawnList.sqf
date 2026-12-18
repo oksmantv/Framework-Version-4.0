@@ -9,7 +9,7 @@
 	Returning Value:
 		None
 */
-#include "script_Component.hpp"
+#include "\OKS_GOL_MISC\script_Component.hpp"
 #define	COMPONENT spawnList
 
 if !(isServer) exitWith {false};
@@ -56,11 +56,11 @@ switch (_case) do {
 		[[[[12867,5728.58,1.0517],360,"Up",[]],[[12873.4,5742.51,0.849249],216,"Up",[]],[[12868.5,5744.51,3.57386],360,"Up",[]],[[12872.9,5744.62,3.38928],171,"Up",[]],[[12867,5744.97,1.31],85,"Up",[]]],[["rhs_btr60_msv",[12883.3,5760.72,9.53674e-007],93,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_l4_unhide",0,"crate_r1_unhide",1,"crate_r2_unhide",0,"crate_r3_unhide",0,"crate_r4_unhide",1,"water_1_unhide",0,"water_2_unhide",0,"wheel_1_unhide",1,"wheel_2_unhide",1]]]]],[]] call GW_Common_fnc_spawnGroup;
 		[[[[12895.6,5777.24,4.26857],258,"Up",[]],[[12896.9,5776.94,0.889189],186,"Up",[]],[[12891.4,5778.46,1.49357],206,"Up",[]],[[12899.5,5782.53,0.733906],223,"Up",[]],[[12903.9,5777.95,0.163918],162,"Up",[]]],[["UK3CB_CW_SOV_O_LATE_BTR40_MG",[12910.6,5775.66,0],191,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["SOV",1]],[7,["Beacons_Hide",1,"Hull_Flag_Hide",1]]]]],[]] call GW_Common_fnc_spawnGroup;
 	
-		[Trigger_4,false,[0,15,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
-		[Trigger_5,false,[0,15,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
-		[Trigger_6,false,[0,15,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
+		[Trigger_4,false,[0,15,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
+		[Trigger_5,false,[0,15,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
+		[Trigger_6,false,[0,15,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
 
-		[Trigger_8,false,[0,0,false,false],east,3,2,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_CreateZone;
+		[Trigger_8,false,[0,0,false,false],east,3,2,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
 		
 	};
 

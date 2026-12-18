@@ -1,0 +1,181 @@
+﻿[2026-12-18 17:51:19] ====================================================================
+[2026-12-18 17:51:19]  GOL Framework 4 - Mission update
+[2026-12-18 17:51:19] ====================================================================
+[2026-12-18 17:51:19] Mission      : CO@38_Rosche_Blitz.WL_Rosche
+[2026-12-18 17:51:19] Path         : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Rosche_Blitz.WL_Rosche
+[2026-12-18 17:51:19] Detected     : Framework 3 (no FW4 version.hpp)  ->  FULL MIGRATION
+[2026-12-18 17:51:19] Template     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\GOL_FRAMEWORK_2021\GOL_Framework_2021.VR  (Framework 4.0.0.151226) (from batch)
+[2026-12-18 17:51:19] Backup       : none (skipped by user)
+[2026-12-18 17:51:19] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Rosche_Blitz.WL_Rosche.log
+[2026-12-18 17:51:19] 
+[2026-12-18 17:51:19] Steps:
+[2026-12-18 17:51:19]   1. Stage selected FW3 gear kits
+[2026-12-18 17:51:19]   2. Remove FW3 folders
+[2026-12-18 17:51:19]   3. Remove FW3 files
+[2026-12-18 17:51:19]   4. Copy FW4 template files
+[2026-12-18 17:51:19]   5. Check init.sqf (keep mission code / replace old framework init)
+[2026-12-18 17:51:19]   6. Restore selected kits into CustomGear
+[2026-12-18 17:51:19]   7. Convert legacy objects (flags, crates, helipads, HCs, triggers)
+[2026-12-18 17:51:19]   8. Update mission.sqm, spawnList.sqf, init.sqf, Description.ext
+[2026-12-18 17:51:19]   9. Repair text damaged by older updaters (special characters, renamed settings)
+[2026-12-18 17:51:19]   10. Replace banned gear in CustomGear kits (HLC)
+[2026-12-18 17:51:19]   11. Obsolete mod sweep (v4\ObsoleteMods)
+[2026-12-18 17:51:19] 
+[2026-12-18 17:51:19] Deleted      : Core\ Modules\ Gear\ Scripts\, FW3 root files, loadimage.jpg, CurrentAddonOptionsImportSettings.txt
+[2026-12-18 17:51:19] Replaced     : Gear\, version.hpp, Description.ext (from template)
+[2026-12-18 17:51:19] Kept         : CustomGear\ (selected FW3 kits go into CUSTOM-W/E/I), spawnList.sqf, mission.sqm (updated in place)
+[2026-12-18 17:51:19] init.sqf     : kept if it has the "Initialization script for FW." header, otherwise replaced (original in v4\Logs)
+[2026-12-18 17:51:19] 
+[2026-12-18 17:51:19] === Step 1/11: Stage selected FW3 gear kits ===
+[2026-12-18 17:51:19]   Created temporary selected-kit backup directory.
+[2026-12-18 17:51:19]   Staged gw_gear_blufor kit 'GERMAN-W' for CustomGear\CUSTOM-W.sqf.
+[2026-12-18 17:51:19]   Staged gw_gear_opfor kit 'RUSSIAN-W' for CustomGear\CUSTOM-E.sqf.
+[2026-12-18 17:51:19]   Staged gw_gear_independent kit 'AAF-W' for CustomGear\CUSTOM-I.sqf.
+[2026-12-18 17:51:19] 
+[2026-12-18 17:51:19] === Step 2/11: Remove FW3 folders ===
+[2026-12-18 17:51:19]   DELETE       Modules\  | 61 file(s)
+[2026-12-18 17:51:19]   DELETE       Scripts\  | 4 file(s)
+[2026-12-18 17:51:19] 
+[2026-12-18 17:51:19] === Step 3/11: Remove FW3 files ===
+[2026-12-18 17:51:19]   Nothing to delete.
+[2026-12-18 17:51:19] 
+[2026-12-18 17:51:19] === Step 4/11: Copy FW4 template files ===
+[2026-12-18 17:51:19]   COPY         CustomGear\  | 7 file(s) from template
+[2026-12-18 17:51:19]   COPY         Gear\  | 8 file(s) from template
+[2026-12-18 17:51:19]   COPY         Description.ext  | fresh FW4 copy (briefing name + author are filled in later)
+[2026-12-18 17:51:19]   KEEP         mission.sqm  | mission file - not touched
+[2026-12-18 17:51:19]   KEEP         spawnList.sqf  | mission file - not touched
+[2026-12-18 17:51:19]   COPY         version.hpp  | from template
+[2026-12-18 17:51:19] 
+[2026-12-18 17:51:19] === Step 5/11: Check init.sqf (keep mission code / replace old framework init) ===
+[2026-12-18 17:51:19]   REPLACE      init.sqf  | old framework init (no 'Initialization script for FW.' header) - fresh template copy
+[2026-12-18 17:51:19]   WARN         Old init.sqf replaced - move mission-specific code (tasks etc.) back by hand  | original: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\init_original_20261218_175119.sqf
+[2026-12-18 17:51:19] 
+[2026-12-18 17:51:19] === Step 6/11: Restore selected kits into CustomGear ===
+[2026-12-18 17:51:19]   Applied custom-kit compatibility cleanup to CustomGear\CUSTOM-W.sqf.
+[2026-12-18 17:51:19]   RESTORE      CustomGear\CUSTOM-W.sqf  | selected FW3 kit
+[2026-12-18 17:51:19]   UPDATE       gw_gear_blufor = CUSTOM-W  | mission.sqm
+[2026-12-18 17:51:19]   Applied custom-kit compatibility cleanup to CustomGear\CUSTOM-E.sqf.
+[2026-12-18 17:51:19]   RESTORE      CustomGear\CUSTOM-E.sqf  | selected FW3 kit
+[2026-12-18 17:51:19]   UPDATE       gw_gear_opfor = CUSTOM-E  | mission.sqm
+[2026-12-18 17:51:19]   Applied custom-kit compatibility cleanup to CustomGear\CUSTOM-I.sqf.
+[2026-12-18 17:51:19]   RESTORE      CustomGear\CUSTOM-I.sqf  | selected FW3 kit
+[2026-12-18 17:51:19]   UPDATE       gw_gear_independent = CUSTOM-I  | mission.sqm
+[2026-12-18 17:51:19]   Saved updated GW Gear addon options to mission.sqm.
+[2026-12-18 17:51:19]   Removed temporary selected-kit backup directory.
+[2026-12-18 17:51:19] 
+[2026-12-18 17:51:19] === Step 7/11: Convert legacy objects (flags, crates, helipads, HCs, triggers) ===
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:15890  'gearbox' Box_NATO_Equip_F -> GOL_GearBox_WEST  | Gear box; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:15926  B_supplyCrate_F -> GOL_SquadResupplybox_WEST  | Squad resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16052  Box_Syndicate_Wps_F -> GOL_SpecialistResupplybox_WEST  | Specialist resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16087  Box_Syndicate_Wps_F -> GOL_SpecialistResupplybox_WEST  | Specialist resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16122  Box_Syndicate_Wps_F -> GOL_SpecialistResupplybox_WEST  | Specialist resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16157  Box_Syndicate_Wps_F -> GOL_SpecialistResupplybox_WEST  | Specialist resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16192  Box_Syndicate_Wps_F -> GOL_SpecialistResupplybox_WEST  | Specialist resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16227  Box_Syndicate_Wps_F -> GOL_SpecialistResupplybox_WEST  | Specialist resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16262  Box_Syndicate_Wps_F -> GOL_SpecialistResupplybox_WEST  | Specialist resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16297  B_supplyCrate_F -> GOL_SquadResupplybox_WEST  | Squad resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16315  B_supplyCrate_F -> GOL_SquadResupplybox_WEST  | Squad resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16333  B_supplyCrate_F -> GOL_SquadResupplybox_WEST  | Squad resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16482  Box_Syndicate_Ammo_F -> GOL_TeamResupplybox_WEST  | Team resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16517  Box_Syndicate_Ammo_F -> GOL_TeamResupplybox_WEST  | Team resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16552  Box_Syndicate_Ammo_F -> GOL_TeamResupplybox_WEST  | Team resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16587  Box_Syndicate_Ammo_F -> GOL_TeamResupplybox_WEST  | Team resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16622  Box_Syndicate_Ammo_F -> GOL_TeamResupplybox_WEST  | Team resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16657  Box_Syndicate_Ammo_F -> GOL_TeamResupplybox_WEST  | Team resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16692  Box_Syndicate_Ammo_F -> GOL_TeamResupplybox_WEST  | Team resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16727  Box_Syndicate_Ammo_F -> GOL_TeamResupplybox_WEST  | Team resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16762  Box_Syndicate_Ammo_F -> GOL_TeamResupplybox_WEST  | Team resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16797  Box_Syndicate_Ammo_F -> GOL_TeamResupplybox_WEST  | Team resupply; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16876  'flag_west_1' FlagCarrierGermany_EP1 -> GOL_Flag_Hellfish  | Staging flag; init: removed this AddAction ["Teleport to FARP",{(_this select 1) setPosATL getP...
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:16912  'flag_west_2' FlagCarrierGermany_EP1 -> GOL_Flagpole_AAC  | FARP flag; init: removed this AddAction ["Teleport to Staging area",{(_this select 1) setPos...
+[2026-12-18 17:51:20]   UPDATE       mission.sqm:17041  'mhq_1' rhsusf_m113_usarmy_supply  | Player vehicle; init: removed [this] execVM "Scripts\OKS_Vehicles\OKS_Mechanized.sqf"
+[2026-12-18 17:51:20]   UPDATE       mission.sqm:17104  'mhq_2' rhsusf_m113_usarmy_supply  | Player vehicle; init: removed [this] execVM "Scripts\OKS_Vehicles\OKS_Mechanized.sqf"
+[2026-12-18 17:51:20]   UPDATE       mission.sqm:17167  'mhq_3' rhsusf_m113_usarmy_supply  | Player vehicle; init: removed [this] execVM "Scripts\OKS_Vehicles\OKS_Mechanized.sqf"
+[2026-12-18 17:51:20]   UPDATE       mission.sqm:17230  'mhq_4' rhsusf_m113_usarmy_supply  | Player vehicle; init: removed [this] execVM "Scripts\OKS_Vehicles\OKS_Mechanized.sqf"
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:17304  CargoNet_01_box_F -> GOL_MobileServiceStation  | Mobile service station; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:17338  Land_HelipadCivil_F -> GOL_Helipad  | Service helipad; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:17395  Land_HelipadCivil_F -> GOL_Helipad  | Service helipad; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:17426  Land_HelipadCivil_F -> GOL_Helipad  | Service helipad; init cleared (set by the class)
+[2026-12-18 17:51:20]   REPLACE      mission.sqm:17455  Land_HelipadCivil_F -> GOL_Helipad  | Service helipad; init cleared (set by the class)
+[2026-12-18 17:51:20]   DELETE       mission.sqm:16447  ACE_medicalSupplyCrate  | Medical box - not used in FW4
+[2026-12-18 17:51:20]   UPDATE       mission.sqm:18878  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:51:20]   UPDATE       mission.sqm:18897  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:51:20]   UPDATE       mission.sqm:18916  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:51:20]   UPDATE       mission.sqm:18937  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:51:20]   UPDATE       mission.sqm:18955  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:51:20]   UPDATE       mission.sqm:18972  trigger  | condition -> isServer && GW ground / aircraft player check
+[2026-12-18 17:51:20] 
+[2026-12-18 17:51:20] === Step 8/11: Update mission.sqm, spawnList.sqf, init.sqf, Description.ext ===
+[2026-12-18 17:51:21]   Starting mission processing in: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Rosche_Blitz.WL_Rosche
+[2026-12-18 17:51:21]   Loaded mission.sqm
+[2026-12-18 17:51:21]   Loaded Description.ext
+[2026-12-18 17:51:21]   Parsed folder name: CO@38_Rosche_Blitz.WL_Rosche
+[2026-12-18 17:51:21]   Extracted briefingName: Rosche Blitz
+[2026-12-18 17:51:21]   Map: WL_Rosche
+[2026-12-18 17:51:21]   init.sqf: no legacy calls found
+[2026-12-18 17:51:21]   UPDATE       spawnList.sqf  | legacy script calls rewritten
+[2026-12-18 17:51:21]   Processing mission.sqm rewrites...
+[2026-12-18 17:51:21]   mission.sqm: structured rewrites done
+[2026-12-18 17:51:21]   mission.sqm: removed confirmed unused addon references
+[2026-12-18 17:51:21]   mission.sqm: string replacements done
+[2026-12-18 17:51:21]   mission.sqm: structured rewrites (post-replacements) done
+[2026-12-18 17:51:22]   mission.sqm: image path fixes done
+[2026-12-18 17:51:22]   mission.sqm: legacy line removal done
+[2026-12-18 17:51:22]   Reset GW_isConfigured to 0 (false) to trigger first-time setup
+[2026-12-18 17:51:22]   Extracted author from mission.sqm: Oksman
+[2026-12-18 17:51:22]   Updated BRIEFING_NAME to 'Rosche Blitz' in Description.ext
+[2026-12-18 17:51:22]   Updated author to 'Oksman' in Description.ext
+[2026-12-18 17:51:22]   UPDATE       Description.ext  | briefing name / author filled in
+[2026-12-18 17:51:22]   Saving mission.sqm...
+[2026-12-18 17:51:22]   UPDATE       mission.sqm  | legacy classnames, inits and images rewritten
+[2026-12-18 17:51:22] 
+[2026-12-18 17:51:22] === Step 9/11: Repair text damaged by older updaters (special characters, renamed settings) ===
+[2026-12-18 17:51:22]   Nothing to repair.
+[2026-12-18 17:51:22] 
+[2026-12-18 17:51:22] === Step 10/11: Replace banned gear in CustomGear kits (HLC) ===
+[2026-12-18 17:51:23]   UPDATE       CustomGear\CUSTOM-E.sqf  | 1 weapon(s), 1 magazine(s), 0 attachment(s) replaced (banned gear)
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-E.sqf:56  hlc_rifle_aek971_mtk -> rhs_weap_ak74m
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-E.sqf:61  _rifleL_mag "hlc_60Rnd_545x39_t_rpk" -> "rhs_30Rnd_545x39_7N22_plum_AK"
+[2026-12-18 17:51:23]   UPDATE       CustomGear\CUSTOM-W.sqf  | 5 weapon(s), 9 magazine(s), 0 attachment(s) replaced (banned gear)
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-W.sqf:48  hlc_rifle_G36V -> UK3CB_G36V
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-W.sqf:49  hlc_rifle_G36C -> UK3CB_G36_TAC_C
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-W.sqf:50  hlc_rifle_G36VAG36 -> UK3CB_AG36V
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-W.sqf:51  hlc_rifle_g3sg1ris -> UK3CB_G3SG1_RIS
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-W.sqf:64  hlc_lmg_MG3KWS_b -> UK3CB_MG3_KWS_B
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-W.sqf:52  _rifle_mag "hlc_30rnd_556x45_M_G36" -> "UK3CB_G36_30rnd_556x45_R"
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-W.sqf:53  _rifle_mag_tr "hlc_30rnd_556x45_Tracers_G36" -> "UK3CB_G36_30rnd_556x45_RT"
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-W.sqf:54  _rifleGL_mag "hlc_30rnd_556x45_M_G36" -> "UK3CB_G36_30rnd_556x45_R"
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-W.sqf:55  _rifleGL_mag_tr "hlc_30rnd_556x45_Tracers_G36" -> "UK3CB_G36_30rnd_556x45_RT"
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-W.sqf:56  _rifleL_mag "hlc_20rnd_762x51_b_G3" -> "UK3CB_G3_20rnd_762x51_R"
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-W.sqf:57  _rifleL_mag_tr "hlc_20rnd_762x51_T_G3" -> "UK3CB_G3_20rnd_762x51_RT"
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-W.sqf:58  _rifleC_mag "hlc_30rnd_556x45_M_G36" -> "UK3CB_G36_30rnd_556x45_R"
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-W.sqf:59  _rifleC_mag_tr "hlc_30rnd_556x45_Tracers_G36" -> "UK3CB_G36_30rnd_556x45_RT"
+[2026-12-18 17:51:23]     CustomGear\CUSTOM-W.sqf:65  _MMG_mag "hlc_200Rnd_762x51_T_M60E4" -> "UK3CB_MG3_250rnd_762x51_RT"
+[2026-12-18 17:51:23] 
+[2026-12-18 17:51:23] === Step 11/11: Obsolete mod sweep (v4\ObsoleteMods) ===
+[2026-12-18 17:51:24]   UPDATE       mission.sqm  | 6 obsolete mod change(s)
+[2026-12-18 17:51:24]   Sweep log: C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_174741_CO@38_Rosche_Blitz.WL_Rosche.log
+[2026-12-18 17:51:24] 
+[2026-12-18 17:51:24] === Summary ===
+[2026-12-18 17:51:24] Step Title                                                                        Changes Status      
+[2026-12-18 17:51:24] ---- -----                                                                        ------- ------      
+[2026-12-18 17:51:24]    1 Stage selected FW3 gear kits                                                       0 ok          
+[2026-12-18 17:51:24]    2 Remove FW3 folders                                                                 2 ok          
+[2026-12-18 17:51:24]    3 Remove FW3 files                                                                   0 ok          
+[2026-12-18 17:51:24]    4 Copy FW4 template files                                                            4 ok          
+[2026-12-18 17:51:24]    5 Check init.sqf (keep mission code / replace old framework init)                    1 warnings (1)
+[2026-12-18 17:51:24]    6 Restore selected kits into CustomGear                                              6 ok          
+[2026-12-18 17:51:24]    7 Convert legacy objects (flags, crates, helipads, HCs, triggers)                   40 ok          
+[2026-12-18 17:51:24]    8 Update mission.sqm, spawnList.sqf, init.sqf, Description.ext                       3 ok          
+[2026-12-18 17:51:24]    9 Repair text damaged by older updaters (special characters, renamed settings)       0 ok          
+[2026-12-18 17:51:24]   10 Replace banned gear in CustomGear kits (HLC)                                       2 ok          
+[2026-12-18 17:51:24]   11 Obsolete mod sweep (v4\ObsoleteMods)                                               1 ok          
+[2026-12-18 17:51:24] Actions      : COPY 4, DELETE 3, KEEP 2, REPLACE 30, RESTORE 3, UPDATE 19, WARN 1
+[2026-12-18 17:51:24] Warnings     : 1
+[2026-12-18 17:51:24] Errors       : 0
+[2026-12-18 17:51:24] Backup       : none (skipped by user)
+[2026-12-18 17:51:24] Log          : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Rosche_Blitz.WL_Rosche.log
+[2026-12-18 17:51:24] CSV (Excel)  : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\Update_20261218_174741_CO@38_Rosche_Blitz.WL_Rosche.csv
+[2026-12-18 17:51:24] 
+[2026-12-18 17:51:24] Next: open the mission in 3DEN, save once and run Configure Mission (GW validation).

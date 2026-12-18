@@ -115,7 +115,7 @@ switch (_case) do {
 			[250,500],
 			["","","","","","",""],
 			true
-		] spawn OKS_fnc_Scout;
+		] spawn OKS_fnc_AirScout;
 
 		[
 			getPos drone_3,
@@ -127,7 +127,7 @@ switch (_case) do {
 			[250,500],
 			["","","","","","",""],
 			true
-		] spawn OKS_fnc_Scout;		
+		] spawn OKS_fnc_AirScout;		
 
 		[sam_1,radar_1,20,4,30,180,50] spawn OKS_fnc_SAM;
 		[sam_2,radar_1,20,4,30,180,50] spawn OKS_fnc_SAM;

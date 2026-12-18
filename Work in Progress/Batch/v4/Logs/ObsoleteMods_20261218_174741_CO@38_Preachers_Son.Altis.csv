@@ -1,0 +1,5 @@
+﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
+"2026-12-18 17:51:06","Apply","CO@38_Preachers_Son.Altis","mission.sqm","19512","DELETE","<unnamed> (id 2541)  DAPS_AssignAPS (no vanilla equivalent)","","2541","DAPS_AssignAPS","","Template Modules","[17067, 16964]",""
+"2026-12-18 17:51:06","Apply","CO@38_Preachers_Son.Altis","mission.sqm","19540","DELETE","<unnamed> (id 2540)  DAPS_Options (no vanilla equivalent)","","2540","DAPS_Options","","Template Modules","[17067, 16976]",""
+"2026-12-18 17:51:06","Apply","CO@38_Preachers_Son.Altis","mission.sqm","41","ADDON","dependency 'drongosaps' removed from addons[] + AddonsMetaData","","","drongosaps","","","","mod: Drongo's APS by Drongo"
+"2026-12-18 17:51:06","Apply","CO@38_Preachers_Son.Altis","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_175106\CO@38_Preachers_Son.Altis\mission.sqm"
