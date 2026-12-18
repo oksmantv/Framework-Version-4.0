@@ -1,0 +1,49 @@
+﻿[2026-12-16 00:06:48] =====================================================================
+[2026-12-16 00:06:48]  GOL Framework - Obsolete mod cleanup
+[2026-12-16 00:06:48] =====================================================================
+[2026-12-16 00:06:48] Removed mods : LHA, Milsim Structures, RHICC, USAF Mod - Fighters, FPV Drone Crocus Enhanced,
+[2026-12-16 00:06:48]                AI Paths, Chemlight Weight Reduction, Munitions Armoury (AltMun_)
+[2026-12-16 00:06:48] Data set     : ObsoleteClassnames.psd1 (24 replacements, 23 delete classes + 5 prefixes, 31 addons + 1 prefixes)
+[2026-12-16 00:06:48] Started      : 2026-12-16 00:06:48
+[2026-12-16 00:06:48] 
+[2026-12-16 00:06:48] Target       : C:\Users\aleok\AppData\Local\Temp\gol_altmun\CO@15_Fallujah_Danger.fallujah
+[2026-12-16 00:06:48] Missions     : 1 found
+[2026-12-16 00:06:48]   - CO@15_Fallujah_Danger.fallujah
+[2026-12-16 00:06:48] 
+[2026-12-16 00:06:48] Mode         : APPLY (changed files are backed up first)
+[2026-12-16 00:06:48] Log file     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\GOL_FRAMEWORK_2021\UpdateScripts\v4\ObsoleteMods\Logs\ObsoleteMods_20261216_000648_Apply.log
+[2026-12-16 00:06:48] 
+[2026-12-16 00:06:48] Legend: REPLACE      placed object swapped to its vanilla equivalent
+[2026-12-16 00:06:48]         DELETE       placed object removed (no vanilla equivalent)
+[2026-12-16 00:06:48]         UNLINK       sync / crew link to a deleted object removed
+[2026-12-16 00:06:48]         ADDON        mod dependency removed from mission.sqm
+[2026-12-16 00:06:48]         TEXT-REPLACE classname replaced inside text (inventory, init, scripts)
+[2026-12-16 00:06:48]         LIST-DELETE  entry removed from a script array (e.g. spawnList.sqf)
+[2026-12-16 00:06:48]         MANUAL       obsolete reference left in place - check it by hand
+[2026-12-16 00:06:48]         SAVED        file written (original kept in Backups)
+[2026-12-16 00:06:48] 
+[2026-12-16 00:06:48] === [1/1] CO@15_Fallujah_Danger.fallujah ===
+[2026-12-16 00:06:48]     C:\Users\aleok\AppData\Local\Temp\gol_altmun\CO@15_Fallujah_Danger.fallujah
+[2026-12-16 00:06:48]   ADDON        mission.sqm:67       dependency 'Chemlight_WeightReduction' removed from addons[]
+[2026-12-16 00:06:48]   ADDON        mission.sqm:98       dependency 'AltMun_AL6Pelican' removed from addons[]
+[2026-12-16 00:06:49]   SAVED        mission.sqm          file updated  | original backed up to Backups\20261216_000648\CO@15_Fallujah_Danger.fallujah\mission.sqm
+[2026-12-16 00:06:49]   Result: 0 replaced, 0 deleted, 0 link(s) removed, 2 addon(s) removed, 0 text edit(s), 0 manual check(s) -> updated
+[2026-12-16 00:06:49] 
+[2026-12-16 00:06:49] === Summary per mission ===
+[2026-12-16 00:06:49] Mission                        Replaced Deleted Links Addons TextEdits Manual Status 
+[2026-12-16 00:06:49] -------                        -------- ------- ----- ------ --------- ------ ------ 
+[2026-12-16 00:06:49] CO@15_Fallujah_Danger.fallujah        0       0     0      2         0      0 updated
+[2026-12-16 00:06:49] === Totals ===
+[2026-12-16 00:06:49] Missions scanned       : 1
+[2026-12-16 00:06:49] Objects replaced       : 0
+[2026-12-16 00:06:49] Objects deleted        : 0
+[2026-12-16 00:06:49] Links removed          : 0
+[2026-12-16 00:06:49] Addon deps removed     : 2
+[2026-12-16 00:06:49] Text / script edits    : 0
+[2026-12-16 00:06:49] Files changed          : 1
+[2026-12-16 00:06:49] Manual checks          : 0 line(s)
+[2026-12-16 00:06:49] Backups                : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\GOL_FRAMEWORK_2021\UpdateScripts\v4\ObsoleteMods\Backups\20261216_000648
+[2026-12-16 00:06:49] Log                    : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\GOL_FRAMEWORK_2021\UpdateScripts\v4\ObsoleteMods\Logs\ObsoleteMods_20261216_000648_Apply.log
+[2026-12-16 00:06:49] CSV (Excel)            : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\GOL_FRAMEWORK_2021\UpdateScripts\v4\ObsoleteMods\Logs\ObsoleteMods_20261216_000648_Apply.csv
+[2026-12-16 00:06:49] 
+[2026-12-16 00:06:49] Next step: open each updated mission in 3DEN and save once to refresh its addon list.
