@@ -34403,7 +34403,7 @@ class Mission
 								description="Framework: FARP flag (west). Keep with FARP marker + helipad + resupply station.";
 							};
 							id=3367;
-							type="FlagPole_F";
+							type="GOL_Flagpole_AAC";
 						};
 						class Item1
 						{
@@ -34473,7 +34473,7 @@ class Mission
 								description="Framework: Staging flag (west). Visual anchor for player staging and framework grouping.";
 							};
 							id=3492;
-							type="FlagPole_F";
+							type="GOL_Flag_Hellfish";
 						};
 						class Item5
 						{
