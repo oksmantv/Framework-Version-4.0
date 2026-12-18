@@ -5,14 +5,14 @@ class EditorData
 	angleGridStep=1.5707964;
 	scaleGridStep=10;
 	autoGroupingDist=10;
-	toggles=1537;
+	toggles=1546;
 	mods[]=
 	{
 		"3denEnhanced"
 	};
 	class ItemIDProvider
 	{
-		nextID=3517;
+		nextID=3562;
 	};
 	class MarkerIDProvider
 	{
@@ -20,14 +20,14 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=8289;
+		nextID=8292;
 	};
 	class Camera
 	{
-		pos[]={5019.8174,45.244167,4937.7114};
-		dir[]={-0.046578899,-0.43255273,0.90040809};
-		up[]={-0.022346549,0.90160787,0.43197626};
-		aside[]={0.99866652,-5.8615115e-08,0.051661849};
+		pos[]={4924.7446,21.879742,5285.2524};
+		dir[]={0.47745502,-0.12633695,0.86952615};
+		up[]={0.06080744,0.99198741,0.11074061};
+		aside[]={0.8765496,0,-0.48131159};
 	};
 };
 binarizationWanted=0;
@@ -111,13 +111,16 @@ addons[]=
 	"CUP_Misc3_Config",
 	"UK3CB_Factions_CST",
 	"A3_Structures_F_EPA_Items_Tools",
-	"CUP_CAMisc_E_WF"
+	"CUP_CAMisc_E_WF",
+	"UK3CB_Factions_CW_US_B_LATE",
+	"A3_Structures_F_Wrecks",
+	"A3_Data_F_ParticleEffects"
 };
 class AddonsMetaData
 {
 	class List
 	{
-		items=59;
+		items=62;
 		class Item0
 		{
 			className="A3_Characters_F";
@@ -512,6 +515,27 @@ class AddonsMetaData
 			className="CUP_CAMisc_E_WF";
 			name="CUP_CAMisc_E_WF";
 		};
+		class Item59
+		{
+			className="UK3CB_Factions_CW_US";
+			name="3CB Factions - CW_US";
+			author="3 Commando Brigade";
+			url="www.3commandobrigade.com";
+		};
+		class Item60
+		{
+			className="A3_Structures_F_Wrecks";
+			name="Arma 3 - Vehicle Wrecks";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
+		class Item61
+		{
+			className="A3_Data_F";
+			name="Arma 3 - Main Configuration";
+			author="Bohemia Interactive";
+			url="https://www.arma3.com";
+		};
 	};
 };
 class DynamicSimulation
@@ -527,7 +551,8 @@ dlcs[]=
 	"RHS_AFRF",
 	"Mark",
 	"Heli",
-	"RHS_USAF"
+	"RHS_USAF",
+	"UK3CB_Factions"
 };
 randomSeed=15706391;
 class ScenarioData
@@ -25301,7 +25326,7 @@ class Mission
 	};
 	class Entities
 	{
-		items=5;
+		items=14;
 		class Item0
 		{
 			dataType="Layer";
@@ -25449,31 +25474,32 @@ class Mission
 						class Item0
 						{
 							dataType="Trigger";
-							position[]={4203.9873,28.751923,4340.7339};
+							position[]={4225.9482,29.396029,4606.2842};
 							angle=6.006393;
 							class Attributes
 							{
 								text="Spawn Trigger 2";
-								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
+								condition="call{isServer && {[thisList] call GW_Common_Fnc_hasGroundPlayer}}";
 								onActivation="call{null = [2] spawn GW_Fnc_spawnList;}";
-								sizeA=73.596802;
-								sizeB=86.233017;
+								sizeA=206.60469;
+								sizeB=346.74432;
 								sizeC=0;
 								activationBy="ANYPLAYER";
 								isServerOnly=1;
 							};
 							id=400;
 							type="EmptyDetectorAreaR50";
+							atlOffset=0.52792358;
 						};
 						class Item1
 						{
 							dataType="Trigger";
-							position[]={4282.2554,35.422001,4477.5591};
+							position[]={4282.2554,28.870001,4477.5591};
 							angle=3.1804421;
 							class Attributes
 							{
 								text="Spawn Trigger 3";
-								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
+								condition="call{isServer && {[thisList] call GW_Common_Fnc_hasGroundPlayer}}";
 								onActivation="call{null = [3] spawn GW_Fnc_spawnList;}";
 								sizeA=25;
 								sizeB=25;
@@ -25483,7 +25509,6 @@ class Mission
 							};
 							id=401;
 							type="EmptyDetectorAreaR50";
-							atlOffset=6.552;
 						};
 						class Item2
 						{
@@ -25493,7 +25518,7 @@ class Mission
 							class Attributes
 							{
 								text="Spawn Trigger 1";
-								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
+								condition="call{isServer && {[thisList] call GW_Common_Fnc_hasGroundPlayer}}";
 								onActivation="null = [1] spawn GW_Fnc_spawnList;";
 								sizeC=0;
 								timeout[]={15,15,15};
@@ -25506,47 +25531,50 @@ class Mission
 						class Item3
 						{
 							dataType="Trigger";
-							position[]={4324.8716,38.04607,4820.8184};
+							position[]={4564.3789,27.437756,4856.6748};
 							angle=3.1804442;
 							class Attributes
 							{
 								text="Spawn Trigger 5";
-								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
+								condition="call{isServer && {[thisList] call GW_Common_Fnc_hasGroundPlayer}}";
 								onActivation="call{null = [5] spawn GW_Fnc_spawnList;}";
+								sizeA=287.9339;
+								sizeB=165.47156;
 								sizeC=0;
 								activationBy="ANYPLAYER";
 								isServerOnly=1;
 							};
 							id=840;
 							type="EmptyDetectorAreaR50";
-							atlOffset=10.608316;
+							atlOffset=4.384016;
 						};
 						class Item4
 						{
 							dataType="Trigger";
-							position[]={4240.6982,38.820374,4719.7656};
+							position[]={4215.8345,27.794407,4807.7427};
 							angle=6.1711617;
 							class Attributes
 							{
 								text="Spawn Trigger 4";
-								condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer" \n "|| [thisList] call GW_Common_Fnc_hasAircraftPlayer)";
+								condition="call{isServer && {[thisList] call GW_Common_Fnc_hasGroundPlayer}}";
 								onActivation="call{null = [4] spawn GW_Fnc_spawnList;}";
-								sizeB=42.772484;
+								sizeA=244.71999;
+								sizeB=132.97751;
 								sizeC=0;
 								activationBy="ANYPLAYER";
 								isServerOnly=1;
 							};
 							id=842;
 							type="EmptyDetectorAreaR50";
-							atlOffset=11.025969;
+							atlOffset=-0.70956802;
 						};
 					};
 					id=434;
-					atlOffset=8.982687;
+					atlOffset=0.44838333;
 				};
 			};
 			id=2584;
-			atlOffset=-17.860695;
+			atlOffset=-19.789783;
 		};
 		class Item1
 		{
@@ -26213,8 +26241,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4228.8726,29.521862,4363.3652};
-										angles[]={6.2781224,5.8745837,0.016293293};
+										position[]={4209.3359,29.588873,4361.1841};
+										angles[]={0.36837986,5.8745837,5.560791};
 									};
 									side="Empty";
 									flags=4;
@@ -26224,7 +26252,7 @@ class Mission
 									};
 									id=2802;
 									type="Land_CzechHedgehog_01_old_F";
-									atlOffset=0.014719009;
+									atlOffset=0.02781105;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26248,8 +26276,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4226.998,29.521862,4367.4487};
-										angles[]={6.2770348,1.1620077,0.018365441};
+										position[]={4207.4614,29.568687,4365.2676};
+										angles[]={0.36837986,1.1620077,5.560791};
 									};
 									side="Empty";
 									flags=4;
@@ -26259,7 +26287,7 @@ class Mission
 									};
 									id=2803;
 									type="Land_CzechHedgehog_01_old_F";
-									atlOffset=-0.023744583;
+									atlOffset=-5.7220459e-06;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26283,7 +26311,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4227.8921,29.815754,4365.1074};
+										position[]={4208.3555,29.856125,4362.9263};
 										angles[]={0,5.8728137,0};
 									};
 									side="Empty";
@@ -26294,7 +26322,7 @@ class Mission
 									};
 									id=2804;
 									type="Land_TimberLog_02_F";
-									atlOffset=0.62557411;
+									atlOffset=0.62268066;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26318,7 +26346,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4228.2505,29.357578,4365.3418};
+										position[]={4208.7139,29.399384,4363.1606};
 										angles[]={6.1326418,2.709023,6.2180276};
 									};
 									side="Empty";
@@ -26329,7 +26357,7 @@ class Mission
 									};
 									id=2805;
 									type="Land_TimberLog_03_F";
-									atlOffset=0.42649651;
+									atlOffset=0.43966103;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26353,8 +26381,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4228.2734,29.424515,4362.458};
-										angles[]={0,1.199173,0};
+										position[]={4208.7368,29.501848,4360.2769};
+										angles[]={6.2812018,1.199173,0};
 									};
 									side="Empty";
 									flags=4;
@@ -26365,7 +26393,7 @@ class Mission
 									};
 									id=2806;
 									type="Land_GarbageBarrel_02_F";
-									atlOffset=0.026847839;
+									atlOffset=0.03994751;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26389,7 +26417,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4227.5303,29.206907,4367.7954};
+										position[]={4207.9937,29.253738,4365.6143};
 										angles[]={0,5.8728137,0};
 									};
 									side="Empty";
@@ -26400,7 +26428,6 @@ class Mission
 									};
 									id=2807;
 									type="Land_GarbageBarrel_02_buried_F";
-									atlOffset=-0.023603439;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26424,7 +26451,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4227.7676,28.959816,4365.3965};
+										position[]={4208.231,29.00308,4363.2153};
 										angles[]={0,5.8728137,0};
 									};
 									side="Empty";
@@ -26435,7 +26462,7 @@ class Mission
 									};
 									id=2808;
 									type="Land_TimberLog_01_F";
-									atlOffset=-0.016553879;
+									atlOffset=1.9073486e-06;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26459,8 +26486,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4228.6172,28.875086,4365.3853};
-										angles[]={0,5.8728137,0};
+										position[]={4209.0806,28.918358,4363.2041};
+										angles[]={6.2812018,5.8728137,0};
 									};
 									side="Empty";
 									flags=4;
@@ -26470,7 +26497,7 @@ class Mission
 									};
 									id=2809;
 									type="Land_Garbage_square3_F";
-									atlOffset=-0.013132095;
+									atlOffset=3.2424927e-05;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26494,8 +26521,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4227.0532,28.873322,4365.1797};
-										angles[]={0,2.7164996,0};
+										position[]={4207.5166,28.916151,4362.9985};
+										angles[]={6.2812018,2.7164996,0};
 									};
 									side="Empty";
 									flags=4;
@@ -26505,7 +26532,7 @@ class Mission
 									};
 									id=2810;
 									type="Land_Garbage_line_F";
-									atlOffset=-0.018976212;
+									atlOffset=1.9073486e-06;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26529,8 +26556,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4228.7227,28.942404,4365.6133};
-										angles[]={0,2.7441397,0};
+										position[]={4209.186,28.986101,4363.4321};
+										angles[]={6.2812018,2.7441397,0};
 									};
 									side="Empty";
 									flags=4;
@@ -26540,7 +26567,7 @@ class Mission
 									};
 									id=2811;
 									type="Land_Tyre_01_line_x5_F";
-									atlOffset=-0.01316452;
+									atlOffset=1.9073486e-06;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26564,8 +26591,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4226.1938,28.897482,4367.0879};
-										angles[]={0,5.8728137,0};
+										position[]={4206.6572,28.944128,4364.9067};
+										angles[]={6.2812018,5.8728137,0};
 									};
 									side="Empty";
 									flags=4;
@@ -26576,7 +26603,7 @@ class Mission
 									};
 									id=2812;
 									type="Land_Tyre_F";
-									atlOffset=-0.026231766;
+									atlOffset=1.9073486e-06;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26600,8 +26627,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4242.2783,29.158606,4357.8555};
-										angles[]={0,4.4870753,0};
+										position[]={4235.5557,28.962582,4351.3306};
+										angles[]={0,5.0657482,-0};
 									};
 									side="Empty";
 									flags=4;
@@ -26611,6 +26638,7 @@ class Mission
 									};
 									id=2813;
 									type="Land_Razorwire_F";
+									atlOffset=-0.082342148;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26634,8 +26662,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4241.2368,29.255362,4361.8682};
-										angles[]={0,3.7016771,0};
+										position[]={4236.8936,29.059338,4355.2661};
+										angles[]={0,4.2803497,-0};
 									};
 									side="Empty";
 									flags=4;
@@ -26645,7 +26673,7 @@ class Mission
 									};
 									id=2814;
 									type="Land_CzechHedgehog_01_old_F";
-									atlOffset=-0.041543961;
+									atlOffset=-0.08722496;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26669,8 +26697,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4241.6523,28.566069,4358.0068};
-										angles[]={0,2.9162791,0};
+										position[]={4235.1147,28.370045,4351.7998};
+										angles[]={0,3.4949517,-0};
 									};
 									side="Empty";
 									flags=5;
@@ -26680,6 +26708,7 @@ class Mission
 									};
 									id=2815;
 									type="Land_TimberLog_01_F";
+									atlOffset=-0.093154907;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26703,8 +26732,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4241.7324,29.091078,4359.8052};
-										angles[]={6.1233172,2.8920877,6.2467146};
+										position[]={4236.165,28.895054,4353.2617};
+										angles[]={6.129209,3.4634783,0.056508001};
 									};
 									side="Empty";
 									flags=1;
@@ -26714,7 +26743,7 @@ class Mission
 									};
 									id=2816;
 									type="Land_TimberLog_03_F";
-									atlOffset=0.48245621;
+									atlOffset=0.43352127;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26738,8 +26767,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4242.3438,28.563185,4360.0688};
-										angles[]={6.251195,2.9162791,6.2571907};
+										position[]={4236.8213,28.367161,4353.1479};
+										angles[]={6.2421899,3.4946234,6.2789125};
 									};
 									side="Empty";
 									flags=4;
@@ -26749,6 +26778,7 @@ class Mission
 									};
 									id=2817;
 									type="Land_Garbage_square3_F";
+									atlOffset=-0.027511597;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26772,8 +26802,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4242.8765,28.499439,4357.6997};
-										angles[]={6.2332273,6.0707908,6.2571931};
+										position[]={4235.9717,28.303415,4350.873};
+										angles[]={6.2271485,0.36547303,0.0055441861};
 									};
 									side="Empty";
 									flags=4;
@@ -26783,7 +26813,7 @@ class Mission
 									};
 									id=2818;
 									type="Land_Tyre_01_line_x5_F";
-									atlOffset=1.9073486e-06;
+									atlOffset=-0.070323944;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26807,8 +26837,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4242.2827,28.479897,4357.0439};
-										angles[]={0.15710665,2.919101,0.035846356};
+										position[]={4235.1157,28.283873,4350.6489};
+										angles[]={0.15131329,3.4907405,6.2276449};
 									};
 									side="Empty";
 									flags=5;
@@ -26818,6 +26848,7 @@ class Mission
 									};
 									id=2819;
 									type="Land_TimberLog_02_F";
+									atlOffset=-0.098117828;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26841,8 +26872,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4241.5864,28.940407,4362.603};
-										angles[]={0,2.9162791,0};
+										position[]={4237.5732,28.744383,4355.6836};
+										angles[]={0,3.4949517,-0};
 									};
 									side="Empty";
 									flags=5;
@@ -26852,7 +26883,7 @@ class Mission
 									};
 									id=2820;
 									type="Land_GarbageBarrel_02_buried_F";
-									atlOffset=-0.055379868;
+									atlOffset=-0.083280563;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26876,17 +26907,18 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4241.1719,28.606821,4358.3779};
-										angles[]={0,2.9010055,0};
+										position[]={4234.9155,28.410797,4352.373};
+										angles[]={0,3.4796782,-0};
 									};
 									side="Empty";
+									flags=4;
 									class Attributes
 									{
 										disableSimulation=1;
 									};
 									id=2821;
 									type="Land_Garbage_line_F";
-									atlOffset=0.095537186;
+									atlOffset=0.0001335144;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -26910,8 +26942,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4242.0103,28.556669,4360.6821};
-										angles[]={0,1.3717692,0};
+										position[]={4236.8784,28.360645,4353.8501};
+										angles[]={0,1.9504416,-0};
 									};
 									side="Empty";
 									flags=4;
@@ -26922,7 +26954,7 @@ class Mission
 									};
 									id=2822;
 									type="Land_WoodenBox_F";
-									atlOffset=0.017105103;
+									atlOffset=-0.016960144;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -27286,7 +27318,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4246.2559,29.154291,4361.3101};
+										position[]={4249.0625,28.846334,4357.7808};
 										angles[]={6.2432079,4.6279106,6.2531939};
 									};
 									side="Empty";
@@ -27297,7 +27329,7 @@ class Mission
 									};
 									id=2841;
 									type="Land_CzechHedgehog_01_old_F";
-									atlOffset=7.6293945e-06;
+									atlOffset=-0.060709;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -27321,7 +27353,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4247.02,28.821867,4361.4683};
+										position[]={4249.8267,28.51391,4357.939};
 										angles[]={0,3.8438063,0};
 									};
 									side="Empty";
@@ -27332,6 +27364,7 @@ class Mission
 									};
 									id=2842;
 									type="Land_GarbageBarrel_02_buried_F";
+									atlOffset=-0.061985016;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -27647,7 +27680,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4239.7373,28.670307,4361.9565};
+										position[]={4235.6714,28.474283,4356.1538};
+										angles[]={0,0.57867241,-0};
 									};
 									side="Empty";
 									flags=5;
@@ -27656,6 +27690,7 @@ class Mission
 									};
 									id=2840;
 									type="MedicalGarbage_01_5x5_v1_F";
+									atlOffset=-0.075313568;
 								};
 								class Item44
 								{
@@ -27815,7 +27850,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4236.3794,29.078074,4367.9941};
+										position[]={4238.2988,29.077644,4369.5864};
 										angles[]={6.2731905,0,6.2711902};
 									};
 									side="Empty";
@@ -27825,6 +27860,7 @@ class Mission
 									};
 									id=2834;
 									type="Land_JunkPile_F";
+									atlOffset=-0.010631561;
 								};
 								class Item54
 								{
@@ -28301,7 +28337,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4332.3145,28.123333,4826.8564};
+										position[]={4311.8501,28.448078,4813.6201};
 										angles[]={6.2781224,5.8745837,0.016293293};
 									};
 									side="Empty";
@@ -28312,7 +28348,7 @@ class Mission
 									};
 									id=2915;
 									type="Land_CzechHedgehog_01_old_F";
-									atlOffset=0.014640808;
+									atlOffset=-0.0056037903;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -28336,7 +28372,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4330.4399,28.123333,4830.9399};
+										position[]={4309.9756,28.448078,4817.7036};
 										angles[]={6.2770348,1.1620077,0.018365441};
 									};
 									side="Empty";
@@ -28347,7 +28383,7 @@ class Mission
 									};
 									id=2916;
 									type="Land_CzechHedgehog_01_old_F";
-									atlOffset=0.014640808;
+									atlOffset=0.0079231262;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -28371,7 +28407,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4331.334,28.417227,4828.5986};
+										position[]={4310.8696,28.741972,4815.3623};
 										angles[]={0,5.8728137,0};
 									};
 									side="Empty";
@@ -28406,7 +28442,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4331.6924,27.959049,4828.833};
+										position[]={4311.228,28.283794,4815.5967};
 										angles[]={6.1326418,2.709023,6.2180276};
 									};
 									side="Empty";
@@ -28417,7 +28453,7 @@ class Mission
 									};
 									id=2918;
 									type="Land_TimberLog_03_F";
-									atlOffset=0.45564842;
+									atlOffset=0.44281769;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -28441,7 +28477,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4331.7153,28.025986,4825.9492};
+										position[]={4311.251,28.350731,4812.7129};
 										angles[]={0,1.199173,0};
 									};
 									side="Empty";
@@ -28453,7 +28489,7 @@ class Mission
 									};
 									id=2919;
 									type="Land_GarbageBarrel_02_F";
-									atlOffset=0.014640808;
+									atlOffset=-0.044473648;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -28477,7 +28513,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4330.9722,27.808378,4831.2866};
+										position[]={4310.5078,28.133123,4818.0503};
 										angles[]={0,5.8728137,0};
 									};
 									side="Empty";
@@ -28488,7 +28524,7 @@ class Mission
 									};
 									id=2920;
 									type="Land_GarbageBarrel_02_buried_F";
-									atlOffset=0.014640808;
+									atlOffset=0.032741547;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -28512,7 +28548,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4331.2095,27.561287,4828.8877};
+										position[]={4310.7451,27.886032,4815.6514};
 										angles[]={0,5.8728137,0};
 									};
 									side="Empty";
@@ -28523,7 +28559,7 @@ class Mission
 									};
 									id=2921;
 									type="Land_TimberLog_01_F";
-									atlOffset=0.014640808;
+									atlOffset=-0.012432098;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -28547,7 +28583,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4332.0591,27.476557,4828.8765};
+										position[]={4311.5947,27.801302,4815.6401};
 										angles[]={0,5.8728137,0};
 									};
 									side="Empty";
@@ -28558,7 +28594,7 @@ class Mission
 									};
 									id=2922;
 									type="Land_Garbage_square3_F";
-									atlOffset=0.014640808;
+									atlOffset=0.014507294;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -28582,7 +28618,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4330.4951,27.474792,4828.6709};
+										position[]={4310.0308,27.799538,4815.4346};
 										angles[]={0,2.7164996,0};
 									};
 									side="Empty";
@@ -28593,7 +28629,7 @@ class Mission
 									};
 									id=2923;
 									type="Land_Garbage_line_F";
-									atlOffset=0.014640808;
+									atlOffset=-0.040067673;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -28617,7 +28653,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4332.1646,27.543875,4829.1045};
+										position[]={4311.7002,27.86862,4815.8682};
 										angles[]={0,2.7441397,0};
 									};
 									side="Empty";
@@ -28628,7 +28664,7 @@ class Mission
 									};
 									id=2924;
 									type="Land_Tyre_01_line_x5_F";
-									atlOffset=0.014640808;
+									atlOffset=0.022890091;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -28652,7 +28688,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4329.6357,27.498953,4830.5791};
+										position[]={4309.1714,27.823698,4817.3428};
 										angles[]={0,5.8728137,0};
 									};
 									side="Empty";
@@ -28664,7 +28700,7 @@ class Mission
 									};
 									id=2925;
 									type="Land_Tyre_F";
-									atlOffset=0.014640808;
+									atlOffset=-0.018995285;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -28688,7 +28724,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4346.6157,28.090019,4818.624};
+										position[]={4337.4614,28.090019,4815.376};
 										angles[]={0,4.4870753,0};
 									};
 									side="Empty";
@@ -28723,7 +28759,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4345.5742,28.033644,4822.6367};
+										position[]={4336.4199,28.033644,4819.3887};
 										angles[]={0,3.7016771,0};
 									};
 									side="Empty";
@@ -28758,7 +28794,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4345.9897,27.471598,4818.7754};
+										position[]={4336.8354,27.471598,4815.5273};
 										angles[]={0,2.9162791,0};
 									};
 									side="Empty";
@@ -28793,7 +28829,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4346.0698,27.86936,4820.5737};
+										position[]={4336.9155,27.86936,4817.3257};
 										angles[]={6.1233172,2.8920877,6.2467146};
 									};
 									side="Empty";
@@ -28828,7 +28864,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4346.6812,27.461916,4820.8374};
+										position[]={4337.5269,27.461916,4817.5894};
 										angles[]={0,2.9162791,0};
 									};
 									side="Empty";
@@ -28862,7 +28898,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4347.2139,27.454185,4818.4683};
+										position[]={4338.0596,27.454185,4815.2202};
 										angles[]={0,6.0707908,0};
 									};
 									side="Empty";
@@ -28897,7 +28933,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4346.6201,28.0459,4817.8125};
+										position[]={4337.4658,28.0459,4814.5645};
 										angles[]={0.15710665,2.919101,0.035846356};
 									};
 									side="Empty";
@@ -28932,7 +28968,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4345.9238,27.793737,4823.3716};
+										position[]={4336.7695,27.793737,4820.1235};
 										angles[]={0,2.9162791,0};
 									};
 									side="Empty";
@@ -28966,7 +29002,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4345.5093,27.385103,4819.1465};
+										position[]={4336.355,27.385103,4815.8984};
 										angles[]={0,2.9010055,0};
 									};
 									side="Empty";
@@ -29001,7 +29037,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4346.3477,27.41,4821.4507};
+										position[]={4337.1934,27.41,4818.2026};
 										angles[]={0,1.3717692,0};
 									};
 									side="Empty";
@@ -29378,7 +29414,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4351.2778,28.108692,4820.5591};
+										position[]={4348.5469,28.108692,4817.4702};
 										angles[]={0,4.6279106,0};
 									};
 									side="Empty";
@@ -29412,7 +29448,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4351.3574,27.793737,4822.2368};
+										position[]={4348.6265,27.793737,4819.1479};
 										angles[]={0,3.8438063,0};
 									};
 									side="Empty";
@@ -30064,7 +30100,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={4340.6597,27.562895,4830.7134};
+										position[]={4350.0151,27.684687,4820.1499};
 										angles[]={6.2731905,0,6.2711902};
 									};
 									side="Empty";
@@ -30074,7 +30110,6 @@ class Mission
 									};
 									id=2955;
 									type="Land_JunkPile_F";
-									atlOffset=-0.12179184;
 								};
 								class Item60
 								{
@@ -30095,11 +30130,11 @@ class Mission
 								};
 							};
 							id=3046;
-							atlOffset=-0.063932419;
+							atlOffset=-0.033485413;
 						};
 					};
 					id=2823;
-					atlOffset=-8.4054604;
+					atlOffset=-8.3432579;
 				};
 				class Item6
 				{
@@ -31915,7 +31950,7 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={4828.9312,19.811523,5308.3193};
+								position[]={4828.9312,17.876274,5308.3193};
 							};
 							side="Empty";
 							class Attributes
@@ -31924,7 +31959,7 @@ class Mission
 							};
 							id=3243;
 							type="Land_HelipadEmpty_F";
-							atlOffset=3.0330658;
+							atlOffset=1.0978165;
 						};
 						class Item52
 						{
@@ -32008,7 +32043,7 @@ class Mission
 						};
 					};
 					id=3219;
-					atlOffset=1.4110203;
+					atlOffset=1.3807812;
 				};
 				class Item8
 				{
@@ -32104,7 +32139,7 @@ class Mission
 				};
 			};
 			id=2723;
-			atlOffset=0.18044281;
+			atlOffset=0.17961502;
 		};
 		class Item2
 		{
@@ -34639,7 +34674,7 @@ class Mission
 							name="MHQ";
 							class Entities
 							{
-								items=4;
+								items=5;
 								class Item0
 								{
 									dataType="Object";
@@ -34947,8 +34982,8 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={3057.3735,43.387199,4022.6689};
-										angles[]={6.1775799,1.0934138,6.251195};
+										position[]={3064.0417,43.584427,4026.0342};
+										angles[]={6.1558781,1.0934138,6.2392135};
 									};
 									side="Empty";
 									flags=4;
@@ -34962,7 +34997,7 @@ class Mission
 									};
 									id=3306;
 									type="rhsusf_m113_usarmy_M2_90";
-									atlOffset=-0.0015830994;
+									atlOffset=-0.00061035156;
 									class CustomAttributes
 									{
 										class Attribute0
@@ -35242,9 +35277,160 @@ class Mission
 										nAttributes=4;
 									};
 								};
+								class Item4
+								{
+									dataType="Object";
+									class PositionInfo
+									{
+										position[]={3040.7305,42.687714,4013.3516};
+										angles[]={6.2292376,1.0934138,6.2511969};
+									};
+									side="Empty";
+									flags=4;
+									class Attributes
+									{
+										health=0.89999998;
+										lock="UNLOCKED";
+										name="vehicle_3";
+										description="Framework: Vehicle slot 1 (vehicle_1). Template convenience vehicle; keep near staging. Must be empty (no crew).";
+										textures="Olive";
+									};
+									id=3517;
+									type="rhsusf_m113_usarmy_M2_90";
+									atlOffset=-0.00073242188;
+									class CustomAttributes
+									{
+										class Attribute0
+										{
+											property="VehicleCustomization";
+											expression="if (local _this) then {([_this] + _value + [true]) call (uinamespace getvariable 'BIS_fnc_initVehicle')};";
+											class Value
+											{
+												class data
+												{
+													singleType="ARRAY";
+													class value
+													{
+														items=2;
+														class Item0
+														{
+															class data
+															{
+																singleType="ARRAY";
+																class value
+																{
+																	items=2;
+																	class Item0
+																	{
+																		class data
+																		{
+																			singleType="STRING";
+																			value="Olive";
+																		};
+																	};
+																	class Item1
+																	{
+																		class data
+																		{
+																			singleType="SCALAR";
+																			value=1;
+																		};
+																	};
+																};
+															};
+														};
+														class Item1
+														{
+															class data
+															{
+																singleType="ARRAY";
+																class value
+																{
+																	items=4;
+																	class Item0
+																	{
+																		class data
+																		{
+																			singleType="STRING";
+																			value="IFF_Panels_Hide";
+																		};
+																	};
+																	class Item1
+																	{
+																		class data
+																		{
+																			singleType="SCALAR";
+																			value=1;
+																		};
+																	};
+																	class Item2
+																	{
+																		class data
+																		{
+																			singleType="STRING";
+																			value="hatchGunner";
+																		};
+																	};
+																	class Item3
+																	{
+																		class data
+																		{
+																			singleType="SCALAR";
+																			value=0;
+																		};
+																	};
+																};
+															};
+														};
+													};
+												};
+											};
+										};
+										class Attribute1
+										{
+											property="ace_isMedicalVehicle";
+											expression="_this setVariable [""ace_medical_isMedicalVehicle"", _value, true]";
+											class Value
+											{
+												class data
+												{
+													singleType="BOOL";
+													value=1;
+												};
+											};
+										};
+										class Attribute2
+										{
+											property="ammoBox";
+											expression="[_this,_value] call bis_fnc_initAmmoBox;";
+											class Value
+											{
+												class data
+												{
+													singleType="STRING";
+													value="[[[[],[]],[[],[]],[[],[]],[[],[]]],false]";
+												};
+											};
+										};
+										class Attribute3
+										{
+											property="ace_cargo_space";
+											expression="[_this, _value] call ace_cargo_fnc_setSpace";
+											class Value
+											{
+												class data
+												{
+													singleType="SCALAR";
+													value=40;
+												};
+											};
+										};
+										nAttributes=4;
+									};
+								};
 							};
 							id=411;
-							atlOffset=0.28103256;
+							atlOffset=0.25793457;
 						};
 						class Item1
 						{
@@ -35255,7 +35441,7 @@ class Mission
 						};
 					};
 					id=410;
-					atlOffset=-71.884979;
+					atlOffset=-71.898743;
 				};
 				class Item6
 				{
@@ -35486,7 +35672,7 @@ class Mission
 				class Item8
 				{
 					dataType="Trigger";
-					position[]={4274.9409,28.521912,4606.4546};
+					position[]={4274.9409,27.795946,4606.4546};
 					angle=3.0554259;
 					class Attributes
 					{
@@ -35498,7 +35684,6 @@ class Mission
 					};
 					id=1657;
 					type="EmptyDetectorAreaR250";
-					atlOffset=0.7259655;
 				};
 				class Item9
 				{
@@ -35559,7 +35744,7 @@ class Mission
 				};
 			};
 			id=3434;
-			atlOffset=1.3520737;
+			atlOffset=1.305584;
 		};
 		class Item3
 		{
@@ -35671,12 +35856,14 @@ class Mission
 				class Item6
 				{
 					dataType="Marker";
-					position[]={4242.9878,28.512053,4356.0161};
+					position[]={4235.144,28.316029,4349.4028};
 					name="marker_3";
 					type="o_installation";
 					a=0.5;
 					b=0.5;
+					angle=33.155483;
 					id=3009;
+					atlOffset=0.00038337708;
 				};
 				class Item7
 				{
@@ -35724,7 +35911,7 @@ class Mission
 				};
 			};
 			id=3501;
-			atlOffset=0.011753082;
+			atlOffset=0.00046920776;
 		};
 		class Item4
 		{
@@ -35773,6 +35960,7 @@ class Mission
 							};
 							id=3506;
 							type="Land_Matches_F";
+							atlOffset=-1.1444092e-05;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -35825,7 +36013,7 @@ class Mission
 							};
 							id=3509;
 							type="Land_Matches_F";
-							atlOffset=1.9073486e-06;
+							atlOffset=-1.9073486e-06;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -35926,6 +36114,7 @@ class Mission
 							};
 							id=3513;
 							type="Land_Matches_F";
+							atlOffset=-1.9073486e-06;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -35977,6 +36166,7 @@ class Mission
 							};
 							id=3515;
 							type="Land_Matches_F";
+							atlOffset=1.9073486e-06;
 							class CustomAttributes
 							{
 								class Attribute0
@@ -36011,14 +36201,395 @@ class Mission
 							};
 							id=3516;
 							type="TK_GUE_WarfareBBarracks_Base_EP1";
+							atlOffset=-9.5367432e-07;
 						};
 					};
 					id=3503;
-					atlOffset=1.5163879;
+					atlOffset=5.0797386;
 				};
 			};
 			id=3502;
-			atlOffset=1.5163879;
+			atlOffset=5.0797386;
+		};
+		class Item5
+		{
+			dataType="Layer";
+			name="Spawn Lists";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Trigger";
+					position[]={4870.0513,29.341978,5180.1641};
+					angle=3.6923819;
+					class Attributes
+					{
+						name="SpawnTrigger_6";
+						text="Spawn Trigger 6";
+						condition="isServer" \n "&& ([thisList] call GW_Common_Fnc_hasGroundPlayer)";
+						onActivation="call{null = [6] spawn GW_Fnc_spawnList;}";
+						sizeA=310.80078;
+						sizeB=251.64702;
+						timeout[]={5,5,5};
+						interuptable=1;
+						activationBy="ANYPLAYER";
+						isServerOnly=1;
+					};
+					id=3518;
+					type="EmptyDetector";
+					atlOffset=7.5328369;
+				};
+			};
+			id=3519;
+			atlOffset=7.5328369;
+		};
+		class Item6
+		{
+			dataType="Layer";
+			name="OKS Eden - Spawn Helpers";
+			class Entities
+			{
+				items=1;
+				class Item0
+				{
+					dataType="Layer";
+					name="Convoy Spawn";
+					class Entities
+					{
+						items=3;
+						class Item0
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={3512.02,31.119253,4175.2539};
+								angles[]={6.2332273,1.2887795,0.027993103};
+							};
+							name="ConvoySpawn_1";
+							id=3522;
+							type="Logic";
+						};
+						class Item1
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={4273.7861,27.623466,4822.2197};
+								angles[]={0.019996032,1.577175,0.010000871};
+							};
+							name="ConvoyWP_1";
+							id=3523;
+							type="Logic";
+						};
+						class Item2
+						{
+							dataType="Logic";
+							class PositionInfo
+							{
+								position[]={4810.1719,18.697779,5262.5449};
+								angles[]={0.071875811,5.364964,0.0060001095};
+							};
+							name="ConvoyEnd_1";
+							id=3524;
+							type="Logic";
+						};
+					};
+					id=3521;
+					atlOffset=-4.0399971;
+				};
+			};
+			id=3520;
+			atlOffset=-4.0399971;
+		};
+		class Item7
+		{
+			dataType="Group";
+			side="West";
+			class Entities
+			{
+				items=9;
+				class Item0
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4891.8535,25.300339,5220.9038};
+						angles[]={0,3.3454716,-0};
+					};
+					side="West";
+					flags=3;
+					class Attributes
+					{
+					};
+					id=3535;
+					type="UK3CB_CW_US_B_LATE_AR";
+					atlOffset=4.9796906;
+				};
+				class Item1
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4855.2622,25.308329,5243.3491};
+						angles[]={0,4.4710197,-0};
+					};
+					side="West";
+					flags=5;
+					class Attributes
+					{
+					};
+					id=3539;
+					type="UK3CB_CW_US_B_LATE_AR";
+				};
+				class Item2
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4968.0669,24.526188,5176.4131};
+						angles[]={0,3.803818,-0};
+					};
+					side="West";
+					flags=1;
+					class Attributes
+					{
+					};
+					id=3541;
+					type="UK3CB_CW_US_B_LATE_MG";
+					atlOffset=4.9796906;
+				};
+				class Item3
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4957.7109,24.738571,5210.3853};
+						angles[]={0,2.2088976,-0};
+					};
+					side="West";
+					flags=1;
+					class Attributes
+					{
+					};
+					id=3545;
+					type="UK3CB_CW_US_B_LATE_MK";
+					atlOffset=4.288475;
+				};
+				class Item4
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4961.9795,24.770475,5216.1914};
+						angles[]={0,2.2088976,-0};
+					};
+					side="West";
+					flags=5;
+					class Attributes
+					{
+					};
+					id=3547;
+					type="UK3CB_CW_US_B_LATE_MK";
+					atlOffset=0.0013542175;
+				};
+				class Item5
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4916.249,23.826862,5228.7778};
+						angles[]={0,3.7656875,0};
+					};
+					side="West";
+					flags=5;
+					class Attributes
+					{
+						name="FriendlySquad";
+					};
+					id=3549;
+					type="UK3CB_CW_US_B_LATE_MK";
+					atlOffset=6.8664551e-05;
+					class CustomAttributes
+					{
+						class Attribute0
+						{
+							property="GW_TeamColor";
+							expression="_this setVariable ['GW_Common_GroupColor', _value, true];";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="main";
+								};
+							};
+						};
+						class Attribute1
+						{
+							property="GW_LoadoutSelector";
+							expression="_this setVariable ['GW_Gear_Loadout', _value, true];";
+							class Value
+							{
+								class data
+								{
+									singleType="STRING";
+									value="";
+								};
+							};
+						};
+						nAttributes=2;
+					};
+				};
+				class Item6
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4958.1821,28.85943,5211.5835};
+						angles[]={0,2.9625268,-0};
+					};
+					side="West";
+					flags=5;
+					class Attributes
+					{
+						stance="Middle";
+					};
+					id=3551;
+					type="UK3CB_CW_US_B_LATE_MK";
+					atlOffset=0.0259552;
+				};
+				class Item7
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4953.208,28.920223,5212.5942};
+						angles[]={0,3.5786483,-0};
+					};
+					side="West";
+					flags=5;
+					class Attributes
+					{
+						stance="Middle";
+					};
+					id=3553;
+					type="UK3CB_CW_US_B_LATE_MK";
+					atlOffset=0.010055542;
+				};
+				class Item8
+				{
+					dataType="Object";
+					class PositionInfo
+					{
+						position[]={4947.915,28.652346,5215.8628};
+						angles[]={0,3.8829117,-0};
+					};
+					side="West";
+					flags=1;
+					class Attributes
+					{
+						stance="Middle";
+					};
+					id=3554;
+					type="UK3CB_CW_US_B_LATE_AR";
+					atlOffset=8.091053;
+				};
+			};
+			class Attributes
+			{
+			};
+			id=3534;
+			atlOffset=4.9796906;
+		};
+		class Item8
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={4928.8032,21.044195,5291.7578};
+				angles[]={0,0.39813513,-0};
+			};
+			side="Empty";
+			flags=5;
+			class Attributes
+			{
+			};
+			id=3555;
+			type="Land_Wreck_BMP2_F";
+		};
+		class Item9
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={4930.6846,20.185762,5295.9043};
+			};
+			side="Empty";
+			flags=5;
+			class Attributes
+			{
+			};
+			id=3556;
+			type="Crater";
+			atlOffset=-0.0010585785;
+		};
+		class Item10
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={4881.1206,21.108433,5221.8306};
+				angles[]={0,3.7150586,-0};
+			};
+			side="Empty";
+			flags=5;
+			class Attributes
+			{
+			};
+			id=3557;
+			type="Land_Wreck_BMP2_F";
+		};
+		class Item11
+		{
+			dataType="Object";
+			class PositionInfo
+			{
+				position[]={4878.5449,20.25,5218.0757};
+				angles[]={0,3.3169234,-0};
+			};
+			side="Empty";
+			flags=5;
+			class Attributes
+			{
+			};
+			id=3558;
+			type="Crater";
+			atlOffset=0.011547089;
+		};
+		class Item12
+		{
+			dataType="Logic";
+			class PositionInfo
+			{
+				position[]={4881.5093,21.387197,5222.9478};
+			};
+			init="[getPos this] spawn OKS_fnc_Fire; " \n "";
+			id=3560;
+			type="Logic";
+			atlOffset=1.1282997;
+		};
+		class Item13
+		{
+			dataType="Logic";
+			class PositionInfo
+			{
+				position[]={4928.5659,21.409479,5290.4082};
+			};
+			init="[getPos this] spawn OKS_fnc_Fire; " \n "";
+			id=3561;
+			type="Logic";
+			atlOffset=1.214819;
 		};
 	};
 	class Connections

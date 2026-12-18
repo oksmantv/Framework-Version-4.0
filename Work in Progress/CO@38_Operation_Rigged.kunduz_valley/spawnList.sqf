@@ -114,6 +114,9 @@ switch (_case) do {
 	};
 
 	case 6: {
+
+		["BATTALION HQ","side","1st Platoon this is Rhino HQ. The friendly relief force has left the staging area, secure the outpost and await their arrival for mission completion. Rhino, out."] spawn OKS_fnc_ChatGlobal;
+		[ConvoySpawn_1,ConvoyWP_1,ConvoyEnd_1,west,[6,["UK3CB_KRG_B_M113tank_M2_90","UK3CB_KRG_B_M113tank_M2_90","UK3CB_KRG_B_M113tank_supply","UK3CB_KRG_B_M113tank_supply","UK3CB_KRG_B_MTVR_Repair","UK3CB_KRG_B_M939_Reammo"],50,40,25],[true,9],[],false,false,["defend"],"breakthrough"] spawn OKS_fnc_Convoy_Spawn;
 	};
 
 	default {
