@@ -1,0 +1,55 @@
+﻿[2026-12-18 19:03:37] =====================================================================
+[2026-12-18 19:03:37]  GOL Framework - Obsolete mod cleanup
+[2026-12-18 19:03:37] =====================================================================
+[2026-12-18 19:03:37] Removed mods : LHA, Milsim Structures, RHICC, USAF Mod - Fighters, FPV Drone Crocus Enhanced,
+[2026-12-18 19:03:37]                AI Paths, Chemlight Weight Reduction, Munitions Armoury (AltMun_ / _AltMun), Drongo's APS,
+[2026-12-18 19:03:37]                JSRS 2025, Blastcore VEP
+[2026-12-18 19:03:37] Data set     : ObsoleteClassnames.psd1 (31 replacements, 23 delete classes + 6 prefixes + 1 suffixes, 35 addons + 1 prefixes + 1 suffixes)
+[2026-12-18 19:03:37] Started      : 2026-12-18 19:03:37
+[2026-12-18 19:03:37] 
+[2026-12-18 19:03:37] Target       : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Operation_Ruha_Garden.ruha
+[2026-12-18 19:03:37] Missions     : 1 found
+[2026-12-18 19:03:37]   - CO@38_Operation_Ruha_Garden.ruha
+[2026-12-18 19:03:37] 
+[2026-12-18 19:03:37] Mode         : APPLY (changed files are backed up first)
+[2026-12-18 19:03:37] Log file     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_190132_CO@38_Operation_Ruha_Garden.ruha.log
+[2026-12-18 19:03:37] 
+[2026-12-18 19:03:37] Legend: REPLACE      placed object swapped to its vanilla equivalent
+[2026-12-18 19:03:37]         DELETE       placed object removed (no vanilla equivalent)
+[2026-12-18 19:03:37]         UNLINK       sync / crew link to a deleted object removed
+[2026-12-18 19:03:37]         ADDON        mod dependency removed from (or renamed in) mission.sqm
+[2026-12-18 19:03:37]         TEXT-REPLACE classname replaced inside text (inventory, init, scripts)
+[2026-12-18 19:03:37]         LIST-DELETE  entry removed from a script array (e.g. spawnList.sqf)
+[2026-12-18 19:03:37]         MANUAL       obsolete reference left in place - check it by hand
+[2026-12-18 19:03:37]         SAVED        file written (original kept in Backups)
+[2026-12-18 19:03:37] 
+[2026-12-18 19:03:37] === [1/1] CO@38_Operation_Ruha_Garden.ruha ===
+[2026-12-18 19:03:37]     C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Operation_Ruha_Garden.ruha
+[2026-12-18 19:03:37]   REPLACE      mission.sqm:26668    'Vehicle_1' (id 5888)  ACV_30 -> Peral_ACV_30  | in BLUFOR PLAYER > MHQ / Vehicles / Base > Vehicles | pos [6702, 1159]
+[2026-12-18 19:03:37]   REPLACE      mission.sqm:26847    'Vehicle_2' (id 5889)  ACV_30 -> Peral_ACV_30  | in BLUFOR PLAYER > MHQ / Vehicles / Base > Vehicles | pos [6697, 1159]
+[2026-12-18 19:03:37]   REPLACE      mission.sqm:27026    'Vehicle_3' (id 5890)  ACV_30 -> Peral_ACV_30  | in BLUFOR PLAYER > MHQ / Vehicles / Base > Vehicles | pos [6692, 1159]
+[2026-12-18 19:03:37]   REPLACE      mission.sqm:27205    'Vehicle_4' (id 5891)  ACV_30 -> Peral_ACV_30  | in BLUFOR PLAYER > MHQ / Vehicles / Base > Vehicles | pos [6686, 1159]
+[2026-12-18 19:03:37]   REPLACE      mission.sqm:27384    'Vehicle_8' (id 5892)  ACV -> Peral_ACV  | in BLUFOR PLAYER > MHQ / Vehicles / Base > Vehicles | pos [6707, 1199]
+[2026-12-18 19:03:37]   REPLACE      mission.sqm:27759    'Vehicle_13' (id 5928)  ACV -> Peral_ACV  | in BLUFOR PLAYER > MHQ / Vehicles / Base > Vehicles | pos [6679, 1202]
+[2026-12-18 19:03:37]   ADDON        mission.sqm:81       dependency 'ACV' renamed to 'Peral_ACV' in addons[]
+[2026-12-18 19:03:37]   SAVED        mission.sqm          file updated  | original backed up to Backups\20261218_190337\CO@38_Operation_Ruha_Garden.ruha\mission.sqm
+[2026-12-18 19:03:40]   Result: 6 replaced, 0 deleted, 0 link(s) removed, 1 addon(s) removed/renamed, 0 text edit(s), 0 manual check(s) -> updated
+[2026-12-18 19:03:40] 
+[2026-12-18 19:03:40] === Summary per mission ===
+[2026-12-18 19:03:40] Mission                          Replaced Deleted Links Addons TextEdits Manual Status 
+[2026-12-18 19:03:40] -------                          -------- ------- ----- ------ --------- ------ ------ 
+[2026-12-18 19:03:40] CO@38_Operation_Ruha_Garden.ruha        6       0     0      1         0      0 updated
+[2026-12-18 19:03:40] === Totals ===
+[2026-12-18 19:03:40] Missions scanned       : 1
+[2026-12-18 19:03:40] Objects replaced       : 6
+[2026-12-18 19:03:40] Objects deleted        : 0
+[2026-12-18 19:03:40] Links removed          : 0
+[2026-12-18 19:03:40] Addon deps removed     : 1
+[2026-12-18 19:03:40] Text / script edits    : 0
+[2026-12-18 19:03:40] Files changed          : 1
+[2026-12-18 19:03:40] Manual checks          : 0 line(s)
+[2026-12-18 19:03:40] Backups                : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\ObsoleteMods\Backups\20261218_190337
+[2026-12-18 19:03:40] Log                    : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_190132_CO@38_Operation_Ruha_Garden.ruha.log
+[2026-12-18 19:03:40] CSV (Excel)            : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_190132_CO@38_Operation_Ruha_Garden.ruha.csv
+[2026-12-18 19:03:40] 
+[2026-12-18 19:03:40] Next step: open each updated mission in 3DEN and save once to refresh its addon list.

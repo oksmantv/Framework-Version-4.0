@@ -70,7 +70,7 @@ addons[]=
 	"UK3CB_Factions_LDF_I",
 	"GOL_MISC_ADDON",
 	"UK3CB_BAF_Vehicles_Bulldog",
-	"ACV",
+	"Peral_ACV",
 	"A3_Props_F_Decade_Objectives",
 	"A3_Modules_F_StrategicMap",
 	"A3_Modules_F_Curator_Misc",
@@ -24058,7 +24058,7 @@ class Mission
 										textures="Sand";
 									};
 									id=5820;
-									type="ACV_30";
+									type="Peral_ACV_30";
 									atlOffset=-4.2915344e-05;
 									class CustomAttributes
 									{
@@ -24254,7 +24254,7 @@ class Mission
 										textures="Sand";
 									};
 									id=5821;
-									type="ACV_30";
+									type="Peral_ACV_30";
 									atlOffset=-8.4877014e-05;
 									class CustomAttributes
 									{
@@ -24450,7 +24450,7 @@ class Mission
 										textures="Sand";
 									};
 									id=5824;
-									type="ACV";
+									type="Peral_ACV";
 									atlOffset=-4.7683716e-07;
 									class CustomAttributes
 									{
@@ -24646,7 +24646,7 @@ class Mission
 										textures="Sand";
 									};
 									id=5825;
-									type="ACV";
+									type="Peral_ACV";
 									class CustomAttributes
 									{
 										class Attribute0
@@ -24841,7 +24841,7 @@ class Mission
 										textures="Sand";
 									};
 									id=5826;
-									type="ACV_30";
+									type="Peral_ACV_30";
 									class CustomAttributes
 									{
 										class Attribute0

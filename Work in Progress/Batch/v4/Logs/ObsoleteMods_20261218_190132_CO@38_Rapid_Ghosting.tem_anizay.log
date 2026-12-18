@@ -1,0 +1,44 @@
+﻿[2026-12-18 19:03:51] =====================================================================
+[2026-12-18 19:03:51]  GOL Framework - Obsolete mod cleanup
+[2026-12-18 19:03:51] =====================================================================
+[2026-12-18 19:03:51] Removed mods : LHA, Milsim Structures, RHICC, USAF Mod - Fighters, FPV Drone Crocus Enhanced,
+[2026-12-18 19:03:51]                AI Paths, Chemlight Weight Reduction, Munitions Armoury (AltMun_ / _AltMun), Drongo's APS,
+[2026-12-18 19:03:51]                JSRS 2025, Blastcore VEP
+[2026-12-18 19:03:51] Data set     : ObsoleteClassnames.psd1 (31 replacements, 23 delete classes + 6 prefixes + 1 suffixes, 35 addons + 1 prefixes + 1 suffixes)
+[2026-12-18 19:03:51] Started      : 2026-12-18 19:03:51
+[2026-12-18 19:03:51] 
+[2026-12-18 19:03:51] Target       : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Rapid_Ghosting.tem_anizay
+[2026-12-18 19:03:51] Missions     : 1 found
+[2026-12-18 19:03:51]   - CO@38_Rapid_Ghosting.tem_anizay
+[2026-12-18 19:03:51] 
+[2026-12-18 19:03:51] Mode         : APPLY (changed files are backed up first)
+[2026-12-18 19:03:51] Log file     : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_190132_CO@38_Rapid_Ghosting.tem_anizay.log
+[2026-12-18 19:03:51] 
+[2026-12-18 19:03:51] Legend: REPLACE      placed object swapped to its vanilla equivalent
+[2026-12-18 19:03:51]         DELETE       placed object removed (no vanilla equivalent)
+[2026-12-18 19:03:51]         UNLINK       sync / crew link to a deleted object removed
+[2026-12-18 19:03:51]         ADDON        mod dependency removed from (or renamed in) mission.sqm
+[2026-12-18 19:03:51]         TEXT-REPLACE classname replaced inside text (inventory, init, scripts)
+[2026-12-18 19:03:51]         LIST-DELETE  entry removed from a script array (e.g. spawnList.sqf)
+[2026-12-18 19:03:51]         MANUAL       obsolete reference left in place - check it by hand
+[2026-12-18 19:03:51]         SAVED        file written (original kept in Backups)
+[2026-12-18 19:03:51] 
+[2026-12-18 19:03:51] === [1/1] CO@38_Rapid_Ghosting.tem_anizay ===
+[2026-12-18 19:03:51]     C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\CO@38_Rapid_Ghosting.tem_anizay
+[2026-12-18 19:03:52]   No obsolete content found - nothing to do.
+[2026-12-18 19:03:52] 
+[2026-12-18 19:03:52] === Summary per mission ===
+[2026-12-18 19:03:52] Mission                         Replaced Deleted Links Addons TextEdits Manual Status
+[2026-12-18 19:03:52] -------                         -------- ------- ----- ------ --------- ------ ------
+[2026-12-18 19:03:52] CO@38_Rapid_Ghosting.tem_anizay        0       0     0      0         0      0 clean 
+[2026-12-18 19:03:52] === Totals ===
+[2026-12-18 19:03:52] Missions scanned       : 1
+[2026-12-18 19:03:52] Objects replaced       : 0
+[2026-12-18 19:03:52] Objects deleted        : 0
+[2026-12-18 19:03:52] Links removed          : 0
+[2026-12-18 19:03:52] Addon deps removed     : 0
+[2026-12-18 19:03:52] Text / script edits    : 0
+[2026-12-18 19:03:52] Files changed          : 0
+[2026-12-18 19:03:52] Manual checks          : 0 line(s)
+[2026-12-18 19:03:52] Log                    : C:\Users\aleok\OneDrive\Dokument\Arma 3\Users\Oksman\missions\Framework-Version-4.0\Work in Progress\Batch\v4\Logs\ObsoleteMods_20261218_190132_CO@38_Rapid_Ghosting.tem_anizay.log
+[2026-12-18 19:03:52] 

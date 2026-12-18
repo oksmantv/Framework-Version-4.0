@@ -71,7 +71,7 @@ addons[]=
 	"rhsusf_c_melb",
 	"Vsqz_melber",
 	"A3_Soft_F_Beta_MRAP_03",
-	"ACV",
+	"Peral_ACV",
 	"A3_Props_F_Decade_Objectives",
 	"rhsusf_c_statics",
 	"rhsusf_c_troops",
@@ -23279,7 +23279,7 @@ class Mission
 										textures="Sand";
 									};
 									id=4162;
-									type="ACV";
+									type="Peral_ACV";
 									class CustomAttributes
 									{
 										class Attribute0
@@ -23474,7 +23474,7 @@ class Mission
 										textures="Sand";
 									};
 									id=4163;
-									type="ACV";
+									type="Peral_ACV";
 									class CustomAttributes
 									{
 										class Attribute0
@@ -23669,7 +23669,7 @@ class Mission
 										textures="Sand";
 									};
 									id=4164;
-									type="ACV";
+									type="Peral_ACV";
 									atlOffset=1.9073486e-06;
 									class CustomAttributes
 									{

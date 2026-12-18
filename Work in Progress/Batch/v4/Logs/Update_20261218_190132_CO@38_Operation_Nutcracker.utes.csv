@@ -1,0 +1,8 @@
+﻿"Time","Mission","Step","Action","Subject","Details"
+"2026-12-18 19:03:29","CO@38_Operation_Nutcracker.utes","Refresh core template files","KEEP","CustomGear\","7 existing file(s) kept - user files"
+"2026-12-18 19:03:29","CO@38_Operation_Nutcracker.utes","Refresh core template files","REPLACE","Gear\","8 file(s) from template"
+"2026-12-18 19:03:29","CO@38_Operation_Nutcracker.utes","Refresh core template files","KEEP","Description.ext","user file - not touched"
+"2026-12-18 19:03:29","CO@38_Operation_Nutcracker.utes","Refresh core template files","KEEP","mission.sqm","mission file - not touched"
+"2026-12-18 19:03:29","CO@38_Operation_Nutcracker.utes","Refresh core template files","KEEP","spawnList.sqf","mission file - not touched"
+"2026-12-18 19:03:29","CO@38_Operation_Nutcracker.utes","Refresh core template files","KEEP","version.hpp","already matches template"
+"2026-12-18 19:03:29","CO@38_Operation_Nutcracker.utes","Check init.sqf (keep mission code / replace old framework init)","KEEP","init.sqf","already matches template"
