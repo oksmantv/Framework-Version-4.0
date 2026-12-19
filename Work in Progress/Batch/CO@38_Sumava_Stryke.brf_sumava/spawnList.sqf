@@ -60,10 +60,46 @@ switch (_case) do {
 		[[],[["UK3CB_CSAT_M_O_BMD1PK",[4355.55,11259.4,0],199,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["CSAT_M",1]],[7,["antena2_hide",0,"crate_l1_unhide",1,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_r1_unhide",1,"crate_r2_unhide",1,"crate_r3_unhide",0,"wood_1_unhide",1,"wood_2_unhide",0]]]]],[]] call GW_Common_fnc_spawnGroup;
 		[[],[["UK3CB_CSAT_M_O_BMD1PK",[4281.42,11274.4,0.267868],199,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["CSAT_M",1]],[7,["antena2_hide",0,"crate_l1_unhide",1,"crate_l2_unhide",0,"crate_l3_unhide",1,"crate_r1_unhide",1,"crate_r2_unhide",1,"crate_r3_unhide",1,"wood_1_unhide",1,"wood_2_unhide",1]]]]],[]] call GW_Common_fnc_spawnGroup;
 		[[],[["UK3CB_CSAT_M_O_BMD1PK",[4344.54,11312.9,0.0148468],211,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["CSAT_M",1]],[7,["antena2_hide",0,"crate_l1_unhide",1,"crate_l2_unhide",0,"crate_l3_unhide",1,"crate_r1_unhide",0,"crate_r2_unhide",0,"crate_r3_unhide",1,"wood_1_unhide",1,"wood_2_unhide",0]]]]],[]] call GW_Common_fnc_spawnGroup;
+		[[],[["UK3CB_CSAT_W_O_T80",[4434.02,11230.8,0],199,[["driver",-1,[]],["gunner",-1,[0]],["commander",-1,[0,0]]],[[7,["kshield_unhide",1,"kdeck_unhide",1,"sideskirt_unhide",0,"fbskirt_unhide",1,"ftskirt_unhide",1,"log_unhide",1,"snorkel_unhide",0]],[351,false]]],["UK3CB_CSAT_W_O_T80",[4404.21,11242.9,0],199,[["driver",-1,[]],["gunner",-1,[0]],["commander",-1,[0,0]]],[[7,["kshield_unhide",1,"kdeck_unhide",1,"sideskirt_unhide",0,"fbskirt_unhide",1,"ftskirt_unhide",1,"log_unhide",1,"snorkel_unhide",0]],[351,false]]]],[],east] call GW_Common_fnc_spawnGroup;
+		[[],[["UK3CB_CSAT_W_O_T55",[4038.75,10589.1,-0.0315208],200,[["driver",-1,[]],["gunner",-1,[0]],["commander",-1,[0,0]]],[[6,["CSAT_W",1]],[7,["Barrels_Hide",0]],[351,false]]],["UK3CB_CSAT_W_O_T55",[4006.04,10594.2,0.316849],200,[["driver",-1,[]],["gunner",-1,[0]],["commander",-1,[0,0]]],[[6,["CSAT_W",1]],[7,["Barrels_Hide",0]],[351,false]]],["UK3CB_CSAT_W_O_T55",[4649.26,11078.7,0],221,[["driver",-1,[]],["gunner",-1,[0]],["commander",-1,[0,0]]],[[6,["CSAT_W",1]],[7,["Barrels_Hide",0]],[351,false]]],["UK3CB_CSAT_W_O_T55",[4629.67,11095.5,0.298355],237,[["driver",-1,[]],["gunner",-1,[0]],["commander",-1,[0,0]]],[[6,["CSAT_W",1]],[7,["Barrels_Hide",0]],[351,false]]]],[],east] call GW_Common_fnc_spawnGroup;
 
 		// Blocking Position
 		[[[[2353.82,10840.5,0],91,"Up",[]],[[2353.92,10838.5,0],101,"Up",[]],[[2336.62,10823.6,-2.38419e-007],103,"Up",[]],[[2336.85,10826.5,0],107,"Up",[]],[[2328.72,10840.2,0],107,"Up",[]],[[2337.77,10839.3,0],132,"Up",[]]],[["UK3CB_CSAT_W_O_GAZ_Vodnik_KVPT",[2338.96,10829.8,0],97,[["driver",-1,[]],["gunner",-1,[2]]],[[6,["CSAT_W",1]]]]],[]] call GW_Common_fnc_spawnGroup;
 	
+		// AA MGs.
+		[[],[
+			["UK3CB_TKA_O_KORD_high",[5089.63,9586.91,-7.05719e-05],184,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[5095.75,9536.46,-0.0468235],147,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[5165.33,9650.9,-0.000829697],90,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[5146.2,9723.02,0],334,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[5250.51,9617.21,-0.0058651],90,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[5185.6,12021.3,-0.0115242],145,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[5093.17,11980,-0.00583839],159,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[4991.26,11929.9,-0.0108776],176,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[4831.6,11861.2,-0.0113144],164,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[4640.31,11796.4,-0.0092392],160,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[4522.48,11706.8,-0.0110016],114,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[4493.92,11664,-0.0125885],190,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[3174.05,10658.8,-0.00547433],142,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[3229.22,10923.1,-0.00555158],211,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[3197.25,10905.1,-0.00512087],209,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[3721.27,11496.2,-0.0116386],147,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[3682.57,11519.7,-0.0244064],258,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[3750.4,11479.3,-0.0115891],233,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[4135.64,12050.8,-0.00555134],171,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[3816.69,12144.7,-0.00555229],171,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[2808.28,11861.7,-0.00742722],118,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[2858.68,11892.1,0.00579453],110,[["gunner",-1,[0]]],[[351,false]]],
+			["UK3CB_TKA_O_KORD_high",[2825.66,11789.1,-0.00559425],147,[["gunner",-1,[0]]],[[351,false]]]
+		],[],east] call GW_Common_fnc_spawnGroup;
+
+		/// AAA.
+		[[],[
+			["UK3CB_CSAT_W_O_Ural_Zu23",[4550.31,11309.8,0],127,[["driver",-1,[]],["gunner",-1,[0]],["turret",2,[1]]],[[6,["CSAT_W",1]],[7,["light_hide",0,"spare_hide",0,"bench_hide",0,"people_tag_hide",0,"rear_numplate_hide",1]],[351,false]]],
+			["UK3CB_CSAT_W_O_Ural_Zu23",[3816.48,10594.5,0],127,[["driver",-1,[]],["gunner",-1,[0]],["turret",2,[1]]],[[6,["CSAT_W",1]],[7,["light_hide",0,"spare_hide",0,"bench_hide",0,"people_tag_hide",0,"rear_numplate_hide",1]],[351,false]]],
+			["UK3CB_CSAT_W_O_Ural_Zu23",[3780.69,12133.4,3.8147e-06],127,[["driver",-1,[]],["gunner",-1,[0]],["turret",2,[1]]],[[6,["CSAT_W",1]],[7,["light_hide",0,"spare_hide",0,"bench_hide",0,"people_tag_hide",0,"rear_numplate_hide",1]],[351,false]]]
+		],[],east] call GW_Common_fnc_spawnGroup;
+
 		// Patrols.
 		[[[[3993.6,9509.67,0],0,[]],[[3983.6,9509.67,0],0,[]],[[3998.6,9504.67,0],0,[]]],[],[[[3846.8,9640.38,0],[[0,"Move"],[1,"SAFE"]]],[[4051.89,9826.35,0],[[0,"Move"]]],[[4299.85,9870.96,0],[[0,"Move"]]],[[3976.58,9521.61,0],[[0,"Cycle"]]]]] call GW_Common_fnc_spawnGroup;
 		[[[[3834.39,10128.8,0],0,[]],[[3824.39,10128.8,0],0,[]],[[3839.39,10123.8,0],0,[]]],[],[[[3703.58,10204.3,0],[[0,"Move"],[1,"SAFE"]]],[[3644.6,10236.5,0],[[0,"Move"]]],[[3688.24,10338.6,0],[[0,"Move"]]],[[3817.37,10140.7,0],[[0,"Cycle"]]]]] call GW_Common_fnc_spawnGroup;
@@ -73,7 +109,9 @@ switch (_case) do {
 		[[[[3153.02,10644,0],0,[]],[[3143.02,10644,0],0,[]],[[3158.02,10639,0],0,[]]],[],[[[3199.76,10748.7,0],[[0,"Move"],[1,"SAFE"]]],[[2779.41,10823.2,-3.62396e-005],[[0,"Move"]]],[[3079.4,10744.5,0],[[0,"Move"]]],[[3136,10656,0],[[0,"Cycle"]]]]] call GW_Common_fnc_spawnGroup;
 		[[[[2964.61,10486.6,9.53674e-007],0,[]],[[2954.61,10486.6,4.76837e-007],0,[]],[[2969.61,10481.6,9.53674e-007],0,[]]],[],[[[3152.17,10592.6,0],[[0,"Move"],[1,"SAFE"]]],[[3046.31,10615.6,0],[[0,"Move"]]],[[2797.62,10695.6,0],[[0,"Move"]]],[[2947.59,10498.5,4.76837e-007],[[0,"Cycle"]]]]] call GW_Common_fnc_spawnGroup;
 		[[[[2321.16,10794.2,0],87,[]],[[2320.57,10804.2,0],87,[]],[[2316.47,10788.9,0],87,[]]],[],[[[2349.46,10771.9,0],[[0,"Move"],[1,"SAFE"]]],[[2751.34,10762.6,1.19209e-007],[[0,"Move"]]],[[2435.93,10849.7,0],[[0,"Move"]]],[[2332.08,10811.9,0],[[0,"Cycle"]]]]] call GW_Common_fnc_spawnGroup;
-
+		[[[[5235.53,9641.47,0],0,"Up",[[301,0]],"r"],[[5238.53,9638.47,0],0,"Up",[[301,0]],"ftl"],[[5240.53,9638.47,0],0,"Up",[[301,1]],"sm"],[[5242.53,9638.47,0],0,"Up",[[301,0]],"lr"],[[5244.53,9638.47,0],0,"Up",[[301,0]],"mmg"],[[5246.53,9638.47,0],0,"Up",[[301,0]],"ab"],[[5248.53,9638.47,0],0,"Up",[[301,0],[302,1]],"engineer"],[[5250.53,9638.47,0],0,"Up",[[301,0]],"r"]],[],[[[5063.44,9621.38,1.91715],[[0,"Move"],[1,"SAFE"],[2,"RED"]]],[[5143.37,9761.73,0],[[0,"Move"]]],[[5255.85,9641.54,0],[[0,"Cycle"],[1,"SAFE"]]]],east] call GW_Common_fnc_spawnGroup;
+		[[[[5187.48,9443.51,0],24,"Up",[[301,0]],"r"],[[5188.98,9439.54,0],24,"Up",[[301,0]],"ftl"],[[5190.81,9438.72,0],24,"Up",[[301,1]],"sm"],[[5192.63,9437.9,0],24,"Up",[[301,0]],"lr"],[[5194.45,9437.08,0],24,"Up",[[301,0]],"mmg"],[[5196.28,9436.26,0],24,"Up",[[301,0]],"ab"],[[5198.1,9435.44,0],24,"Up",[[301,0],[302,1]],"engineer"],[[5199.93,9434.62,0],24,"Up",[[301,0]],"r"]],[],[[[5114.35,9494.55,0],[[0,"Move"],[1,"SAFE"],[2,"RED"]]],[[5143.87,9598.4,0],[[0,"Move"]]],[[5206.03,9435.24,0],[[0,"Cycle"],[1,"SAFE"]]]],east] call GW_Common_fnc_spawnGroup;
+		[[[[5103.83,9366.42,0],0,"Up",[[301,0]],"r"],[[5106.83,9363.42,0],0,"Up",[[301,0]],"ftl"],[[5108.83,9363.42,0],0,"Up",[[301,1]],"sm"],[[5110.83,9363.42,0],0,"Up",[[301,0]],"lr"],[[5112.83,9363.42,0],0,"Up",[[301,0]],"mmg"],[[5114.83,9363.42,0],0,"Up",[[301,0]],"ab"],[[5116.83,9363.42,0],0,"Up",[[301,0],[302,1]],"engineer"],[[5118.83,9363.42,0],0,"Up",[[301,0]],"r"]],[],[[[4950.91,9398.52,0],[[0,"Move"],[1,"SAFE"],[2,"RED"]]],[[5041.91,9519.92,0],[[0,"Move"]]],[[5124.15,9366.49,0],[[0,"Cycle"],[1,"SAFE"]]]],east] call GW_Common_fnc_spawnGroup;
 	};
 
 	case 2: {
@@ -123,136 +161,39 @@ switch (_case) do {
 	};
 
 	case 4: {
+
+		// Counter-Attack first OPs.
+		[ConvoySpawn_1,ConvoyWP_1,ConvoyEnd_1,east,[4,
+		[
+			"UK3CB_CSAT_W_O_BTR80", 
+			"UK3CB_CSAT_W_O_Marid_Unarmed", 
+			"UK3CB_CSAT_W_O_Marid_Unarmed", 
+			"UK3CB_CSAT_W_O_MTLB_KPVT"
+		],
+		35,50,30],[true,6],[],false,false,["defend"],"convoystop"] spawn OKS_fnc_Convoy_Spawn;
+
 	};
 
 	case 5: {
+		// West City Defence
+		[[[[2215.27,10737.3,2.38419e-07],206,"Up",[[301,0]],"ftl"],[[2211.64,10741.2,0],206,"Up",[[301,0]],"g"],[[2200.1,10744.6,0],206,"Up",[[301,0]],"ar"],[[2226.26,10733.3,0],206,"Up",[[301,0]],"r"],[[2188.28,10749.8,0],206,"Up",[[301,0]],"mat"],[[2236.04,10729.4,0],206,"Up",[[301,0]],"r"],[[2175.55,10754.5,0],206,"Up",[[301,0]],"r"],[[2263.95,10717.5,0],206,"Up",[[301,1]],"sm"],[[2165.33,10759.7,0],206,"Up",[[301,0]],"mmg"],[[2249.17,10723.5,0],206,"Up",[[301,0]],"r"]],[],[],east] call GW_Common_fnc_spawnGroup;
+		[[[[2367.48,10747.4,0],182,"Up",[[301,0]],"ftl"],[[2362.58,10749.5,0],182,"Up",[[301,0]],"g"],[[2350.65,10747.9,0],182,"Up",[[301,0]],"ar"],[[2379.18,10748.2,0],182,"Up",[[301,0]],"r"],[[2337.77,10747.8,0],182,"Up",[[301,0]],"mat"],[[2389.68,10748.6,0],182,"Up",[[301,0]],"r"],[[2324.22,10746.9,0],182,"Up",[[301,0]],"r"],[[2420.01,10749.1,0],182,"Up",[[301,1]],"sm"],[[2312.78,10747.5,0],182,"Up",[[301,0]],"mmg"],[[2404.08,10748.5,0],182,"Up",[[301,0]],"r"]],[],[],east] call GW_Common_fnc_spawnGroup;
 	};
 
 	case 6: {
+
+		// Counter-Attack AA.
+		[ConvoySpawn_2,ConvoyWP_2,ConvoyEnd_2,east,[4,
+		[
+			"UK3CB_CSAT_W_O_BTR80", 
+			"UK3CB_CSAT_W_O_Marid_Unarmed", 
+			"UK3CB_CSAT_W_O_Marid_Unarmed", 
+			"UK3CB_CSAT_W_O_MTLB_KPVT"
+		],
+		35,50,30],[true,6],[],false,false,["defend"],"convoystop"] spawn OKS_fnc_Convoy_Spawn;
 	};
 
 	default {
 		ERROR(FORMAT_1("Case missing: %1", _case));
 	};
 };
-
-/*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
-
-		/*
-		   Dynamic Script Params
-		   0 - Trigger Name (Object)
-		   1 - Disabled - Keep False
-		   2 - Number of Infantry - [Static Integer,Patrol Integer,CreateSectorObjective?,LocalPatrols?] (Array) -
-		   3 - Wheeled Patrols (Integer/Number)
-		   4 - APC Patrols (Integer/Number)
-		   5 - Tank Patrols (Integer/Number)
-		   6 - Roadblocks [RoadBlocksCount,OnlyOnTarmac,LocalPatrols?,NumberChanceForVehicle(0-1)] (Array)
-		   7 - Mortar Pits [MortarCount,LocalPatrols?] (Array)
-		   8 - Random Objectives [ObjectiveCount,LocalPatrols?] (Array)
-		   9 - Hunt Array Bases [Infantry,Wheeled,APC,Tank,Helicopter]
-		   10 - Dynamic Civilians on? (Boolean)
-
-			Local Patrols - This means that the strongpoints / roadblocks / mortar pits / objectives have their own local patrols near their position.
-			If you use it on Parameter 2, 30% of the static contacts will be turned into patrols.
-
-		   Note:
-		   The Dynamic Scripts does work on its own however is very limited in selecting positions for strongpoints.
-		   You as an editor can assist the dynamic script by placing down locations for pinpointing different positions.
-		   In Eden-Editor "Location"s can be found in Systems (F5) and Game Logics > Locations.
-
-		   Area, Base, City, Evac Point, Resupply Point & Town -> Spawns Strongpoints & Sector Tasks (Selects Random Buildings in Area. Generally more contacts per building)
-		   Outpost -> Spawns Compounds & Sector Tasks (Selects all buildings in range of compoundSize (Settings) and spawns even-spread over all buildings)
-		   FOB -> Spawns Roadblocks, use the direction of the logic to define the direction of the roadblock.
-		   Respawn Point -> If you use HuntBases these locations will be picked, use the direction of the logic to choose the spawn direction 15-25m away from logic.
-		   Camp -> Static Objective positions, once again direction of logic defines direction of Objective compositions.
-		   Village -> Defines village area for the Dynamic Civilian presence, radius is found in Settings.sqf
-
-		   All Locations are not required, the script will find its own locations, however for the best experience and best result, help the dynamic script by placing these logics.
-
-		   Example:
-		   [Trigger_1,false,[0,0,false,false],east,0,0,0,[0,true,false,0],[0,false],[0,false],[0,0,0,0,0],false] spawn OKS_fnc_CreateZone;
-		*/
-
-		/* Example of Dynamic Scripts */
-		/*
-		if(isServer) then {
-			waitUntil{sleep 5; !(isNil "OKS_fnc_CreateZone")};
-
-			//// START OF ZONE /////
-			[	Trigger_1,  // Name of Trigger used as Spawn Area
-				false, 		// DO NOT EDIT
-				[
-					8,      // Number of Static Infantry - Preferred Game Logic Location 'Outpost'"
-					25,		// Number of Patrolling Infantry
-					false,  // Create Sector Objective on Garrison?
-					false   // Should have dedicated patrols near static positions
-				],
-				east, // Side of Enemy
-				0,    // Number of Wheeled on Patrol
-				0,    // Number of APCs on Patrol
-				0,    // Number of Tanks on Patrol
-				[
-					0,     // Number of Roadblocks - Preferred Game Logic Location 'FOB'"
-					true,  // Should be on tarmac.
-					false, // Should have dedicated patrol.
-					0  	   // Chance for Static Vehicle (1 = 100%, 0.5 = 50%)
-				],
-				[
-					0,     // Number of Mortars
-					false  // Should have dedicated patrols around it
-				],[
-					0,    // Number of Random Objectives - Preferred Game Logic Location 'Camp'"
-					false // Should have dedicated patrols around it
-				],
-				[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
-				,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-			] spawn OKS_fnc_CreateZone;
-			//// END OF ZONE ////
-
-		};
-/*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
-
-		/*
-		   	HuntBase Params
-
-		   	0 - Base Object (Object)
-		   	1 - Spawn Object (Object)
-		   	2 - Hunt Trigger (Trigger)
-		   	3 - Wave Count (Integer/Number)
-		   	4 - Respawn Delay in Seconds (Integer/Number)
-		   	5 - Enemy Side (Side)
-		   	6 - Unit Selection - (Integer/String/Array with Strings)
-		   	7 - Refresh Rate in Seconds (Integer/Number)
-
-			[Base_1, Spawn_1, NEKY_Hunt_Trigger_1, 5,30,independent,6,30] spawn OKS_fnc_Huntbase;
-			[Base_2, Spawn_2, NEKY_Hunt_Trigger_1, 5,30,independent,"CUP_I_LR_MG_AAF",30] spawn OKS_fnc_Huntbase;
-			[Base_2, Spawn_2, NEKY_Hunt_Trigger_1, 5,30,independent,["CUP_I_LR_MG_AAF","CUP_I_LR_MG_AAF"],30] spawn OKS_fnc_Huntbase;
-		*/
-		/* Example of Hunt Bases */
-		/*
-		if(isServer && GOL_NEKY_HUNT isEqualTo 1) then {
-			waitUntil{sleep 5; !(isNil "OKS_fnc_Huntbase")};
-			[Base_1, Spawn_1, NEKY_Hunt_Trigger_1, 5,600+(random 300),east,6,120+(120)] spawn OKS_fnc_Huntbase;
-		};
-
-/*-----------------------------------------------------------------------------------------------------------------------------------------------------------------------*/
-
-		/*
-		   AirBase Params
-
-		   0 - Base Object (Object)
-		   1 - Spawn Object (Object)
-		   2 - Hunt Trigger (Trigger)
-		   3 - Enemy Side (Side)
-		   4 - Classname of Helicopter (String)
-		   5 - Type of Insert (Unload ONLY) (String)
-		   6 - Cargo Split - [How many teams,Procent of Cargo] (Array)
-
-		   [Base_3,Spawn_3, NEKY_Hunt_Trigger_1,independent,"I_Heli_Transport_02_F","Random",[2,1]] spawn OKS_fnc_Airbase;
-		*/
-		/* Example of Air Bases */
-		/*
-		if(isServer && GOL_NEKY_AIRDROP isEqualTo 1) then {
-			waitUntil{sleep 5; !(isNil "OKS_fnc_Airbase")};
-			[Base_3,Spawn_3, NEKY_Hunt_Trigger_1,independent,"I_Heli_Transport_02_F","Random",[2,1]] spawn OKS_fnc_Airbase;
-		};

@@ -22,23 +22,31 @@ params [
 ];
 
 private _Vehicles = [
-	"rhs_btr80_msv", 
-	"rhs_tigr_msv", 
-	"rhs_tigr_m_msv", 
-	"rhs_uaz_open_MSV_01", 
-	"RHS_UAZ_MSV_01", 
-	"rhs_gaz66_msv", 
-	"rhs_kamaz5350_msv", 
-	"RHS_Ural_MSV_01", 
-	"UK3CB_CW_SOV_O_LATE_BRDM2", 
-	"UK3CB_CW_SOV_O_LATE_UAZ_MG", 
-	"UK3CB_CW_SOV_O_LATE_MAZ_543_Transport_Closed"
+	[
+		"rhs_btr80_msv", 
+		"rhs_tigr_msv"
+	], 
+	[
+		"rhs_tigr_m_msv", 
+		"rhs_uaz_open_MSV_01", 
+		"RHS_UAZ_MSV_01"
+	], 
+	[
+		"UK3CB_CW_SOV_O_LATE_UAZ_MG", 
+		"rhs_kamaz5350_msv", 
+		"RHS_Ural_MSV_01"
+	], 
+	[
+		"UK3CB_CW_SOV_O_LATE_BRDM2", 
+		"rhs_gaz66_msv", 
+		"UK3CB_CW_SOV_O_LATE_MAZ_543_Transport_Closed"
+	]
 ];
 
 switch (_case) do {
 
 	case 1: {
-		[Group HVT_1,getPos HVT_1,west,false,nil] remoteExec ["OKS_fnc_Evacuate_HVT",0]; sleep 5;
+		[Group HVT_1,getPos HVT_1,west,false,nil] spawn OKS_fnc_Evacuate_HVT; sleep 5;
 
 		// Hostage Room
 		[[[[2431.09,2103.12,4.42505],345,"Up",[]],[[2435.29,2101.9,4.42505],277,"Up",[]],[[2432.24,2100.83,4.42505],153,"Middle",[]],[[2428.22,2100.65,4.42505],116,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
@@ -47,11 +55,11 @@ switch (_case) do {
 		[[
 			[[2443.94,2095.56,4.42505],224,"Up",[]],
 			//[[2434.44,2077.87,8.625],184,"Up",[]],
-			[[2441.5,2079.81,3.42505],200,"Up",[]],
+			//[[2441.5,2079.81,3.42505],200,"Up",[]],
 			[[2444.42,2078.65,3.42499],174,"Up",[]],
 			//[[2449.33,2086.02,0.225037],317,"Up",[]],
 			[[2453.29,2092.35,0.225037],304,"Middle",[]],
-			[[2437.75,2084.57,0.225037],283,"Up",[]],
+			//[[2437.75,2084.57,0.225037],283,"Up",[]],
 			//[[2446.57,2084.23,0.225037],283,"Up",[]],
 			[[2443.67,2077.83,0.225037],327,"Up",[]]
 		],[["UK3CB_O_Static_PKM_Low",[2430.59,2079.77,8.625],213,[["gunner",-1,[0]]],[]]],[]] call GW_Common_fnc_spawnGroup;
@@ -61,7 +69,7 @@ switch (_case) do {
 			//[[2437.31,2100.26,4.42505],120,"Middle",[]],
 			//[[2428.23,2105.77,4.42505],224,"Up",[]],
 			[[2425.17,2109.57,4.42505],224,"Up",[]],
-			[[2416.72,2089.02,8.625],178,"Up",[]],
+			//[[2416.72,2089.02,8.625],178,"Up",[]],
 			//[[2426.9,2082.79,8.625],232,"Up",[]],
 			[[2423.84,2084.77,3.42505],211,"Up",[]],
 			[[2420.24,2087.28,3.42505],211,"Up",[]],
@@ -74,7 +82,7 @@ switch (_case) do {
 			[[2404.9,2102.86,3.42505],222,"Up",[]],
 			//[[2406.54,2101.44,3.42505],210,"Up",[]],
 			[[2411.02,2092.25,8.625],222,"Up",[]],
-			[[2409.71,2094.52,8.625],250,"Up",[]],
+			//[[2409.71,2094.52,8.625],250,"Up",[]],
 			//[[2407.12,2104.25,0.225037],195,"Up",[]],
 			[[2411.05,2111.69,0.225037],169,"Up",[]],
 			//[[2414.62,2109.58,0.225037],215,"Up",[]],
@@ -159,29 +167,23 @@ switch (_case) do {
 		/// HMG AA.
 		[[],[
 			["UK3CB_CHD_O_UAZ_MG",[1678.49,2717.86,0],187,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]],
-			//["UK3CB_CHD_O_UAZ_MG",[1484.77,2737.27,0],204,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]],
+			["UK3CB_CHD_O_UAZ_MG",[1484.77,2737.27,0],204,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]],
 			["UK3CB_CHD_O_UAZ_MG",[4084.91,2123.6,0],294,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]],
-			//["UK3CB_CHD_O_UAZ_MG",[4139.13,2158.63,0],232,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]],
+			["UK3CB_CHD_O_UAZ_MG",[4139.13,2158.63,0],232,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]],
 			["UK3CB_CHD_O_UAZ_MG",[2527.41,3385.72,6.10352e-05],196,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]],
-			//["UK3CB_CHD_O_UAZ_MG",[4348.41,3924.13,0],185,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]],
+			["UK3CB_CHD_O_UAZ_MG",[4348.41,3924.13,0],185,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]],
 			["UK3CB_CHD_O_UAZ_MG",[4521.46,3420.75,0],312,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]],
-			//["UK3CB_CHD_O_UAZ_MG",[3120.33,5071.78,6.10352e-05],103,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]],
-			//["UK3CB_CHD_O_UAZ_MG",[3949.41,3376.95,0],291,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]],
+			["UK3CB_CHD_O_UAZ_MG",[3120.33,5071.78,6.10352e-05],103,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]],
+			["UK3CB_CHD_O_UAZ_MG",[3949.41,3376.95,0],291,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]],
 			["UK3CB_CHD_O_UAZ_MG",[3392.53,2970.28,0],299,[["gunner",-1,[0]]],[[6,["CHDKZ",1]],[7,["light_hide",1,"spare_hide",0]]]]
 		],[]] call GW_Common_fnc_spawnGroup;
-
-		[radio_1,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_fnc_CreateObjectives; sleep 3;
-		[radio_2,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_fnc_CreateObjectives; sleep 2;
-		[radio_3,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_fnc_CreateObjectives; sleep 3;
-		[radio_4,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_fnc_CreateObjectives; sleep 2;
-		[radio_5,"radiotower",300,EAST,false,false,false,"task_radio"] spawn OKS_fnc_CreateObjectives;
 
 	};
 
 
 	case 2: {
 
-		["hq","side","1-1 Be advised, new intel suggests charges are planted at our FARP. Defuse the explosives before they cripple our air-assets on the ground. Godspeed, HQ out."] remoteExec ["OKS_fnc_Chat",0];
+		["BATTALION HQ","side","1-1 Be advised, new intel suggests charges are planted at our FARP. Defuse the explosives before they cripple our air-assets on the ground. Godspeed, HQ out."] remoteExec ["OKS_fnc_Chat",0];
 
 		// Charges Set.
 		private _i = 1;
@@ -208,10 +210,9 @@ switch (_case) do {
 		// ],[]] call GW_Common_fnc_spawnGroup;
 
 		// Hunt Bases
-		[Spawn_1, Spawn_1, NEKY_Hunt_Trigger_1, 3,45,east,_Vehicles,30] spawn OKS_fnc_Huntbase;
-		[Spawn_2, Spawn_2, NEKY_Hunt_Trigger_1, 3,45,east,_Vehicles,30] spawn OKS_fnc_Huntbase;
-		[Spawn_3, Spawn_3, NEKY_Hunt_Trigger_1, 3,45,east,_Vehicles,30] spawn OKS_fnc_Huntbase;
-
+		[Spawn_1, Spawn_1, NEKY_Hunt_Trigger_1, 2,300,east,_Vehicles,30] spawn OKS_fnc_Huntbase;
+		[Spawn_2, Spawn_2, NEKY_Hunt_Trigger_1, 2,300,east,_Vehicles,30] spawn OKS_fnc_Huntbase;
+		[Spawn_3, Spawn_3, NEKY_Hunt_Trigger_1, 2,300,east,_Vehicles,30] spawn OKS_fnc_Huntbase;
 	};
 
 	case 5: {
@@ -220,7 +221,7 @@ switch (_case) do {
 		[[
 			[[2979.74,2517.98,0.559814],0,"Up",[]],
 			//[[2985.04,2516.59,0.559814],296,"Up",[]],
-			[[2985.06,2521.81,0.559814],207,"Up",[]],
+			//[[2985.06,2521.81,0.559814],207,"Up",[]],
 			//[[2980.97,2517.84,3.81598],354,"Up",[]],
 			[[2984.01,2526.82,2.11432],227,"Middle",[]],
 			//[[2983.1,2509.55,3.81537],178,"Up",[]],
@@ -232,7 +233,7 @@ switch (_case) do {
 		],[],[]] call GW_Common_fnc_spawnGroup;
 		[[
 			[[2938.84,2620.7,1.03766],235,"Up",[]],
-			[[2946.21,2620.96,1.03766],191,"Up",[]],
+			//[[2946.21,2620.96,1.03766],191,"Up",[]],
 			//[[2942.44,2620.26,1.03766],192,"Up",[]],
 			[[2939.62,2606.22,1.03766],235,"Up",[]],
 			//[[2944.06,2604.92,1.03766],166,"Up",[]],
@@ -251,10 +252,10 @@ switch (_case) do {
 			//[[3027.13,2657.77,1.0304],286,"Up",[]],
 			[[3013.49,2661.91,1.0304],328,"Up",[]],
 			//[[3011.68,2656.09,1.0304],260,"Up",[]],
-			[[3014.54,2654.89,1.0304],78,"Up",[]],
+			//[[3014.54,2654.89,1.0304],78,"Up",[]],
 			[[3020.58,2653.12,1.0304],183,"Middle",[]],
 			//[[3019.82,2656.66,1.0304],190,"Up",[]],
-			[[3019.95,2660.2,1.0304],338,"Middle",[]],
+			//[[3019.95,2660.2,1.0304],338,"Middle",[]],
 			//[[2999.39,2648.34,5.23645],155,"Up",[]],
 			[[3022.71,2622.09,5.26495],348,"Up",[]]
 		],[],[]] call GW_Common_fnc_spawnGroup;
@@ -290,11 +291,11 @@ switch (_case) do {
 	};
 
 	case 3: {
-		["hq","side","1-1 Be advised, air surveillance has confirmed a large contingent of infantry is moving out of the houses due east and heading your way. Repel the counter-attack!"] remoteExec ["OKS_fnc_Chat",0];	
+		["BATTALION HQ","side","1-1 Be advised, air surveillance has confirmed a large contingent of infantry is moving out of the houses due east and heading your way. Repel the counter-attack!"] remoteExec ["OKS_fnc_Chat",0];	
 		[true, ["defendtask", "task_2"], ["A large infantry contingent is heading our way to try and retake Rostok. Repel the invaders!", "Defend Rostok", "Defend"], [2998.98,2618.17,0], 1, 3, true,"defend"] call BIS_fnc_taskCreate;		
 		sleep 15;
 		[ehelo_3,"Neutralize Mi-24P","Mi-24P","A %1 is located in the area of operations. It will make swift work of our motorised force, neutralize the threat.","heli","defendtask",true,true] spawn OKS_fnc_Destroy_Task;
-		["hq","side","1-1 Be advised, enemy aircraft spotted heading in from the north-west airfield. We suspect its another Mi-24P. Take it out!"] spawn OKS_Chat;
+		["BATTALION HQ","side","1-1 Be advised, enemy aircraft spotted heading in from the north-west airfield. We suspect its another Mi-24P. Take it out!"] spawn OKS_fnc_ChatGlobal;;
 		sleep 15;
 		[[artyStrike_1,artyStrike_2,artyStrike_3,artyStrike_4],"rhs_ammo_3of56",1.5,15,30,true,"defendtask"] spawn OKS_Fallback_Artillery;
 		
@@ -311,13 +312,13 @@ switch (_case) do {
 		[rush_4,5,2,independent,1500,"Attack_4_Clear"] spawn OKS_fnc_LambsChargeSpawn; sleep 5;
 		[rush_5,5,2,independent,1500,"Attack_5_Clear"] spawn OKS_fnc_LambsChargeSpawn; sleep 5;
 
-		["hq","side","1-1 Be advised, air surveillance has confirmed a BRDM-platoon heading in from the MSR due east. Repel them! HQ out."] remoteExec ["OKS_fnc_Chat",0];	
+		["BATTALION HQ","side","1-1 Be advised, air surveillance has confirmed a BRDM-platoon heading in from the MSR due east. Repel them! HQ out."] remoteExec ["OKS_fnc_Chat",0];	
 		{
 			[_X,NEKY_Hunt_Trigger_3,"UK3CB_CW_SOV_O_LATE_BRDM2",8,east,1500] spawn OKS_fnc_Mechanized_Spawn
 		} foreach [mech_1,mech_2];
 
 		sleep 240;
-		["hq","side","1-1 Be advised, air surveillance has confirmed a company of motorised infantry is heading in from the road north-west. Repel them!"] remoteExec ["OKS_fnc_Chat",0];	
+		["BATTALION HQ","side","1-1 Be advised, air surveillance has confirmed a company of motorised infantry is heading in from the road north-west. Repel them!"] remoteExec ["OKS_fnc_Chat",0];	
 		[[],[["rhs_tigr_msv",[2360.05,3800.2,0],204,[["driver",-1,[]],["cargo",0,[]],["cargo",1,[]],["cargo",2,[]],["cargo",3,[]],["cargo",4,[]],["cargo",7,[0]],["cargo",5,[1]]],[[6,["standard",1]],[7,["spare_hide",0]]]]],[[[2534.21,3275.99,0],[[0,"Move"],[1,"SAFE"]]],[[3041.12,2698.25,0],[[0,"GetOut"]]],[[3074.47,2642.03,0],[[0,"SAD"],[1,"AWARE"],[5,"FULL"]]]]] call GW_Common_fnc_spawnGroup;
 		[[],[["rhs_tigr_msv",[2373.85,3841.36,0],190,[["driver",-1,[]],["cargo",0,[]],["cargo",1,[]],["cargo",2,[]],["cargo",3,[]],["cargo",4,[]],["cargo",7,[0]],["cargo",5,[1]]],[[6,["standard",1]],[7,["spare_hide",0]]]]],[[[2534.21,3275.99,0],[[0,"Move"],[1,"SAFE"]]],[[3043.81,2733.15,0],[[0,"GetOut"]]],[[3045.09,2617.48,0],[[0,"SAD"],[1,"AWARE"],[5,"FULL"]]]]] call GW_Common_fnc_spawnGroup;
 		[[],[["rhs_tigr_msv",[2377.71,3888.37,-6.10352e-05],194,[["driver",-1,[]],["cargo",0,[]],["cargo",1,[]],["cargo",2,[]],["cargo",3,[]],["cargo",4,[]],["cargo",7,[0]],["cargo",5,[1]]],[[6,["standard",1]],[7,["spare_hide",0]]]]],[[[2534.21,3275.99,0],[[0,"Move"],[1,"SAFE"]]],[[3004.67,2784.64,0],[[0,"GetOut"]]],[[3010.41,2632.1,0],[[0,"SAD"],[1,"AWARE"],[5,"FULL"]]]]] call GW_Common_fnc_spawnGroup;
@@ -377,6 +378,53 @@ switch (_case) do {
 	};
 
 	case 6: {
+	};
+
+	/* Task Completions (converted from ModuleTaskSetState_F) - Called from the task triggers in mission.sqm */
+
+	// Secure the FARP - Bomb Destroyed Trigger
+	case 10: {
+		["Task_01", "SUCCEEDED", true] call BIS_fnc_taskSetState;
+	};
+
+	// Rescue Hostages - HVT Objective Complete Trigger
+	case 11: {
+		["Task_02", "SUCCEEDED", true] call BIS_fnc_taskSetState;
+	};
+
+	// 1: Siege of Rostok Airport - Switch Flags on Capture Trigger
+	case 12: {
+		["Task_1", "SUCCEEDED", true] call BIS_fnc_taskSetState;
+	};
+
+	// Silence Rostok Artillery - Artillery Destroyed Trigger
+	case 13: {
+		["Task_001", "SUCCEEDED", true] call BIS_fnc_taskSetState;
+	};
+
+	// 2: Siege of Rostok - Airport Task Main Trigger (Rostok)
+	case 14: {
+		["Task_2", "SUCCEEDED", true] call BIS_fnc_taskSetState;
+	};
+
+	// Destroy Air Defence - Destroy Air Defence Trigger
+	case 15: {
+		["Task_0001", "SUCCEEDED", true] call BIS_fnc_taskSetState;
+	};
+
+	// Destroy Supply Dump - Supply Dump Destroyed Trigger
+	case 16: {
+		["Task_0002", "SUCCEEDED", true] call BIS_fnc_taskSetState;
+	};
+
+	// Destroy Tanks - Tanks Destroyed Trigger
+	case 17: {
+		["Task_0004", "SUCCEEDED", true] call BIS_fnc_taskSetState;
+	};
+
+	// 3: Attack Rear-Echelon Forces - Rear Echelon Main Trigger
+	case 18: {
+		["Task_3", "SUCCEEDED", true] call BIS_fnc_taskSetState;
 	};
 
 	default {
