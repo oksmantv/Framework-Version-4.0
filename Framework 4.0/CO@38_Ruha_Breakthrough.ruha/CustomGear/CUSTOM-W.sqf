@@ -36,21 +36,21 @@ if (_role isEqualTo "jetp") then {
 	_backpack = "B_Parachute";
 };
 
-_silencer = "rhsusf_acc_SFMB556";
-_pointer = "";
-_sight = "";
-_bipod = "";
+_silencer = "rhsgref_sdn6_suppressor";
+_pointer = "GOL_OX3000";
+_sight = "JCA_optic_AICO_black";
+_bipod = "JCA_bipod_04_black";
 
-_rifle = ["UK3CB_KH2002", _silencer, _pointer, _sight, _bipod];
-_rifleC = ["UK3CB_KH2002_Carbine", _silencer, _pointer, _sight, _bipod];
-_rifleGL = ["UK3CB_KH2002_UGL", _silencer, _pointer, _sight, _bipod];
+_rifle = ["UK3CB_FNFAL_OSW", _silencer, _pointer, _sight, _bipod];
+_rifleC = ["UK3CB_FNFAL_OSW", _silencer, _pointer, _sight, _bipod];
+_rifleGL = ["UK3CB_FNFAL_OSW_GL", _silencer, _pointer, _sight, _bipod];
 _rifleL = ["srifle_DMR_06_olive_F", _silencer, _pointer, _sight, _bipod];
-_rifle_mag = "GOL_30Rnd_556x45_AP45_Mixed_Red";
-_rifle_mag_tr = "GOL_30Rnd_556x45_AP45_Tracer_Red";
-_rifleC_mag = "GOL_30Rnd_556x45_AP45_Mixed_Red";
-_rifleC_mag_tr = "GOL_30Rnd_556x45_AP45_Tracer_Red";
-_rifleGL_mag = "GOL_30Rnd_556x45_AP45_Mixed_Red";
-_rifleGL_mag_tr = "GOL_30Rnd_556x45_AP45_Tracer_Red";
+_rifle_mag = "UK3CB_Bren_30Rnd_762x51_Magazine_R";
+_rifle_mag_tr = "UK3CB_FNFAL_30rnd_762x51_RT";
+_rifleC_mag = "UK3CB_Bren_30Rnd_762x51_Magazine_R";
+_rifleC_mag_tr = "UK3CB_FNFAL_30rnd_762x51_RT";
+_rifleGL_mag = "UK3CB_Bren_30Rnd_762x51_Magazine_R";
+_rifleGL_mag_tr = "UK3CB_FNFAL_30rnd_762x51_RT";
 _rifleL_mag = "ACE_20Rnd_762x51_M993_AP_Mag";
 _rifleL_mag_tr = "UK3CB_M14_20rnd_762x51_RT";
 

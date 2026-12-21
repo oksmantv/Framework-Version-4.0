@@ -12,7 +12,7 @@ class EditorData
 	};
 	class ItemIDProvider
 	{
-		nextID=12118;
+		nextID=12284;
 	};
 	class MarkerIDProvider
 	{
@@ -20,14 +20,14 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=6960;
+		nextID=7019;
 	};
 	class Camera
 	{
-		pos[]={6047.7095,24.632252,5392.3438};
-		dir[]={0.45249575,-0.42413583,0.7844466};
-		up[]={0.21192576,0.90559852,0.36739445};
-		aside[]={0.86621881,-1.4901161e-08,-0.49966478};
+		pos[]={3228.3433,29.611732,1767.9224};
+		dir[]={0.08506126,-0.48951107,0.86783928};
+		up[]={0.0477507,0.87199682,0.48717743};
+		aside[]={0.99523139,-6.3155312e-09,-0.097547598};
 	};
 };
 binarizationWanted=0;
@@ -984,7 +984,7 @@ class CustomAttributes
 								singleType="ARRAY";
 								class value
 								{
-									items=680;
+									items=687;
 									class Item0
 									{
 										class data
@@ -6425,6 +6425,62 @@ class CustomAttributes
 											value="aiforcenvgclassname";
 										};
 									};
+									class Item680
+									{
+										class data
+										{
+											singleType="STRING";
+											value="groundroles_allow";
+										};
+									};
+									class Item681
+									{
+										class data
+										{
+											singleType="STRING";
+											value="airroles_allow";
+										};
+									};
+									class Item682
+									{
+										class data
+										{
+											singleType="STRING";
+											value="entrench_allow";
+										};
+									};
+									class Item683
+									{
+										class data
+										{
+											singleType="STRING";
+											value="wirecutter_allow";
+										};
+									};
+									class Item684
+									{
+										class data
+										{
+											singleType="STRING";
+											value="gol_faceswap_opfor";
+										};
+									};
+									class Item685
+									{
+										class data
+										{
+											singleType="STRING";
+											value="gol_faceswap_independent";
+										};
+									};
+									class Item686
+									{
+										class data
+										{
+											singleType="STRING";
+											value="gol_faceswap_civilian";
+										};
+									};
 								};
 							};
 						};
@@ -6435,7 +6491,7 @@ class CustomAttributes
 								singleType="ARRAY";
 								class value
 								{
-									items=680;
+									items=687;
 									class Item0
 									{
 										class data
@@ -25208,6 +25264,195 @@ class CustomAttributes
 											};
 										};
 									};
+									class Item680
+									{
+										class data
+										{
+											singleType="ARRAY";
+											class value
+											{
+												items=2;
+												class Item0
+												{
+													class data
+													{
+														singleType="BOOL";
+														value=1;
+													};
+												};
+												class Item1
+												{
+													class data
+													{
+														singleType="SCALAR";
+														value=1;
+													};
+												};
+											};
+										};
+									};
+									class Item681
+									{
+										class data
+										{
+											singleType="ARRAY";
+											class value
+											{
+												items=2;
+												class Item0
+												{
+													class data
+													{
+														singleType="BOOL";
+														value=1;
+													};
+												};
+												class Item1
+												{
+													class data
+													{
+														singleType="SCALAR";
+														value=1;
+													};
+												};
+											};
+										};
+									};
+									class Item682
+									{
+										class data
+										{
+											singleType="ARRAY";
+											class value
+											{
+												items=2;
+												class Item0
+												{
+													class data
+													{
+														singleType="BOOL";
+														value=1;
+													};
+												};
+												class Item1
+												{
+													class data
+													{
+														singleType="SCALAR";
+														value=1;
+													};
+												};
+											};
+										};
+									};
+									class Item683
+									{
+										class data
+										{
+											singleType="ARRAY";
+											class value
+											{
+												items=2;
+												class Item0
+												{
+													class data
+													{
+														singleType="BOOL";
+														value=1;
+													};
+												};
+												class Item1
+												{
+													class data
+													{
+														singleType="SCALAR";
+														value=1;
+													};
+												};
+											};
+										};
+									};
+									class Item684
+									{
+										class data
+										{
+											singleType="ARRAY";
+											class value
+											{
+												items=2;
+												class Item0
+												{
+													class data
+													{
+														singleType="STRING";
+														value="russian";
+													};
+												};
+												class Item1
+												{
+													class data
+													{
+														singleType="SCALAR";
+														value=1;
+													};
+												};
+											};
+										};
+									};
+									class Item685
+									{
+										class data
+										{
+											singleType="ARRAY";
+											class value
+											{
+												items=2;
+												class Item0
+												{
+													class data
+													{
+														singleType="STRING";
+														value="russian";
+													};
+												};
+												class Item1
+												{
+													class data
+													{
+														singleType="SCALAR";
+														value=1;
+													};
+												};
+											};
+										};
+									};
+									class Item686
+									{
+										class data
+										{
+											singleType="ARRAY";
+											class value
+											{
+												items=2;
+												class Item0
+												{
+													class data
+													{
+														singleType="STRING";
+														value="polish";
+													};
+												};
+												class Item1
+												{
+													class data
+													{
+														singleType="SCALAR";
+														value=1;
+													};
+												};
+											};
+										};
+									};
 								};
 							};
 						};
@@ -25314,7 +25559,6 @@ class Mission
 		{
 			dataType="Layer";
 			name="Framework Modules";
-			state=1;
 			class Entities
 			{
 				items=13;
@@ -25324,7 +25568,7 @@ class Mission
 					name="Hunt Base / Dynamic Trigger";
 					class Entities
 					{
-						items=10;
+						items=7;
 						class Item0
 						{
 							dataType="Object";
@@ -25379,23 +25623,6 @@ class Mission
 						};
 						class Item3
 						{
-							dataType="Trigger";
-							position[]={2940.1985,29.789551,865.86102};
-							angle=0.73069698;
-							class Attributes
-							{
-								name="Trigger_1";
-								sizeA=175.55771;
-								sizeB=119.94554;
-								repeatable=1;
-								activationBy="ANYPLAYER";
-							};
-							id=1657;
-							type="EmptyDetectorAreaR250";
-							atlOffset=9.8536072;
-						};
-						class Item4
-						{
 							dataType="Object";
 							class PositionInfo
 							{
@@ -25411,41 +25638,7 @@ class Mission
 							id=1761;
 							type="Land_MedicalTent_01_wdl_generic_closed_F";
 						};
-						class Item5
-						{
-							dataType="Trigger";
-							position[]={3356.019,17.211678,1586.0254};
-							angle=0.73069698;
-							class Attributes
-							{
-								name="Trigger_2";
-								sizeA=241.37958;
-								sizeB=162.04201;
-								repeatable=1;
-								activationBy="ANYPLAYER";
-							};
-							id=10448;
-							type="EmptyDetectorAreaR250";
-							atlOffset=8.7420273;
-						};
-						class Item6
-						{
-							dataType="Trigger";
-							position[]={4024.1772,16.988247,2252.1621};
-							angle=0.47411835;
-							class Attributes
-							{
-								name="Trigger_3";
-								sizeA=248.05936;
-								sizeB=250.3728;
-								repeatable=1;
-								activationBy="ANYPLAYER";
-							};
-							id=10449;
-							type="EmptyDetectorAreaR250";
-							atlOffset=9.0121317;
-						};
-						class Item7
+						class Item4
 						{
 							dataType="Object";
 							class PositionInfo
@@ -25492,7 +25685,7 @@ class Mission
 								nAttributes=2;
 							};
 						};
-						class Item8
+						class Item5
 						{
 							dataType="Object";
 							class PositionInfo
@@ -25540,7 +25733,7 @@ class Mission
 								nAttributes=2;
 							};
 						};
-						class Item9
+						class Item6
 						{
 							dataType="Object";
 							class PositionInfo
@@ -25734,7 +25927,7 @@ class Mission
 						{
 							dataType="Trigger";
 							position[]={5331.8066,15.274492,3946.3674};
-							angle=3.9864881;
+							angle=3.9864876;
 							class Attributes
 							{
 								text="HideTrigger";
@@ -25877,11 +26070,9 @@ class Mission
 											{
 											};
 											id=1354;
-											atlOffset=-19.15;
 										};
 									};
 									id=406;
-									atlOffset=-19.15;
 								};
 								class Item1
 								{
@@ -25963,7 +26154,7 @@ class Mission
 											{
 											};
 											id=1357;
-											atlOffset=-19.15;
+											atlOffset=-9.5367432e-07;
 										};
 										class Item1
 										{
@@ -26114,7 +26305,6 @@ class Mission
 											{
 											};
 											id=1360;
-											atlOffset=-19.15;
 										};
 										class Item2
 										{
@@ -26252,7 +26442,6 @@ class Mission
 											{
 											};
 											id=1366;
-											atlOffset=-19.15;
 										};
 										class Item3
 										{
@@ -26419,11 +26608,10 @@ class Mission
 											{
 											};
 											id=1372;
-											atlOffset=-19.15;
 										};
 									};
 									id=407;
-									atlOffset=-19.15;
+									atlOffset=0.0091085434;
 								};
 								class Item2
 								{
@@ -26534,7 +26722,7 @@ class Mission
 											{
 											};
 											id=1378;
-											atlOffset=-19.15;
+											atlOffset=0.092709541;
 										};
 										class Item1
 										{
@@ -26738,7 +26926,7 @@ class Mission
 											{
 											};
 											id=1381;
-											atlOffset=-19.15;
+											atlOffset=0.060937881;
 										};
 										class Item2
 										{
@@ -26942,7 +27130,7 @@ class Mission
 											{
 											};
 											id=1387;
-											atlOffset=-19.15;
+											atlOffset=0.05300808;
 										};
 										class Item3
 										{
@@ -27109,11 +27297,11 @@ class Mission
 											{
 											};
 											id=1393;
-											atlOffset=-19.15;
+											atlOffset=0.10756874;
 										};
 									};
 									id=408;
-									atlOffset=-19.15;
+									atlOffset=0.08830452;
 								};
 								class Item3
 								{
@@ -27184,7 +27372,6 @@ class Mission
 											{
 											};
 											id=1403;
-											atlOffset=-19.15;
 										};
 										class Item1
 										{
@@ -27235,7 +27422,7 @@ class Mission
 											{
 											};
 											id=1405;
-											atlOffset=-19.15;
+											atlOffset=9.5367432e-07;
 										};
 										class Item2
 										{
@@ -27285,7 +27472,6 @@ class Mission
 											{
 											};
 											id=1407;
-											atlOffset=-19.15;
 										};
 										class Item3
 										{
@@ -27335,7 +27521,6 @@ class Mission
 											{
 											};
 											id=1409;
-											atlOffset=-19.15;
 										};
 										class Item4
 										{
@@ -27385,7 +27570,6 @@ class Mission
 											{
 											};
 											id=1411;
-											atlOffset=-19.15;
 										};
 										class Item5
 										{
@@ -27435,11 +27619,10 @@ class Mission
 											{
 											};
 											id=1413;
-											atlOffset=-19.15;
 										};
 									};
 									id=409;
-									atlOffset=-19.15;
+									atlOffset=-0.029267311;
 								};
 								class Item4
 								{
@@ -29431,7 +29614,7 @@ class Mission
 								};
 							};
 							id=403;
-							atlOffset=-9.3889742;
+							atlOffset=1.9578743;
 						};
 						class Item1
 						{
@@ -31484,7 +31667,7 @@ class Mission
 						};
 					};
 					id=402;
-					atlOffset=0.728055;
+					atlOffset=0.72992897;
 				};
 				class Item3
 				{
@@ -31590,7 +31773,7 @@ class Mission
 							};
 							title="AT Mines";
 							id=2597;
-							atlOffset=8.330102;
+							atlOffset=0.00061225891;
 						};
 						class Item9
 						{
@@ -32041,26 +32224,26 @@ class Mission
 					name="Spawn Triggers";
 					class Entities
 					{
-						items=10;
+						items=8;
 						class Item0
 						{
 							dataType="Trigger";
-							position[]={3151.1411,19.817127,784.35858};
+							position[]={3299.6799,18.590567,1205.1528};
 							angle=2.1376448;
 							class Attributes
 							{
 								text="Spawn Trigger 3";
 								condition="call{isServer && {[thisList] call GW_Common_Fnc_hasGroundPlayer}}";
 								onActivation="call{null = [3] spawn GW_Fnc_spawnList;}";
-								sizeA=103.77545;
-								sizeB=794.86383;
+								sizeA=576.21863;
+								sizeB=1142.2018;
 								sizeC=25;
 								activationBy="ANYPLAYER";
 								isServerOnly=1;
 							};
 							id=401;
 							type="EmptyDetectorAreaR50";
-							atlOffset=4.6111965;
+							atlOffset=6.2376785;
 						};
 						class Item1
 						{
@@ -32107,42 +32290,42 @@ class Mission
 						class Item3
 						{
 							dataType="Trigger";
-							position[]={3830.3643,9.157896,2419.4702};
+							position[]={4118.7671,9.157896,2478.4082};
 							angle=0.52072215;
 							class Attributes
 							{
 								text="Spawn Trigger 6";
 								condition="call{isServer && {[thisList] call GW_Common_Fnc_hasGroundPlayer}}";
 								onActivation="call{null = [6] spawn GW_Fnc_spawnList;}";
-								sizeA=167.15134;
-								sizeB=96.130249;
+								sizeA=1103.6472;
+								sizeB=290.73886;
 								sizeC=0;
 								activationBy="ANYPLAYER";
 								isServerOnly=1;
 							};
 							id=841;
 							type="EmptyDetectorAreaR50";
-							atlOffset=1.4456282;
+							atlOffset=1.5170269;
 						};
 						class Item4
 						{
 							dataType="Trigger";
-							position[]={3551.396,12.528473,1879.071};
+							position[]={3807.9121,12.528473,1598.2772};
 							angle=0.66730922;
 							class Attributes
 							{
 								text="Spawn Trigger 4";
 								condition="call{isServer && {[thisList] call GW_Common_Fnc_hasGroundPlayer}}";
 								onActivation="call{null = [4] spawn GW_Fnc_spawnList;}";
-								sizeA=826.56799;
-								sizeB=439.66501;
+								sizeA=1201.835;
+								sizeB=501.47446;
 								sizeC=25;
 								activationBy="ANYPLAYER";
 								isServerOnly=1;
 							};
 							id=842;
 							type="EmptyDetectorAreaR50";
-							atlOffset=5.4359994;
+							atlOffset=3.8286295;
 						};
 						class Item5
 						{
@@ -32187,40 +32370,6 @@ class Mission
 						class Item7
 						{
 							dataType="Trigger";
-							position[]={1489.9136,14.696232,4275.8877};
-							angle=3.1804442;
-							class Attributes
-							{
-								text="Spawn Trigger 6";
-								condition="call{isServer && {[thisList] call GW_Common_Fnc_hasGroundPlayer}}";
-								onActivation="call{null = [6] spawn GW_Fnc_spawnList;}";
-								sizeC=0;
-								activationBy="ANYPLAYER";
-								isServerOnly=1;
-							};
-							id=10581;
-							type="EmptyDetectorAreaR50";
-						};
-						class Item8
-						{
-							dataType="Trigger";
-							position[]={1517.7987,14.606428,4727.6299};
-							angle=3.1804442;
-							class Attributes
-							{
-								text="Spawn Trigger 6";
-								condition="call{isServer && {[thisList] call GW_Common_Fnc_hasGroundPlayer}}";
-								onActivation="call{null = [6] spawn GW_Fnc_spawnList;}";
-								sizeC=0;
-								activationBy="ANYPLAYER";
-								isServerOnly=1;
-							};
-							id=10582;
-							type="EmptyDetectorAreaR50";
-						};
-						class Item9
-						{
-							dataType="Trigger";
 							position[]={4425.6401,6.2580004,4447.2231};
 							angle=3.6031947;
 							class Attributes
@@ -32241,7 +32390,7 @@ class Mission
 						};
 					};
 					id=434;
-					atlOffset=3.7395267;
+					atlOffset=4.0815215;
 				};
 				class Item5
 				{
@@ -32657,7 +32806,7 @@ class Mission
 				class Item10
 				{
 					dataType="Trigger";
-					position[]={3459.4319,13.100992,1551.054};
+					position[]={2902.8438,12.792255,1847.9189};
 					class Attributes
 					{
 						text="Document 2 Trigger";
@@ -32668,7 +32817,7 @@ class Mission
 					};
 					id=10265;
 					type="EmptyDetector";
-					atlOffset=5.0320005;
+					atlOffset=5.0319304;
 				};
 				class Item11
 				{
@@ -32705,7 +32854,7 @@ class Mission
 				};
 			};
 			id=11936;
-			atlOffset=11.681425;
+			atlOffset=8.017355;
 		};
 		class Item1
 		{
@@ -74245,7 +74394,7 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={3086.2576,1.3772031,1598.3513};
+								position[]={3086.2576,1.3772032,1598.3513};
 								angles[]={0.022495884,0.056265965,0.32997787};
 							};
 							side="Empty";
@@ -74255,7 +74404,7 @@ class Mission
 							};
 							id=9961;
 							type="Wire";
-							atlOffset=-0.016317189;
+							atlOffset=-0.01631707;
 						};
 						class Item445
 						{
@@ -76391,12 +76540,13 @@ class Mission
 								position[]={3398.2847,5.4233999,1984.5023};
 							};
 							side="Empty";
+							flags=4;
 							class Attributes
 							{
 							};
 							id=10217;
 							type="ATMine";
-							atlOffset=6.0868554;
+							atlOffset=1.2397766e-05;
 						};
 						class Item1
 						{
@@ -76406,12 +76556,13 @@ class Mission
 								position[]={3400.7339,5.4233999,1986.4381};
 							};
 							side="Empty";
+							flags=4;
 							class Attributes
 							{
 							};
 							id=10218;
 							type="ATMine";
-							atlOffset=5.691752;
+							atlOffset=1.2397766e-05;
 						};
 						class Item2
 						{
@@ -76421,12 +76572,13 @@ class Mission
 								position[]={3401.9614,5.4233999,1988.403};
 							};
 							side="Empty";
+							flags=4;
 							class Attributes
 							{
 							};
 							id=10219;
 							type="ATMine";
-							atlOffset=7.2013016;
+							atlOffset=1.2397766e-05;
 						};
 						class Item3
 						{
@@ -76436,12 +76588,13 @@ class Mission
 								position[]={3398.5298,5.4233999,1992.297};
 							};
 							side="Empty";
+							flags=4;
 							class Attributes
 							{
 							};
 							id=10220;
 							type="ATMine";
-							atlOffset=7.6039786;
+							atlOffset=1.2397766e-05;
 						};
 						class Item4
 						{
@@ -76451,12 +76604,13 @@ class Mission
 								position[]={3393.8711,5.4233999,1989.932};
 							};
 							side="Empty";
+							flags=4;
 							class Attributes
 							{
 							};
 							id=10221;
 							type="ATMine";
-							atlOffset=7.7078762;
+							atlOffset=1.2397766e-05;
 						};
 						class Item5
 						{
@@ -76466,12 +76620,13 @@ class Mission
 								position[]={3389.9177,5.4233999,1991.7351};
 							};
 							side="Empty";
+							flags=4;
 							class Attributes
 							{
 							};
 							id=10222;
 							type="ATMine";
-							atlOffset=8.272562;
+							atlOffset=1.2397766e-05;
 						};
 						class Item6
 						{
@@ -76481,12 +76636,13 @@ class Mission
 								position[]={3394.4224,5.4233999,1995.9858};
 							};
 							side="Empty";
+							flags=4;
 							class Attributes
 							{
 							};
 							id=10223;
 							type="ATMine";
-							atlOffset=7.9983435;
+							atlOffset=1.2397766e-05;
 						};
 						class Item7
 						{
@@ -76496,12 +76652,13 @@ class Mission
 								position[]={3395.4148,5.4233999,1997.5988};
 							};
 							side="Empty";
+							flags=4;
 							class Attributes
 							{
 							};
 							id=10224;
 							type="ATMine";
-							atlOffset=8.0056581;
+							atlOffset=1.2397766e-05;
 						};
 						class Item8
 						{
@@ -76511,12 +76668,13 @@ class Mission
 								position[]={3394.2527,5.4233999,1986.0879};
 							};
 							side="Empty";
+							flags=4;
 							class Attributes
 							{
 							};
 							id=10225;
 							type="ATMine";
-							atlOffset=7.0270791;
+							atlOffset=1.2397766e-05;
 						};
 						class Item9
 						{
@@ -76526,12 +76684,13 @@ class Mission
 								position[]={3397.2278,5.4233999,1981.6622};
 							};
 							side="Empty";
+							flags=4;
 							class Attributes
 							{
 							};
 							id=10226;
 							type="ATMine";
-							atlOffset=3.5624626;
+							atlOffset=1.2397766e-05;
 						};
 						class Item10
 						{
@@ -76657,7 +76816,7 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={2972.3901,1.4084586,1465.5178};
+								position[]={2972.3901,1.4084587,1465.5178};
 								angles[]={0.0044751754,0,6.2791591};
 							};
 							side="Empty";
@@ -76667,7 +76826,7 @@ class Mission
 							};
 							id=10234;
 							type="ATMine";
-							atlOffset=1.7166138e-05;
+							atlOffset=1.7285347e-05;
 						};
 						class Item18
 						{
@@ -76691,7 +76850,7 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={2972.4041,1.4123303,1459.4702};
+								position[]={2972.4041,1.4123304,1459.4702};
 								angles[]={6.2806721,0,0.0058898218};
 							};
 							side="Empty";
@@ -76701,14 +76860,14 @@ class Mission
 							};
 							id=10236;
 							type="ATMine";
-							atlOffset=1.7166138e-05;
+							atlOffset=1.7285347e-05;
 						};
 						class Item20
 						{
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={2974.5254,1.411296,1462.9623};
+								position[]={2974.5254,1.4112961,1462.9623};
 								angles[]={0.0044751754,0,6.2791591};
 							};
 							side="Empty";
@@ -76718,7 +76877,7 @@ class Mission
 							};
 							id=10237;
 							type="ATMine";
-							atlOffset=1.7166138e-05;
+							atlOffset=1.7285347e-05;
 						};
 						class Item21
 						{
@@ -78796,7 +78955,7 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={3566.8015,-0.25102079,2143.9097};
+								position[]={3566.8015,-0.25102067,2143.9097};
 								angles[]={6.2806959,4.1550303,6.278194};
 							};
 							side="Empty";
@@ -78806,14 +78965,14 @@ class Mission
 							};
 							id=10385;
 							type="Wire";
-							atlOffset=4.7683716e-06;
+							atlOffset=4.8875809e-06;
 						};
 						class Item7
 						{
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={3571.3354,-0.20841706,2136.4275};
+								position[]={3571.3354,-0.20841694,2136.4275};
 								angles[]={0,4.1550303,0.01749678};
 							};
 							side="Empty";
@@ -78823,7 +78982,7 @@ class Mission
 							};
 							id=10384;
 							type="Wire";
-							atlOffset=4.7683716e-06;
+							atlOffset=4.8875809e-06;
 						};
 						class Item8
 						{
@@ -78969,7 +79128,7 @@ class Mission
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={3642.6121,1.568131,2168.1421};
+										position[]={3642.6121,1.5681311,2168.1421};
 										angles[]={0.22844139,3.6760645,0.0030493166};
 									};
 									side="Empty";
@@ -78979,14 +79138,14 @@ class Mission
 									};
 									id=10379;
 									type="Wire";
-									atlOffset=4.7087669e-06;
+									atlOffset=4.8279762e-06;
 								};
 								class Item9
 								{
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={3636.7974,0.75321257,2171.4954};
+										position[]={3636.7974,0.75321269,2171.4954};
 										angles[]={0,3.6760645,0};
 									};
 									side="Empty";
@@ -78996,14 +79155,14 @@ class Mission
 									};
 									id=10380;
 									type="Wire";
-									atlOffset=0.21287404;
+									atlOffset=0.21287416;
 								};
 								class Item10
 								{
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={3626.4812,0.24838227,2173.0339};
+										position[]={3626.4812,0.24838239,2173.0339};
 										angles[]={6.278194,3.6760645,0};
 									};
 									side="Empty";
@@ -79013,14 +79172,14 @@ class Mission
 									};
 									id=10381;
 									type="Wire";
-									atlOffset=4.7683716e-06;
+									atlOffset=4.8875809e-06;
 								};
 								class Item11
 								{
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={3617.8562,0.44207126,2174.0933};
+										position[]={3617.8562,0.44207135,2174.0933};
 										angles[]={0,3.6760645,0};
 									};
 									side="Empty";
@@ -79030,14 +79189,14 @@ class Mission
 									};
 									id=10382;
 									type="Wire";
-									atlOffset=3.5762787e-06;
+									atlOffset=3.6656857e-06;
 								};
 								class Item12
 								{
 									dataType="Object";
 									class PositionInfo
 									{
-										position[]={3609.3589,0.75321257,2172.7551};
+										position[]={3609.3589,0.75321269,2172.7551};
 										angles[]={0,2.4737763,0};
 									};
 									side="Empty";
@@ -79047,7 +79206,7 @@ class Mission
 									};
 									id=10383;
 									type="Wire";
-									atlOffset=0.1905077;
+									atlOffset=0.19050781;
 								};
 								class Item13
 								{
@@ -80573,7 +80732,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={4417.8447,6.0636644,4451.6685};
-								angles[]={-0,4.2762728,0};
+								angles[]={0,4.2762728,0};
 							};
 							side="Empty";
 							flags=4;
@@ -80898,7 +81057,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={5858.4868,8.1999998,5072.3369};
-								angles[]={-0,0.65552628,0};
+								angles[]={0,0.65552628,0};
 							};
 							side="Empty";
 							class Attributes
@@ -80946,7 +81105,7 @@ class Mission
 							class PositionInfo
 							{
 								position[]={6078.7397,7.6476588,5459.3979};
-								angles[]={0,3.7051988,-0};
+								angles[]={0,3.7051988,0};
 							};
 							side="Empty";
 							class Attributes
@@ -81170,7 +81329,7 @@ class Mission
 							dataType="Object";
 							class PositionInfo
 							{
-								position[]={4384.1807,1.7434359e-06,4563.6719};
+								position[]={4384.1807,1.8402934e-06,4563.6719};
 							};
 							side="Empty";
 							flags=4;
@@ -81180,7 +81339,7 @@ class Mission
 							};
 							id=12111;
 							type="Land_HelipadEmpty_F";
-							atlOffset=-0.06316717;
+							atlOffset=-0.063167073;
 						};
 						class Item43
 						{
@@ -90263,7 +90422,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=171.74629;
-					angle=226.84732;
+					angle=226.84729;
 					id=10817;
 				};
 				class Item21
@@ -90277,7 +90436,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=171.74629;
-					angle=226.84732;
+					angle=226.84729;
 					id=10818;
 				};
 				class Item22
@@ -91216,7 +91375,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=134.21442;
-					angle=109.92127;
+					angle=109.92126;
 					id=10936;
 				};
 				class Item89
@@ -91230,7 +91389,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=134.21442;
-					angle=109.92127;
+					angle=109.92126;
 					id=10937;
 				};
 				class Item90
@@ -91244,7 +91403,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=37.452141;
-					angle=112.8155;
+					angle=112.81548;
 					id=10938;
 				};
 				class Item91
@@ -91258,7 +91417,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=37.452141;
-					angle=112.8155;
+					angle=112.81548;
 					id=10939;
 				};
 				class Item92
@@ -91412,7 +91571,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=36.205658;
-					angle=111.96716;
+					angle=111.96715;
 					id=10950;
 				};
 				class Item103
@@ -91426,7 +91585,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=36.205658;
-					angle=111.96716;
+					angle=111.96715;
 					id=10951;
 				};
 				class Item104
@@ -92646,7 +92805,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=36.977001;
-					angle=110.02615;
+					angle=110.02614;
 					id=11038;
 				};
 				class Item191
@@ -92660,7 +92819,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=36.977001;
-					angle=110.02615;
+					angle=110.02614;
 					id=11039;
 				};
 				class Item192
@@ -92982,7 +93141,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=109.04305;
-					angle=113.27885;
+					angle=113.27883;
 					id=11080;
 				};
 				class Item215
@@ -92996,7 +93155,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=109.04305;
-					angle=113.27885;
+					angle=113.27883;
 					id=11081;
 				};
 				class Item216
@@ -94330,7 +94489,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=37.493301;
-					angle=112.31765;
+					angle=112.31763;
 					id=11189;
 				};
 				class Item311
@@ -94344,7 +94503,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=37.493301;
-					angle=112.31765;
+					angle=112.31763;
 					id=11190;
 				};
 				class Item312
@@ -94358,7 +94517,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=35.713291;
-					angle=113.38475;
+					angle=113.38474;
 					id=11191;
 				};
 				class Item313
@@ -94372,7 +94531,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=35.713291;
-					angle=113.38475;
+					angle=113.38474;
 					id=11192;
 				};
 				class Item314
@@ -94722,7 +94881,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=63.146908;
-					angle=57.144234;
+					angle=57.144226;
 					id=11231;
 				};
 				class Item339
@@ -94736,7 +94895,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=63.146908;
-					angle=57.144234;
+					angle=57.144226;
 					id=11232;
 				};
 				class Item340
@@ -95086,7 +95245,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=34.450439;
-					angle=225.06706;
+					angle=225.06703;
 					id=11257;
 				};
 				class Item365
@@ -95100,7 +95259,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=34.450439;
-					angle=225.06706;
+					angle=225.06703;
 					id=11258;
 				};
 				class Item366
@@ -95954,7 +96113,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=37.294823;
-					angle=104.80307;
+					angle=104.80306;
 					id=11350;
 				};
 				class Item427
@@ -95968,7 +96127,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=37.294823;
-					angle=104.80307;
+					angle=104.80306;
 					id=11351;
 				};
 				class Item428
@@ -96010,7 +96169,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=37.497635;
-					angle=111.43808;
+					angle=111.43806;
 					id=11354;
 				};
 				class Item431
@@ -96024,7 +96183,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=37.497635;
-					angle=111.43808;
+					angle=111.43806;
 					id=11355;
 				};
 				class Item432
@@ -96038,7 +96197,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=150.28125;
-					angle=112.07713;
+					angle=112.07712;
 					id=11356;
 				};
 				class Item433
@@ -96052,7 +96211,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=150.28125;
-					angle=112.07713;
+					angle=112.07712;
 					id=11357;
 				};
 				class Item434
@@ -96262,7 +96421,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=99.77784;
-					angle=113.33385;
+					angle=113.33383;
 					id=11372;
 				};
 				class Item449
@@ -96276,7 +96435,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=99.77784;
-					angle=113.33385;
+					angle=113.33383;
 					id=11373;
 				};
 				class Item450
@@ -96290,7 +96449,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=37.495811;
-					angle=114.20079;
+					angle=114.20078;
 					id=11374;
 				};
 				class Item451
@@ -96304,7 +96463,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=37.495811;
-					angle=114.20079;
+					angle=114.20078;
 					id=11375;
 				};
 				class Item452

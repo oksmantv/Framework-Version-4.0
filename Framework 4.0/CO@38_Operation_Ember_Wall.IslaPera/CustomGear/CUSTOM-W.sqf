@@ -37,14 +37,14 @@ if (_role isEqualTo "jetp") then {
 	_backpack = "B_Parachute";
 };
 
-_silencer = "JCA_muzzle_snds_556_advanced_olive";
-_pointer = "JCA_acc_DualMount_olive_Pointer";
-_sight = "JCA_optic_IHO_olive";
-_bipod = "JCA_bipod_04_olive";
+_silencer = "JCA_muzzle_snds_556_advanced_black";
+_pointer = "GOL_OX3000";
+_sight = "RKSL_optic_EOT552";
+_bipod = "JCA_bipod_04_black";
 
-_rifle = ["JCA_arifle_M4A4_VFG_olive_F", _silencer, _pointer, _sight, _bipod];
-_rifleC = ["JCA_arifle_M4A4_AFG_olive_F", _silencer, _pointer, _sight, _bipod];
-_rifleGL = ["JCA_arifle_M4A4_GL_olive_F", _silencer, _pointer, _sight, _bipod];
+_rifle = ["JCA_arifle_M4A4_VFG_black_F", _silencer, _pointer, _sight, _bipod];
+_rifleC = ["JCA_arifle_M4A4_AFG_black_F", _silencer, _pointer, _sight, _bipod];
+_rifleGL = ["JCA_arifle_M4A4_GL_black_F", _silencer, _pointer, _sight, _bipod];
 _rifleL = ["arifle_MXM_khk_F", _silencer, _pointer, _sight, _bipod];
 _rifle_mag = "ACE_30Rnd_556x45_Stanag_Mk318_mag";
 _rifle_mag_tr = "30Rnd_556x45_Stanag_Tracer_Red";
@@ -53,10 +53,10 @@ _rifleGL_mag_tr = "30Rnd_556x45_Stanag_Tracer_Red";
 _rifleL_mag = "ACE_30Rnd_65_Creedmor_khaki_mag";
 _rifleL_mag_tr = "30Rnd_65x39_caseless_khaki_mag_Tracer";
 
-_LMG = ["arifle_MX_SW_khk_F", "muzzle_snds_H_khk_F", "JCA_acc_LaserModule_olive_Pointer", "optic_Holosight_khk_F", "bipod_01_F_khk"];
-_LMG_mag = "100Rnd_65x39_caseless_khaki_mag_tracer";
+_LMG = ["GOL_weap_m249_light_S", _silencer, _pointer, "RKSL_optic_EOT552", "rhsusf_acc_grip4_bipod"];
+_LMG_mag = "GOL_rhsusf_200rnd_556x45_AP45_tracer_red";
 
-_MMG = ["UK3CB_MG3_KWS_B", _silencer, "JCA_acc_LaserModule_black_Pointer", "JCA_optic_AHO_black", _bipod];
+_MMG = ["UK3CB_MG3_KWS_B", "", _pointer, "RKSL_optic_EOT552", _bipod];
 _MMG_mag = "UK3CB_MG3_250rnd_762x51_RT";
 
 _sight = "";

@@ -28,8 +28,12 @@ switch (_case) do {
 		[[[[2848.65,777.534,20.462],245,"Up",[]],[[2843.17,783.606,0.606749],124,"Middle",[]],[[2840.37,785.57,1.54746],233,"Up",[]],[[2833.51,789.252,1.46686],306,"Middle",[]]],[],[]] call GW_Common_fnc_spawnGroup;
 		[[[[2829.91,794.663,1.54126],215,"Up",[]],[[2830.82,788.275,0.388355],217,"Up",[]],[[2824.9,799.488,0],318,"Middle",[]],[[2824.08,809.364,0.16271],200,"Middle",[]]],[],[]] call GW_Common_fnc_spawnGroup;
 	
+		// Patrols
+		[[[[3004.86,705.796,0],0,"Up",[[301,0]],"ftl"],[[3007.61,700.057,0],0,"Up",[[301,0]],"ar"],[[3001.29,697.145,0],0,"Up",[[301,0]],"mat"],[[2997.59,698.657,0],0,"Up",[[301,0]],"mat"],[[2997.73,704.79,0],0,"Up",[[301,0]],"mat"]],[],[[[2915.91,738.327,0],[[0,"Move"],[1,"SAFE"]]],[[2969.12,796.834,0],[[0,"Move"]]],[[3054.1,747.593,0],[[0,"Move"]]],[[3013.86,706.559,0],[[0,"Cycle"]]]],east] call GW_Common_fnc_spawnGroup;
+		[[[[3055.21,797.175,0],0,"Up",[[301,0]],"ftl"],[[3057.97,791.436,0],0,"Up",[[301,0]],"ar"],[[3051.64,788.524,0],0,"Up",[[301,0]],"mat"],[[3047.94,790.037,0],0,"Up",[[301,0]],"mat"],[[3048.08,796.169,0],0,"Up",[[301,0]],"mat"]],[],[[[2957.28,838.859,0],[[0,"Move"],[1,"SAFE"]]],[[2993.62,890.687,0],[[0,"Move"]]],[[3104.45,838.972,0],[[0,"Move"]]],[[3064.21,797.938,0],[[0,"Cycle"]]]],east] call GW_Common_fnc_spawnGroup;
+        [[[[2791.02,1078.19,0],173,"Auto",[[301,0]],"ftl"],[[2787.6,1083.56,0],173,"Auto",[[301,0]],"ar"],[[2793.53,1087.21,0],173,"Auto",[[301,0]],"mat"],[[2797.39,1086.15,1.90735e-06],173,"Auto",[[301,0]],"mat"],[[2797.99,1080.05,0],173,"Auto",[[301,0]],"mat"]],[],[[[2829.73,1057.61,0],[[0,"Move"],[1,"SAFE"]]],[[2752.66,944.872,3.95979],[[0,"Move"]]],[[2720.69,981.219,0],[[0,"Move"]]],[[2782.18,1076.35,0],[[0,"Cycle"]]]],east] call GW_Common_fnc_spawnGroup;
 		waitUntil {sleep 1; time > 65};
-		["BATTALION HQ","side","1-1 be advised, friendly artillery are firing at the first defensive line. Do not proceed past our frontline until the barrage has lifted. Good luck, HQ out."] remoteExec ["OKS_Chat",0];
+		["BATTALION HQ","side","1-1 be advised, friendly artillery are firing at the first defensive line. Do not proceed past our frontline until the barrage has lifted. Good luck, HQ out."] spawn OKS_fnc_ChatGlobal;
 		
 		[arty_3,[getPos target_1,getPos target_2,getPos target_3,getPos target_4],west,4,1,true,false,30,false] spawn OKS_fnc_ArtySuppression;
 		[arty_4,[getPos target_5,getPos target_6,getPos target_7,getPos target_8],west,4,1,true,false,30,false] spawn OKS_fnc_ArtySuppression;
@@ -65,34 +69,12 @@ switch (_case) do {
 
 		sleep 30;
 
-		[	Trigger_2,  // Name of Trigger used as Spawn Area
-			false, 		// DO NOT EDIT
-			[
-				0,      // Number of Static Infantry - Preferred Game Logic Location 'Outpost'"
-				20,		// Number of Patrolling Infantry
-				false,  // Create Sector Objective on Garrison?
-				false   // Should have dedicated patrols near static positions
-			],
-			east, // Side of Enemy
-			0,    // Number of Wheeled on Patrol
-			0,    // Number of APCs on Patrol
-			0,    // Number of Tanks on Patrol
-			[
-				0,     // Number of Roadblocks - Preferred Game Logic Location 'FOB'"
-				true,  // Should be on tarmac.
-				false, // Should have dedicated patrol.
-				0  	   // Chance for Static Vehicle (1 = 100%, 0.5 = 50%)
-			],
-			[
-				0,     // Number of Mortars
-				false  // Should have dedicated patrols around it
-			],[
-				0,    // Number of Random Objectives - Preferred Game Logic Location 'Camp'"
-				false // Should have dedicated patrols around it
-			],
-			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
-			,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_fnc_CreateZone;
+		// Patrols
+		[[[[3412.26,1431.97,0],0,"Up",[[301,0]],"ftl"],[[3415.01,1426.23,0],0,"Up",[[301,0]],"ar"],[[3408.69,1423.32,0],0,"Up",[[301,0]],"mat"],[[3404.98,1424.84,2.38419e-06],0,"Up",[[301,0]],"mat"],[[3405.12,1430.97,0],0,"Up",[[301,0]],"mat"]],[],[[[3567.01,1578.99,0],[[0,"Move"],[1,"SAFE"]]],[[3603.07,1629.21,0],[[0,"Move"]]],[[3498.05,1507.48,0],[[0,"Move"]]],[[3421.26,1432.74,0],[[0,"Cycle"]]]],east] call GW_Common_fnc_spawnGroup;
+		[[[[3309.47,1466.55,9.53674e-07],0,"Up",[[301,0]],"ftl"],[[3312.23,1460.81,0],0,"Up",[[301,0]],"ar"],[[3305.9,1457.9,0],0,"Up",[[301,0]],"mat"],[[3302.2,1459.41,2.86102e-06],0,"Up",[[301,0]],"mat"],[[3302.34,1465.54,0],0,"Up",[[301,0]],"mat"]],[],[[[3464.23,1613.56,0],[[0,"Move"],[1,"SAFE"]]],[[3538.23,1687.98,0],[[0,"Move"]]],[[3395.26,1542.05,0],[[0,"Move"]]],[[3318.47,1467.31,0],[[0,"Cycle"]]]],east] call GW_Common_fnc_spawnGroup;
+		[[[[3294.52,1489.94,0],17,"Up",[[301,0]],"ftl"],[[3295.5,1483.65,0],17,"Up",[[301,0]],"ar"],[[3288.61,1482.68,0],17,"Up",[[301,0]],"mat"],[[3285.5,1485.2,1.90735e-06],17,"Up",[[301,0]],"mat"],[[3287.4,1491.03,0],17,"Up",[[301,0]],"mat"]],[],[[[3218.75,1546.76,0],[[0,"Move"],[1,"SAFE"]]],[[3229.03,1591.02,0],[[0,"Move"]]],[[3327.53,1509.73,0],[[0,"Move"]]],[[3303.36,1488.07,0],[[0,"Cycle"]]]],east] call GW_Common_fnc_spawnGroup;
+		[[[[3211.83,1567.94,0],17,"Up",[[301,0]],"ftl"],[[3212.81,1561.65,9.53674e-07],17,"Up",[[301,0]],"ar"],[[3205.92,1560.69,0],17,"Up",[[301,0]],"mat"],[[3202.81,1563.21,1.90735e-06],17,"Up",[[301,0]],"mat"],[[3204.71,1569.04,0],17,"Up",[[301,0]],"mat"]],[],[[[3114.94,1627.48,0],[[0,"Move"],[1,"SAFE"]]],[[3142.74,1691.02,0],[[0,"Move"]]],[[3228.25,1616.36,0],[[0,"Move"]]],[[3220.67,1566.08,0],[[0,"Cycle"]]]],east] call GW_Common_fnc_spawnGroup;
+		[[[[3236.69,1821.69,0],197,"Up",[[301,0]],"ftl"],[[3235.71,1827.98,0],197,"Up",[[301,0]],"ar"],[[3242.61,1828.94,0],197,"Up",[[301,0]],"mat"],[[3245.71,1826.42,2.38419e-06],197,"Up",[[301,0]],"mat"],[[3243.81,1820.59,0],197,"Up",[[301,0]],"mat"]],[],[[[3214.44,1764.66,0],[[0,"Move"],[1,"SAFE"]]],[[3296.58,1715.03,0],[[0,"Move"]]],[[3210.16,1769.36,0],[[0,"Move"]]],[[3233.79,1822.11,0],[[0,"Cycle"]]]],east] call GW_Common_fnc_spawnGroup;
 
 		// Trench 2
 		[[[[3239.54,1499.71,1.95089],209,"Up",[]],[[3240.65,1498.91,1.94935],209,"Up",[]],[[3230.36,1507.73,2.0215],209,"Up",[]],[[3229.23,1508.74,2.0285],209,"Up",[]],[[3218.5,1517.95,2.02911],209,"Up",[]],[[3217.44,1518.84,2.02481],209,"Up",[]],[[3211.58,1524.13,1.0174],336,"Middle",[]],[[3217.08,1520.92,0],310,"Middle",[]],[[3246.89,1494.79,9.53674e-007],312,"Middle",[]],[[3253.81,1487.5,0.887584],226,"Up",[]],[[3252.31,1488.63,1.06864],226,"Up",[]]],[["UK3CB_AAF_O_DSHKM",[3209.64,1525.25,0.83207],235,[["gunner",-1,[0]]],[]]],[]] call GW_Common_fnc_spawnGroup;
@@ -102,58 +84,61 @@ switch (_case) do {
 		[mortar_2, east, "precise", "light", ["auto", 25],200,500,20] spawn OKS_fnc_Mortars;
 
 		// HQ
-		[[[[3398.02,1711.75,7.62939e-006],275,"Up",[]],[[3401.55,1673.8,1.43051e-005],283,"Up",[]],[[3379.98,1691.61,-4.76837e-007],275,"Up",[]],[[3365.21,1703.35,1.43051e-006],219,"Up",[]],[[3361.19,1711.18,-4.76837e-007],260,"Up",[]],[[3398.7,1716.53,-2.86102e-006],273,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
-		[[[[3341.75,1659.01,3.38814],323,"Up",[]],[[3332.03,1648.16,3.35233],316,"Up",[]],[[3313.41,1643.93,0.225968],10,"Up",[]],[[3322.67,1657.28,-1.90735e-006],302,"Up",[]],[[3334.91,1649.51,0.29855],221,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
-		[[[[3341.32,1646.25,3.40285],244,"Up",[]],[[3335.6,1641.43,0.257294],348,"Up",[]],[[3347.47,1610.23,0.463295],305,"Up",[]],[[3357.81,1630.48,0.600922],231,"Up",[]],[[3340.99,1629.67,9.53674e-006],270,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
-		[[[[3245.41,1694.67,1.69835],268,"Up",[]],[[3246.2,1692.12,1.67216],208,"Up",[]],[[3248.84,1693.49,1.81814],175,"Up",[]],[[3229.04,1709.88,0.61423],277,"Up",[]],[[3228.05,1707.25,0.722856],239,"Middle",[]],[[3231.25,1708.17,0.581258],239,"Middle",[]]],[],[]] call GW_Common_fnc_spawnGroup;
+		[[
+			[[3398.02,1711.75,7.62939e-006],275,"Up",[]],[[3401.55,1673.8,1.43051e-005],283,"Up",[]],
+			//[[3379.98,1691.61,-4.76837e-007],275,"Up",[]],[[3365.21,1703.35,1.43051e-006],219,"Up",[]],
+			[[3361.19,1711.18,-4.76837e-007],260,"Up",[]],[[3398.7,1716.53,-2.86102e-006],273,"Up",[]]
+		],[],[]] call GW_Common_fnc_spawnGroup;
+		[[
+			[[3341.75,1659.01,3.38814],323,"Up",[]],[[3332.03,1648.16,3.35233],316,"Up",[]],
+			//[[3313.41,1643.93,0.225968],10,"Up",[]],[[3322.67,1657.28,-1.90735e-006],302,"Up",[]],
+			[[3334.91,1649.51,0.29855],221,"Up",[]]
+		],[],[]] call GW_Common_fnc_spawnGroup;
+		[[
+			[[3341.32,1646.25,3.40285],244,"Up",[]],[[3335.6,1641.43,0.257294],348,"Up",[]],
+			//[[3347.47,1610.23,0.463295],305,"Up",[]],[[3357.81,1630.48,0.600922],231,"Up",[]],
+			[[3340.99,1629.67,9.53674e-006],270,"Up",[]]
+		],[],[]] call GW_Common_fnc_spawnGroup;
+		[[
+			[[3245.41,1694.67,1.69835],268,"Up",[]],[[3246.2,1692.12,1.67216],208,"Up",[]],
+			//[[3248.84,1693.49,1.81814],175,"Up",[]],[[3229.04,1709.88,0.61423],277,"Up",[]],
+			[[3228.05,1707.25,0.722856],239,"Middle",[]],[[3231.25,1708.17,0.581258],239,"Middle",[]]
+		],[],[]] call GW_Common_fnc_spawnGroup;
 	};
 
 	case 4: {
 
 		/// Strongpoints 3
-		[[[[3730.08,2131.84,0.129934],192,"Up",[]],[[3727.37,2133.1,0.257403],192,"Up",[]],[[3726.35,2138.65,0.191638],44,"Middle",[]],[[3747.77,2157.75,1.71661e-005],302,"Up",[]],[[3755.11,2144.16,9.53674e-007],233,"Up",[]]],[["rhs_bmp2k_msv",[3739.9,2174.17,0.00199986],210,[["driver",-1,[]],["gunner",-1,[0]],["gunner",-1,[0,0]]],[[6,["standard",1]],[7,["konkurs_hide_source",1,"crate_l1_unhide",1,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_r1_unhide",0,"crate_r2_unhide",0,"crate_r3_unhide",1,"wood_1_unhide",1]]]]],[]] call GW_Common_fnc_spawnGroup;
-		[[[[3824.39,2057.58,-1.43051e-006],306,"Middle",[]],[[3808.47,2071.34,3.8147e-006],201,"Middle",[]],[[3785.8,2085.85,-4.76837e-007],27,"Middle",[]]],[["rhs_bmp1_msv",[3832.08,2047.57,0],266,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_r1_unhide",0,"crate_r2_unhide",0,"crate_r3_unhide",1,"wood_1_unhide",1,"maljutka_hide_source",1]]]],["rhs_bmp1_msv",[3782.35,2074.9,-0.0203376],227,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_r1_unhide",0,"crate_r2_unhide",0,"crate_r3_unhide",1,"wood_1_unhide",1,"maljutka_hide_source",1]]]],["UK3CB_CW_SOV_O_LATE_T55",[3853.98,2107.28,-1.43051e-006],310,[["driver",-1,[]],["gunner",-1,[0]],["commander",-1,[0,0]]],[[6,["SOV",1]]]]],[]] call GW_Common_fnc_spawnGroup;
+		[[
+			[[3730.08,2131.84,0.129934],192,"Up",[]],[[3727.37,2133.1,0.257403],192,"Up",[]],
+			//[[3726.35,2138.65,0.191638],44,"Middle",[]],[[3747.77,2157.75,1.71661e-005],302,"Up",[]],
+			[[3755.11,2144.16,9.53674e-007],233,"Up",[]]
+		],[["rhs_bmp2k_msv",[3739.9,2174.17,0.00199986],210,[["driver",-1,[]],["gunner",-1,[0]],["gunner",-1,[0,0]]],[[6,["standard",1]],[7,["konkurs_hide_source",1,"crate_l1_unhide",1,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_r1_unhide",0,"crate_r2_unhide",0,"crate_r3_unhide",1,"wood_1_unhide",1]]]]],[]] call GW_Common_fnc_spawnGroup;
+		[[
+			[[3824.39,2057.58,-1.43051e-006],306,"Middle",[]],
+			//[[3808.47,2071.34,3.8147e-006],201,"Middle",[]],
+			[[3785.8,2085.85,-4.76837e-007],27,"Middle",[]]
+		],[["rhs_bmp1_msv",[3832.08,2047.57,0],266,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_r1_unhide",0,"crate_r2_unhide",0,"crate_r3_unhide",1,"wood_1_unhide",1,"maljutka_hide_source",1]]]],["rhs_bmp1_msv",[3782.35,2074.9,-0.0203376],227,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_r1_unhide",0,"crate_r2_unhide",0,"crate_r3_unhide",1,"wood_1_unhide",1,"maljutka_hide_source",1]]]],["UK3CB_CW_SOV_O_LATE_T55",[3853.98,2107.28,-1.43051e-006],310,[["driver",-1,[]],["gunner",-1,[0]],["commander",-1,[0,0]]],[[6,["SOV",1]]]]],[]] call GW_Common_fnc_spawnGroup;
 	
 		/// Surrounding Vehicles
-		[[],[["rhs_btr80a_vdv",[4125.57,2283.87,9.53674e-007],207,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",0,"crate_l3_unhide",0,"crate_l4_unhide",0,"crate_r1_unhide",1,"crate_r2_unhide",1,"crate_r3_unhide",0,"crate_r4_unhide",0,"water_1_unhide",1,"water_2_unhide",1,"wheel_1_unhide",1,"wheel_2_unhide",1]]]],["rhs_bmp1_vmf",[4069.98,2500.56,0],248,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",0,"crate_l3_unhide",0,"crate_r1_unhide",1,"crate_r2_unhide",1,"crate_r3_unhide",1,"wood_1_unhide",0,"maljutka_hide_source",1]]]]],[]] call GW_Common_fnc_spawnGroup;
+		[[],[["rhs_bmp1d_msv",[4125.57,2283.87,9.53674e-007],207,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",0,"crate_l3_unhide",0,"crate_l4_unhide",0,"crate_r1_unhide",1,"crate_r2_unhide",1,"crate_r3_unhide",0,"crate_r4_unhide",0,"water_1_unhide",1,"water_2_unhide",1,"wheel_1_unhide",1,"wheel_2_unhide",1]]]],["rhs_bmp1_vmf",[4069.98,2500.56,0],248,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",0,"crate_l3_unhide",0,"crate_r1_unhide",1,"crate_r2_unhide",1,"crate_r3_unhide",1,"wood_1_unhide",0,"maljutka_hide_source",1]]]]],[]] call GW_Common_fnc_spawnGroup;
 
 		/// Artillery Objective
 		[[[[3805.49,2439.97,-2.38419e-006],234,"Up",[]],[[3820.66,2431.9,0.0324478],219,"Up",[]],[[3830.48,2429.26,0.232272],191,"Up",[]],[[3836.45,2431.38,0.287222],222,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
-		[[[[3841.44,2396.5,-2.38419e-006],227,"Up",[]],[[3814.13,2401.16,0.194501],224,"Up",[]],[[3809.28,2404.96,0.160106],187,"Up",[]],[[3800.44,2425.17,-2.38419e-006],1,"Up",[]],[[3851.54,2414.61,-1.90735e-006],227,"Up",[]]],[["rhs_btr80a_vdv",[3887.15,2424.69,9.53674e-007],218,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",0,"crate_l3_unhide",0,"crate_l4_unhide",1,"crate_r1_unhide",1,"crate_r2_unhide",1,"crate_r3_unhide",0,"crate_r4_unhide",0,"water_1_unhide",0,"water_2_unhide",1,"wheel_1_unhide",1,"wheel_2_unhide",0]]]]],[]] call GW_Common_fnc_spawnGroup;
+		[[[[3841.44,2396.5,-2.38419e-006],227,"Up",[]],[[3814.13,2401.16,0.194501],224,"Up",[]],[[3809.28,2404.96,0.160106],187,"Up",[]],[[3800.44,2425.17,-2.38419e-006],1,"Up",[]],[[3851.54,2414.61,-1.90735e-006],227,"Up",[]]],[["rhs_bmp1d_msv",[3887.15,2424.69,9.53674e-007],218,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",0,"crate_l3_unhide",0,"crate_l4_unhide",1,"crate_r1_unhide",1,"crate_r2_unhide",1,"crate_r3_unhide",0,"crate_r4_unhide",0,"water_1_unhide",0,"water_2_unhide",1,"wheel_1_unhide",1,"wheel_2_unhide",0]]]]],[]] call GW_Common_fnc_spawnGroup;
 	
+		// Patrols.
+		[[[[3353.32,1900.22,0],156,"Auto",[[301,0]],"ftl"],[[3348.49,1904.36,0],156,"Auto",[[301,0]],"ar"],[[3353.1,1909.57,0],156,"Auto",[[301,0]],"mat"],[[3357.1,1909.68,1.90735e-06],156,"Auto",[[301,0]],"mat"],[[3359.45,1904.01,0],156,"Auto",[[301,0]],"mat"]],[],[[[3429.52,1897.01,0],[[0,"Move"],[1,"SAFE"]]],[[3373.32,1801.09,0],[[0,"Move"]]],[[3282.41,1868.35,0],[[0,"Move"]]],[[3336.89,1899.35,0],[[0,"Cycle"]]]],east] call GW_Common_fnc_spawnGroup;
+		[[[[3480.87,1864.89,0],113,"Auto",[[301,0]],"ftl"],[[3474.51,1864.58,0],113,"Auto",[[301,0]],"ar"],[[3474.29,1871.54,0],113,"Auto",[[301,0]],"mat"],[[3477.12,1874.36,0],113,"Auto",[[301,0]],"mat"],[[3482.72,1871.85,0],113,"Auto",[[301,0]],"mat"]],[],[[[3504.45,1796.46,0],[[0,"Move"],[1,"SAFE"]]],[[3532.81,1742.73,0],[[0,"Move"]]],[[3587.73,1689,0],[[0,"Move"]]],[[3616.09,1667.81,0],[[0,"Move"]]],[[3650.41,1697.36,0],[[0,"Move"]]],[[3642.35,1723.33,4.76837e-07],[[0,"Move"]]],[[3667.43,1743.92,0],[[0,"Move"]]],[[3643.25,1720.04,0],[[0,"Move"]]],[[3651.9,1703.33,4.76837e-07],[[0,"Move"]]],[[3619.07,1665.42,-4.76837e-07],[[0,"Move"]]],[[3589.52,1684.53,0],[[0,"Move"]]],[[3534.3,1737.66,0],[[0,"Move"]]],[[3503.26,1791.09,0],[[0,"Move"]]],[[3477.89,1856.76,0],[[0,"Cycle"]]]],east] call GW_Common_fnc_spawnGroup;
+		[[[[3719.46,2279.08,0],17,"Auto",[[301,0]],"ftl"],[[3720.43,2272.79,4.76837e-07],17,"Auto",[[301,0]],"ar"],[[3713.54,2271.83,0],17,"Auto",[[301,0]],"mat"],[[3710.43,2274.35,0],17,"Auto",[[301,0]],"mat"],[[3712.33,2280.18,0],17,"Auto",[[301,0]],"mat"]],[],[[[3687.69,2429.95,2.38419e-07],[[0,"Move"],[1,"SAFE"]]],[[3698.01,2354.24,4.76837e-07],[[0,"Move"]]],[[3765.26,2336.5,0],[[0,"Move"]]],[[3739.15,2282.78,4.76837e-07],[[0,"Cycle"]]]],east] call GW_Common_fnc_spawnGroup;
+		[[[[3843.59,2309.77,0],84,"Auto",[[301,0]],"ftl"],[[3838.4,2305.14,0],84,"Auto",[[301,0]],"ar"],[[3834.84,2311.12,0],84,"Auto",[[301,0]],"mat"],[[3835.96,2314.96,0],84,"Auto",[[301,0]],"mat"],[[3842.08,2315.47,0],84,"Auto",[[301,0]],"mat"]],[],[[[3909.62,2420.26,0],[[0,"Move"],[1,"SAFE"]]],[[3958.95,2386.87,0],[[0,"Move"]]],[[3905.07,2299.6,0],[[0,"Move"]]],[[3849.67,2303.39,0],[[0,"Cycle"]]]],east] call GW_Common_fnc_spawnGroup;
+		[[[[4041.29,2270.69,0],17,"Auto",[[301,0]],"ftl"],[[4042.27,2264.4,0],17,"Auto",[[301,0]],"ar"],[[4035.37,2263.44,0],17,"Auto",[[301,0]],"mat"],[[4032.26,2265.96,0],17,"Auto",[[301,0]],"mat"],[[4034.17,2271.79,0],17,"Auto",[[301,0]],"mat"]],[],[[[3950.98,2312.88,0],[[0,"Move"],[1,"SAFE"]]],[[3977.16,2361.07,0],[[0,"Move"]]],[[4088.34,2318.95,0],[[0,"Move"]]],[[4050.13,2268.82,0],[[0,"Cycle"]]]],east] call GW_Common_fnc_spawnGroup;
+		[[[[4173.18,2159.23,0],107,"Auto",[[301,0]],"ftl"],[[4166.88,2158.31,0],107,"Auto",[[301,0]],"ar"],[[4165.98,2165.21,0],107,"Auto",[[301,0]],"mat"],[[4168.52,2168.3,0.192212],107,"Auto",[[301,0]],"mat"],[[4174.34,2166.35,0],107,"Auto",[[301,0]],"mat"]],[],[[[4216.11,2249.19,0],[[0,"Move"],[1,"SAFE"]]],[[4264.08,2222.62,0],[[0,"Move"]]],[[4221.05,2111.79,0],[[0,"Move"]]],[[4171.24,2150.41,0],[[0,"Cycle"]]]],east] call GW_Common_fnc_spawnGroup;
+
 		sleep 15;
 
-		[	Trigger_3,  // Name of Trigger used as Spawn Area
-			false, 		// DO NOT EDIT
-			[
-				0,      // Number of Static Infantry - Preferred Game Logic Location 'Outpost'"
-				20,		// Number of Patrolling Infantry
-				false,  // Create Sector Objective on Garrison?
-				false   // Should have dedicated patrols near static positions
-			],
-			east, // Side of Enemy
-			0,    // Number of Wheeled on Patrol
-			0,    // Number of APCs on Patrol
-			0,    // Number of Tanks on Patrol
-			[
-				0,     // Number of Roadblocks - Preferred Game Logic Location 'FOB'"
-				true,  // Should be on tarmac.
-				false, // Should have dedicated patrol.
-				0  	   // Chance for Static Vehicle (1 = 100%, 0.5 = 50%)
-			],
-			[
-				0,     // Number of Mortars
-				false  // Should have dedicated patrols around it
-			],[
-				0,    // Number of Random Objectives - Preferred Game Logic Location 'Camp'"
-				false // Should have dedicated patrols around it
-			],
-			[0,0,0,0,0] // Infantry, Wheeled, APCs, Tanks, Air Assault - Hunt Bases - Preferred Game Logic Location 'Respawn Point'"
-			,false      // Should Enable Civilian Presence - Required Game Logic Location 'Village'"
-		] spawn OKS_fnc_CreateZone;
-
 		// Artillery
-		["BATTALION HQ","side","1-1 be advised, the 101st Airborne are being pounded by artillery barrages, most likely from the 99th Artillery Battalion due south-west of their positions. Neutralize the artillery before they manage to wipe out the paratroopers. Godspeed, HQ out."] remoteExec ["OKS_fnc_Chat",0];
+		["BATTALION HQ","side","1-1 be advised, the 101st Airborne are being pounded by artillery barrages, most likely from the 99th Artillery Battalion due south-west of their positions. Neutralize the artillery before they manage to wipe out the paratroopers. Godspeed, HQ out."] spawn OKS_fnc_ChatGlobal;
 		[earty_1,[getPos eartytarget_1,getPos eartytarget_2], east, 5, 10, true, true, 240, false] spawn OKS_fnc_ArtySuppression; sleep 3;
 		[earty_2,[getPos eartytarget_5,getPos eartytarget_6], east, 5, 10, true, true, 240, false] spawn OKS_fnc_ArtySuppression; sleep 5;
 		[earty_3,[getPos eartytarget_3,getPos eartytarget_4], east, 5, 10, true, true, 240, false] spawn OKS_fnc_ArtySuppression; sleep 3;
@@ -163,7 +148,7 @@ switch (_case) do {
 	case 5: {
 
 		/// Counter-Attack on HQ
-		[[],[["rhs_btr80a_vdv",[3719.22,2139.33,4.76837e-007],211,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_l4_unhide",1,"crate_r1_unhide",0,"crate_r2_unhide",1,"crate_r3_unhide",1,"crate_r4_unhide",1,"water_1_unhide",1,"water_2_unhide",1,"wheel_1_unhide",0,"wheel_2_unhide",0]]]]],[[[3459.57,1882.62,1.43051e-006],[[0,"Move"]]],[[3443.98,1671.2,0],[[0,"SAD"]]]]] call GW_Common_fnc_spawnGroup;
+		[[],[["rhs_bmp1d_msv",[3719.22,2139.33,4.76837e-007],211,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["standard",1]],[7,["crate_l1_unhide",1,"crate_l2_unhide",1,"crate_l3_unhide",0,"crate_l4_unhide",1,"crate_r1_unhide",0,"crate_r2_unhide",1,"crate_r3_unhide",1,"crate_r4_unhide",1,"water_1_unhide",1,"water_2_unhide",1,"wheel_1_unhide",0,"wheel_2_unhide",0]]]]],[[[3459.57,1882.62,1.43051e-006],[[0,"Move"]]],[[3443.98,1671.2,0],[[0,"SAD"]]]]] call GW_Common_fnc_spawnGroup;
 		[[],[["UK3CB_CW_SOV_O_LATE_T55",[3743.45,2179.53,-9.53674e-007],210,[["driver",-1,[]],["gunner",-1,[0]],["commander",-1,[0,0]]],[[6,["SOV",1]]]]],[[[3459.57,1882.62,1.43051e-006],[[0,"Move"]]],[[3382.22,1757.16,0],[[0,"SAD"]]]]] call GW_Common_fnc_spawnGroup;
 	
 		// Infantry Attack
@@ -233,7 +218,7 @@ switch (_case) do {
 		// Delete all Phase 1 units to avoid friendly convoy combat
 		{ if(_X inArea Phase1Trigger && side _X == east) then {deleteVehicle _X}} foreach allUnits;
 
-		["BATTALION HQ","side","1-1, be advised, lead elements of the 1st Armored Brigade are inbound from the south-west. Hold until relieved, clear the roads and let them advance past your positions, HQ out."] remoteExec ["OKS_fnc_Chat",0];
+		["BATTALION HQ","side","1-1, be advised, lead elements of the 1st Armored Brigade are inbound from the south-west. Hold until relieved, clear the roads and let them advance past your positions, HQ out."] spawn OKS_fnc_ChatGlobal;
 		
 		// Spawn Friendly Relief Convoy
 		[cspawn_2,cwaypoint_2,cend_2,west,[4,["rhsusf_m1a2sep1tuskiiwd_usarmy"], 14, 40],[false,0],[],true] spawn OKS_fnc_Convoy_Spawn; 

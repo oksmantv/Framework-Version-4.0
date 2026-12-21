@@ -25,11 +25,41 @@ switch (_case) do {
 
 	case 1: {
 
-		[[[[3749.53,6436.03,4.00967],0,"Up",[]],[[3750.38,6435.71,4.1296],21,"Up",[]],[[3688.18,6471.63,0.201442],21,"Up",[]],[[3658.14,6488.23,-6.91414e-06],316,"Up",[]],[[3662.23,6480.65,0],70,"Up",[]],[[3688.61,6473.53,6.08923],342,"Up",[]],[[3732.18,6439.1,3.4885],44,"Up",[]]],[["UK3CB_ADM_O_Datsun_Pkm",[3726.83,6436.15,0.5],135,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["FIA_01",1]],[7,["ClanLogo_Hide",1,"Beacons_Hide",1,"Bonnet_Armour_Hide",1,"Central_Armour_Hide",1,"Front_Armour_Hide",1,"Rear_Armour_Hide",1,"Roof_Armour_Hide",1,"Wheel_Armour_Hide",1,"Windscreen_Armour_Hide",1,"Running_Board_Hide",0,"Roof_Rack_Hide",0,"Aerial_Hide",0,"Wipers_Hide",0]]]]],[]] call GW_Common_fnc_spawnGroup;
-		[[[[3749.85,6392.05,-2.38419e-07],354,"Middle",[]],[[3736.22,6381.98,-9.0003e-06],20,"Middle",[]],[[3735.98,6377.57,-2.68221e-06],91,"Middle",[]],[[3737.35,6364.2,0.458973],252,"Up",[]],[[3744.68,6363.02,0.559586],309,"Up",[]],[[3760.3,6373.33,0.827909],76,"Up",[]],[[3757.33,6373.15,1.00484],230,"Up",[]],[[3752.15,6355.1,0.341924],349,"Up",[]],[[3747.68,6350.65,0.341925],346,"Up",[]],[[3753.52,6347.15,0.341924],319,"Up",[]]],[["UK3CB_ADE_O_PKM_nest",[3709.55,6396.01,0],88,[["gunner",-1,[0]]],[[7,["CamoNet_Hide",0]]]]],[]] call GW_Common_fnc_spawnGroup;
-		[[[[3729.63,6354.98,0.425809],72,"Up",[]],[[3728.98,6349.12,0.390261],54,"Up",[]],[[3734.42,6351.94,0.445121],221,"Up",[]],[[3723.33,6333.04,0.544971],175,"Up",[]],[[3717.91,6339.32,0.399211],68,"Up",[]],[[3723.12,6338.32,0.778934],27,"Up",[]],[[3710.92,6364.93,0.0962926],22,"Up",[]],[[3711.17,6360.78,0.191249],215,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
-		[[[[3742.77,6352.23,0.341924],72,"Up",[]],[[3747.73,6344.41,0.341924],185,"Up",[]],[[3770.15,6344.8,0],324,"Up",[]],[[3771.89,6348.01,5.96046e-08],324,"Middle",[]],[[3756.89,6338.45,0.193221],88,"Up",[]],[[3752.95,6338.17,0.193221],284,"Up",[]],[[3762.6,6334.44,0.559172],89,"Up",[]],[[3760.83,6328.4,0.559172],168,"Up",[]],[[3777.52,6327.46,0],71,"Up",[]]],[["UK3CB_ADM_O_Datsun_Pkm",[3764.58,6340.73,5.96046e-08],158,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["FIA_01",1]],[7,["ClanLogo_Hide",1,"Beacons_Hide",1,"Bonnet_Armour_Hide",1,"Central_Armour_Hide",1,"Front_Armour_Hide",1,"Rear_Armour_Hide",1,"Roof_Armour_Hide",1,"Wheel_Armour_Hide",1,"Windscreen_Armour_Hide",1,"Running_Board_Hide",0,"Roof_Rack_Hide",0,"Aerial_Hide",0,"Wipers_Hide",0]]]],["UK3CB_ADE_O_PKM_nest",[3778.13,6342.44,0],326,[["gunner",-1,[0]]],[[7,["CamoNet_Hide",0]]]]],[]] call GW_Common_fnc_spawnGroup;
-		[[[[3743.81,6322.92,5.96046e-08],359,"Middle",[]],[[3743.34,6317.79,5.96046e-08],162,"Middle",[]],[[3750.38,6320.8,1.01914],222,"Up",[]],[[3748.75,6323.38,1.01914],268,"Up",[]],[[3752.7,6323.19,1.01914],76,"Up",[]],[[3731.37,6319,5.96046e-08],191,"Middle",[]],[[3728.41,6323.47,0.94082],300,"Up",[]],[[3731.35,6324.59,0.94082],340,"Up",[]],[[3726.1,6334.36,0.701972],144,"Up",[]],[[3771.42,6308.11,3.94044],122,"Up",[]],[[3771.12,6309.03,3.97197],37,"Up",[]]],[],[]] call GW_Common_fnc_spawnGroup;
+		[[
+			[[3749.53,6436.03,4.00967],0,"Up",[]],
+			//[[3750.38,6435.71,4.1296],21,"Up",[]],
+			//[[3688.18,6471.63,0.201442],21,"Up",[]],[[3658.14,6488.23,-6.91414e-06],316,"Up",[]],
+			//[[3662.23,6480.65,0],70,"Up",[]],[[3688.61,6473.53,6.08923],342,"Up",[]],
+			[[3732.18,6439.1,3.4885],44,"Up",[]]
+		],[["UK3CB_ADM_O_Datsun_Pkm",[3726.83,6436.15,0.5],135,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["FIA_01",1]],[7,["ClanLogo_Hide",1,"Beacons_Hide",1,"Bonnet_Armour_Hide",1,"Central_Armour_Hide",1,"Front_Armour_Hide",1,"Rear_Armour_Hide",1,"Roof_Armour_Hide",1,"Wheel_Armour_Hide",1,"Windscreen_Armour_Hide",1,"Running_Board_Hide",0,"Roof_Rack_Hide",0,"Aerial_Hide",0,"Wipers_Hide",0]]]]],[]] call GW_Common_fnc_spawnGroup;
+		[[
+			[[3749.85,6392.05,-2.38419e-07],354,"Middle",[]],[[3736.22,6381.98,-9.0003e-06],20,"Middle",[]],
+			//[[3735.98,6377.57,-2.68221e-06],91,"Middle",[]],[[3737.35,6364.2,0.458973],252,"Up",[]],
+			//[[3744.68,6363.02,0.559586],309,"Up",[]],[[3760.3,6373.33,0.827909],76,"Up",[]],
+			//[[3757.33,6373.15,1.00484],230,"Up",[]],[[3752.15,6355.1,0.341924],349,"Up",[]],
+			[[3747.68,6350.65,0.341925],346,"Up",[]],[[3753.52,6347.15,0.341924],319,"Up",[]]
+		],[["UK3CB_ADE_O_PKM_nest",[3709.55,6396.01,0],88,[["gunner",-1,[0]]],[[7,["CamoNet_Hide",0]]]]],[]] call GW_Common_fnc_spawnGroup;
+		[[
+			[[3729.63,6354.98,0.425809],72,"Up",[]],[[3728.98,6349.12,0.390261],54,"Up",[]],
+			//[[3734.42,6351.94,0.445121],221,"Up",[]],[[3723.33,6333.04,0.544971],175,"Up",[]],
+			//[[3717.91,6339.32,0.399211],68,"Up",[]],[[3723.12,6338.32,0.778934],27,"Up",[]],
+			[[3710.92,6364.93,0.0962926],22,"Up",[]],[[3711.17,6360.78,0.191249],215,"Up",[]]
+		],[],[]] call GW_Common_fnc_spawnGroup;
+		[[
+			[[3742.77,6352.23,0.341924],72,"Up",[]],[[3747.73,6344.41,0.341924],185,"Up",[]],
+			//[[3770.15,6344.8,0],324,"Up",[]],[[3771.89,6348.01,5.96046e-08],324,"Middle",[]],
+			//[[3756.89,6338.45,0.193221],88,"Up",[]],[[3752.95,6338.17,0.193221],284,"Up",[]],
+			//[[3762.6,6334.44,0.559172],89,"Up",[]],[[3760.83,6328.4,0.559172],168,"Up",[]],
+			[[3777.52,6327.46,0],71,"Up",[]]
+		],[["UK3CB_ADM_O_Datsun_Pkm",[3764.58,6340.73,5.96046e-08],158,[["driver",-1,[]],["gunner",-1,[0]]],[[6,["FIA_01",1]],[7,["ClanLogo_Hide",1,"Beacons_Hide",1,"Bonnet_Armour_Hide",1,"Central_Armour_Hide",1,"Front_Armour_Hide",1,"Rear_Armour_Hide",1,"Roof_Armour_Hide",1,"Wheel_Armour_Hide",1,"Windscreen_Armour_Hide",1,"Running_Board_Hide",0,"Roof_Rack_Hide",0,"Aerial_Hide",0,"Wipers_Hide",0]]]],["UK3CB_ADE_O_PKM_nest",[3778.13,6342.44,0],326,[["gunner",-1,[0]]],[[7,["CamoNet_Hide",0]]]]],[]] call GW_Common_fnc_spawnGroup;
+		[[
+			[[3743.81,6322.92,5.96046e-08],359,"Middle",[]],[[3743.34,6317.79,5.96046e-08],162,"Middle",[]],
+			//[[3750.38,6320.8,1.01914],222,"Up",[]],[[3748.75,6323.38,1.01914],268,"Up",[]],
+			//[[3752.7,6323.19,1.01914],76,"Up",[]],[[3731.37,6319,5.96046e-08],191,"Middle",[]],
+			//[[3728.41,6323.47,0.94082],300,"Up",[]],[[3731.35,6324.59,0.94082],340,"Up",[]],
+			//[[3726.1,6334.36,0.701972],144,"Up",[]],[[3771.42,6308.11,3.94044],122,"Up",[]],
+			[[3771.12,6309.03,3.97197],37,"Up",[]]
+		],[],[]] call GW_Common_fnc_spawnGroup;
 
 		[[[[3651.01,6483.58,0],0,[]],[[3656.01,6481.58,0],0,[]]],[],[[[3721.62,6442.38,0],[[0,"Move"],[1,"SAFE"]]],[[3705.84,6421.2,0],[[0,"Move"]]],[[3651.61,6458.51,0],[[0,"Move"]]],[[3652.85,6479.22,0],[[0,"Cycle"]]]]] call GW_Common_fnc_spawnGroup;
 		[[[[3658.95,6387.36,0],233,[]],[[3657.54,6392.56,0],233,[]]],[],[[[3649.47,6468.56,0],[[0,"Move"],[1,"SAFE"]]],[[3675.89,6468.67,2.54583],[[0,"Move"]]],[[3678.62,6402.89,0],[[0,"Move"]]],[[3661.32,6391.45,0],[[0,"Cycle"]]]]] call GW_Common_fnc_spawnGroup;
@@ -69,33 +99,40 @@ switch (_case) do {
 			_Multiplier = 0.1;
 		};
 		
-		["hq","side","1st Platoon be advised, incoming enemy convoy from the east. A large convoy has been spotted, dig in around the ambush site and deal the maximum damage possible, avoid early detection. Be ready to fallback if necessary. ETA 5 minutes!"] remoteExec ["OKS_fnc_Chat",0];
+		["Battalion HQ","side","1st Platoon be advised, incoming enemy convoy from the east. A large convoy has been spotted, dig in around the ambush site and deal the maximum damage possible, avoid early detection. Be ready to fallback if necessary. ETA 5 minutes!"] remoteExec ["OKS_fnc_Chat",0];
 		sleep (300 * _Multiplier);
 
 		_ConvoyGroups = [];
-		[convoy_1,convoy_2,convoy_3,east,[8,["UK3CB_ADA_O_Pickup_DSHKM","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup_SPG9","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup_M2","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup"], 10, 10],[true,4], _ConvoyGroups, false, false] spawn OKS_fnc_Convoy_Spawn;
+		[convoy_1,convoy_2,convoy_3,east,[10,[
+			"UK3CB_ARD_O_BRDM2","UK3CB_ARD_O_BRDM2","UK3CB_ADA_O_Pickup_DSHKM","UK3CB_ADA_O_Pickup",
+			"UK3CB_ADA_O_Pickup_SPG9","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup_M2","UK3CB_ADA_O_Pickup",
+			"UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup"], 35, 40],[true,6], _ConvoyGroups, false, false, ["hunt"], "convoystop"] spawn OKS_fnc_Convoy_Spawn;
 
-		waitUntil { sleep 5; {_Group = _X; {Alive _X || [_X] call ace_common_fnc_isAwake} count units _Group < 1} count _ConvoyGroups == count _ConvoyGroups};
+		waitUntil { sleep 5; {_Group = _X; {Alive _X || [_X] call ace_common_fnc_isAwake} count units _Group < 2} count _ConvoyGroups == count _ConvoyGroups};
 		["defend_1","SUCCEEDED"] call BIS_fnc_taskSetState; sleep 5;
 		[true, ["fallback_1","task_0"], ["You have been targeted by enemy artillery, fallback to safety and prepare defences for a second wave.", "Fallback to Safety", "Fallback"], [3954.63,6400.15,0], "ASSIGNED", 2, true, "run"] call BIS_fnc_taskCreate;
 		sleep 5;
-		[[arty_1],"UK3CB_BAF_Sh_60mm_AMOS",5,60,12,150,true,"fallback_1"] spawn OKS_fnc_Fallback_Artillery; sleep 60;
-		[[arty_2],"UK3CB_BAF_Sh_60mm_AMOS",5,60,12,150,true,"fallback_1"] spawn OKS_fnc_Fallback_Artillery; sleep 60;
-		[[arty_3],"UK3CB_BAF_Sh_60mm_AMOS",5,60,12,150,true,"fallback_1"] spawn OKS_fnc_Fallback_Artillery; sleep 60;
-		[[arty_4],"UK3CB_BAF_Sh_60mm_AMOS",5,60,12,150,true,"fallback_1"] spawn OKS_fnc_Fallback_Artillery; sleep 60;
+		[[arty_1],"UK3CB_BAF_Sh_60mm_AMOS",5,60,12,150,true,"fallback_1"] spawn OKS_fnc_Fallback_Artillery; sleep 80;
+		[[arty_2],"UK3CB_BAF_Sh_60mm_AMOS",5,60,12,150,true,"fallback_1"] spawn OKS_fnc_Fallback_Artillery; sleep 80;
+		[[arty_3],"UK3CB_BAF_Sh_60mm_AMOS",5,60,12,150,true,"fallback_1"] spawn OKS_fnc_Fallback_Artillery; sleep 80;
+		[[arty_4],"UK3CB_BAF_Sh_60mm_AMOS",5,60,12,150,true,"fallback_1"] spawn OKS_fnc_Fallback_Artillery; sleep 80;
 		sleep (120 * _Multiplier);
 		waitUntil { sleep 1; {_X distance [3954.63,6400.15,0] < 100 && vehicle _X == _X} count AllPlayers > 0};
 		["fallback_1","SUCCEEDED"] call BIS_fnc_taskSetState;
 		sleep 10;
 		_defend = "defend_2";
 		[true, ["defend_2","task_0"], ["Another wave of infantry is inbound from the east. Hold the crossing and defend it at all costs!", "Defend Crossing", "Fallback"], [3954.63,6400.15,0], "ASSIGNED", 2, true,"defend"] call BIS_fnc_taskCreate;
-		["hq","side","1st Platoon be advised, incoming enemy infantry and vehicles from the east. A large concentration of infantry, with a supporting convoy. Repel their attack! ETA 5 minutes."] remoteExec ["OKS_fnc_Chat",0];
+		["Battalion HQ","side","1st Platoon be advised, incoming enemy infantry and vehicles from the east. A large concentration of infantry, with a supporting convoy. Repel their attack! ETA 5 minutes."] remoteExec ["OKS_fnc_Chat",0];
 		sleep (300 * _Multiplier);
 
 		_SecondConvoyGroups = [];
-		[convoy_4,convoy_5,convoy_6,east,[8,["UK3CB_ADA_O_Pickup_DSHKM","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup_SPG9","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup_M2","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup"], 10, 10],[true,4], _SecondConvoyGroups, false, false] spawn OKS_fnc_Convoy_Spawn;
+		[convoy_4,convoy_5,convoy_6,east,[10,[
+			"UK3CB_ARD_O_BRDM2","UK3CB_ARD_O_BRDM2","UK3CB_ADA_O_Pickup_DSHKM",
+			"UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup_SPG9","UK3CB_ADA_O_Pickup",
+			"UK3CB_ADA_O_Pickup_M2","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup",
+			"UK3CB_ADA_O_Pickup"], 35, 40],[true,6], _SecondConvoyGroups, false, false, ["hunt"], "convoystop"] spawn OKS_fnc_Convoy_Spawn;
 
-		waitUntil { sleep 5; {_Group = _X; {!Alive _X || !([_X] call ace_common_fnc_isAwake)} count units _Group > 2} count _SecondConvoyGroups > 0};
+		waitUntil { sleep 5; {_Group = _X; {Alive _X || ([_X] call ace_common_fnc_isAwake)} count units _Group < 2} count _SecondConvoyGroups == count _SecondConvoyGroups};
 
 		// Main Infantry Attack
 		_AttackGroups = [];
@@ -148,11 +185,11 @@ switch (_case) do {
 		sleep 5;
 
 		// South Task Pos [3972.11,6066.22,0]
-		["hq","side","1st Platoon be advised, incoming enemy infantry and vehicles from the south. A large concentration of infantry, with a supporting convoy. Repel their attack! ETA 8 minutes."] remoteExec ["OKS_fnc_Chat",0];
+		["Battalion HQ","side","1st Platoon be advised, incoming enemy infantry and vehicles from the south. A large concentration of infantry, with a supporting convoy. Repel their attack! ETA 8 minutes."] remoteExec ["OKS_fnc_Chat",0];
 		[true, ["defend_3","task_0"], ["Another convoy is inbound from the south. Ambush the convoy!", "Ambush Convoy", "Fallback"], [3856.47,6005.57,0.00147533], "ASSIGNED", 2, true,"defend"] call BIS_fnc_taskCreate;
 		sleep (480 * _Multiplier);
 		_ThirdConvoyGroups = [];
-		[convoy_7,convoy_8,convoy_9,east,[8,["UK3CB_ADA_O_Pickup_DSHKM","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup_SPG9","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup_M2","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup"], 10, 20],[true,6], _ThirdConvoyGroups, false, false] spawn OKS_fnc_Convoy_Spawn;
+		[convoy_7,convoy_8,convoy_9,east,[11,["UK3CB_ARD_O_T34","UK3CB_ARD_O_T34","UK3CB_ADA_O_Pickup_DSHKM","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup_SPG9","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup_M2","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup","UK3CB_ADA_O_Pickup"], 35, 35],[true,6], _ThirdConvoyGroups, false, false, ["attack"], "convoystop"] spawn OKS_fnc_Convoy_Spawn;
 
 		waitUntil { sleep 5; {_Group = _X; {!Alive _X || !([_X] call ace_common_fnc_isAwake)} count units _Group > 2} count _ThirdConvoyGroups > 0};
 		{
