@@ -10,5 +10,6 @@
 	Server Commands should be within the isServer check.
 */
 if(isServer) then {
-	
+	[Group hostage_1,getPos flag_west_1,west,false,"task_0"] spawn OKS_fnc_Evacuate_HVT;
+	[Group hostage_4,getPos flag_west_1,west,false,"task_0"] spawn OKS_fnc_Evacuate_HVT;
 };
