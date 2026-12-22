@@ -10,5 +10,7 @@
 	Server Commands should be within the isServer check.
 */
 if(isServer) then {
-	
+	[[officer_1]] spawn OKS_fnc_Destroy_Task;
+	[[officer_2]] spawn OKS_fnc_Destroy_Task;
+	[[officer_3]] spawn OKS_fnc_Destroy_Task;
 };
