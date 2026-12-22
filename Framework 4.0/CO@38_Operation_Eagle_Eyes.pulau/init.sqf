@@ -10,5 +10,7 @@
 	Server Commands should be within the isServer check.
 */
 if(isServer) then {
-	
+	{
+		[Group _X,getMarkerPos "respawn_west",west,false,"Task_Hostage",true] spawn OKS_fnc_Evacuate_HVT;
+	} foreach [hostage_1,hostage_2,hostage_3,hostage_4,hostage_5,hostage_6,hostage_7,hostage_8,hostage_9];
 };

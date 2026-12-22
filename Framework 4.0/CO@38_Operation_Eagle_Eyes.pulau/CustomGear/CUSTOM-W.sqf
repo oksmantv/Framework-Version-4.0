@@ -1,9 +1,10 @@
 _useMineDetector = false;
 _allowedNightStuff = true;
 
-_insignia = "";
+
+_insignia = "CombatPatrol";
 _goggles = ["UK3CB_G_Neck_Shemag_Tan","rhsusf_shemagh_od","UK3CB_G_Tactical_Clear_Shemagh_Green_Gloves_Green","UK3CB_G_Tactical_Gloves_Green_Shemagh_Green","UK3CB_G_Tactical_Gloves_Green_Shemagh_Green_Headset","UK3CB_G_Tactical_Gloves_Green","UK3CB_G_Gloves_Green_Shemagh_Green","UK3CB_G_Gloves_Green"];
-_helmet = ["rhs_ssh60"];
+_helmet = ["rhsusf_opscore_bk","rhsusf_opscore_bk_pelt"];
 _OfficerHelmet = "rhssaf_beret_green";
 _uniform = ["UK3CB_LNM_B_U_CombatUniform_13","UK3CB_LNM_B_U_CombatUniform_14","UK3CB_LNM_B_U_CombatUniform_15"];
 _vest = ["UK3CB_MD12_VEST_OLI"];
@@ -57,40 +58,40 @@ _pointer = "";
 _sight = "";
 _bipod = "";
 
-_rifle = [["UK3CB_G3KA4"], _silencer, _pointer, _sight, _bipod];
-_rifleC = ["UK3CB_G3KA4", _silencer, _pointer, _sight, _bipod];
-_rifleGL = [["UK3CB_G3KA4_GL"], _silencer, _pointer, _sight, _bipod];
-_rifleL = ["UK3CB_G3SG1_RIS", _silencer, _pointer, _sight, _bipod];
-_rifle_mag = "UK3CB_G3_20rnd_762x51_R";
-_rifle_mag_tr = "UK3CB_G3_20rnd_762x51_RT";
-_rifleC_mag = "UK3CB_G3_20rnd_762x51_R";
-_rifleC_mag_tr = "UK3CB_G3_20rnd_762x51_RT";
-_rifleGL_mag = "UK3CB_G3_20rnd_762x51_R";
-_rifleGL_mag_tr = "UK3CB_G3_20rnd_762x51_RT";
-_rifleL_mag = "UK3CB_G3_20rnd_762x51_R";
-_rifleL_mag_tr = "UK3CB_G3_20rnd_762x51_RT";
+_rifle = [["UK3CB_M16A1","UK3CB_M16A1_LSW","UK3CB_M16A3","UK3CB_BAF_L119A1"], _silencer, _pointer, _sight, _bipod];
+_rifleC = [["UK3CB_M16_Carbine","UK3CB_BAF_L119A1_CQB"], _silencer, _pointer, _sight, _bipod];
+_rifleGL = [["UK3CB_M16A3_UGL","UK3CB_BAF_L119A1_UKUGL"], _silencer, _pointer, _sight, _bipod];
+_rifleL = ["UK3CB_M16A1_LSW", _silencer, _pointer, _sight, _bipod];
+_rifle_mag = "GOL_30Rnd_556x45_AP45_Mixed_Red";
+_rifle_mag_tr = "GOL_30Rnd_556x45_AP45_Tracer_Red";
+_rifleC_mag = "GOL_30Rnd_556x45_AP45_Mixed_Red";
+_rifleC_mag_tr = "GOL_30Rnd_556x45_AP45_Tracer_Red";
+_rifleGL_mag = "GOL_30Rnd_556x45_AP45_Mixed_Red";
+_rifleGL_mag_tr = "GOL_30Rnd_556x45_AP45_Tracer_Red";
+_rifleL_mag = "GOL_30Rnd_556x45_AP45_Mixed_Red";
+_rifleL_mag_tr = "GOL_30Rnd_556x45_AP45_Tracer_Red";
 
-_LMG = ["rhs_weap_m249_light_L", _silencer, _pointer, _sight, _bipod];
-_LMG_mag = "rhsusf_200rnd_556x45_mixed_box";
+_LMG = ["GOL_weap_m249", _silencer, _pointer, _sight, _bipod];
+_LMG_mag = "GOL_rhsusf_200rnd_556x45_AP45_tracer_red";
 
-_MMG = ["UK3CB_MG3_KWS_B", _silencer, _pointer, _sight, _bipod];
-_MMG_mag = "UK3CB_MG3_250rnd_762x51_RT";
+_MMG = ["UK3CB_M60", _silencer, _pointer, _sight, _bipod];
+_MMG_mag = "UK3CB_BAF_762_200Rnd_T";
 
 _sight = "";
 
-_LAT = ["rhs_weap_m72a7", _silencer, _pointer, _sight, _bipod];
-_LAT_mag = "rhs_m72a7_mag";
+_LAT = ["JCA_launch_M72_olive_F", _silencer, _pointer, _sight, _bipod];
+_LAT_mag = "";
 _LAT_ReUsable = false;
 
-_MAT = ["rhs_weap_maaws", _silencer, _pointer, _sight, _bipod];
-_MAT_mag = "rhs_mag_maaws_HEAT";
-_MAT_mag_HE = "rhs_mag_maaws_HE";
+_MAT = ["", _silencer, _pointer, _sight, _bipod];
+_MAT_mag = "";
+_MAT_mag_HE = "";
 
 _HAT = ["launch_I_Titan_short_F", _silencer, _pointer, _sight, _bipod];
 _HAT_mag = "Titan_AT";
 
-_AA = ["launch_B_Titan_olive_F", _silencer, _pointer, _sight, _bipod];
-_AA_mag = "Titan_AA";
+_AA = ["rhs_weap_fim92", _silencer, _pointer, _sight, _bipod];
+_AA_mag = "rhs_fim92_mag";
 
 _pistol = ["rhsusf_weap_glock17g4", _silencer, _pointer, _sight, _bipod];
 _pistol_mag = "rhsusf_mag_17Rnd_9x19_FMJ";
@@ -101,9 +102,9 @@ _pdw_mag_tr = "UK3CB_MP5_30Rnd_9x19_Magazine_RT";
 
 _silencer = "";
 _pointer = "";
-_sight = "uk3cb_optic_accupoint_g3";
+_sight = "JCA_optic_CRBS_black";
 _bipod = "";
 
-_rifleMarksman = ["uk3cb_optic_accupoint_g3", _silencer, _pointer, _sight, _bipod];
-_rifleMarksman_mag = "UK3CB_G3_20rnd_762x51_R";
-_rifleMarksman_mag_tr = "UK3CB_G3_20rnd_762x51_RT";
+_rifleMarksman = ["rhs_weap_m14_rail", _silencer, _pointer, _sight, _bipod];
+_rifleMarksman_mag = "UK3CB_DMR_20rnd_762x51_R";
+_rifleMarksman_mag_tr = "UK3CB_M14_20rnd_762x51_RT";
