@@ -2,15 +2,15 @@ _useMineDetector = false;
 _allowedNightStuff = true;
 
 _insignia = "";
-_goggles = ["UK3CB_G_Balaclava2_DES"];
-_helmet = ["H_HelmetSpecB_snakeskin"];
+_goggles = ["UK3CB_G_Balaclava2_MEE"];
+_helmet = ["H_HelmetB_light_sand"];
 _OfficerHelmet = "H_Beret_02";
-_uniform = ["U_B_CombatUniform_mcam_tshirt","U_B_CombatUniform_mcam","U_B_CombatUniform_mcam_vest"];
-_vest = ["V_PlateCarrierSpec_mtp"];
-_backpack = "B_Kitbag_mcamo";
+_uniform = ["U_B_CombatUniform_mcam_vest","U_B_CombatUniform_mcam"];
+_vest = ["UK3CB_V_PlateCarrier2_des"];
+_backpack = "UK3CB_ION_B_B_ASS_DES_01";
 _backpackRadio = _backpack;
 if (true) then {
-	_backpackRadio = "B_RadioBag_01_mtp_F";
+	_backpackRadio = "UK3CB_ION_I_B_RadioBag_DES";
 };
 
 if (_role in ["ag","ammg","lr","ab"]) then {
@@ -39,9 +39,9 @@ if (_role isEqualTo "jetp") then {
 };
 
 _silencer = "muzzle_snds_65_TI_blk_F";
-_pointer = "JCA_acc_LaserModule_sand_Pointer";
-_sight = "JCA_optic_ARO_sand";
-_bipod = "JCA_bipod_04_sand";
+_pointer = "GOL_OX3000";
+_sight = "optic_Aco";
+_bipod = "";
 
 _rifle = ["arifle_MX_F", _silencer, _pointer, _sight, _bipod];
 _rifleC = ["arifle_MXC_F", _silencer, _pointer, _sight, _bipod];
@@ -68,6 +68,7 @@ _LAT_ReUsable = false;
 
 _MAT = ["launch_MRAWS_green_rail_F", _silencer, _pointer, _sight, _bipod];
 _MAT_mag = "MRAWS_HEAT_F";
+_MAT_mag_HE = "GOL_mag_MRAWS_HEDP_F";
 
 _HAT = ["launch_B_Titan_short_F", _silencer, _pointer, _sight, _bipod];
 _HAT_mag = "Titan_AT";
@@ -85,8 +86,8 @@ _pdw_mag_tr = "UK3CB_MP5_30Rnd_9x19_Magazine_RT";
 _silencer = "";
 _pointer = "";
 _sight = "optic_LRPS";
-_bipod = "rhsusf_acc_harris_bipod";
+_bipod = "";
 
-_rifleMarksman = ["srifle_DMR_06_hunter_F", _silencer, _pointer, _sight, _bipod];
-_rifleMarksman_mag = "20Rnd_762x51_Mag";
-_rifleMarksman_mag_tr = "ACE_20Rnd_762x51_Mag_Tracer";
+_rifleMarksman = ["srifle_LRR_F", _silencer, _pointer, _sight, _bipod];
+_rifleMarksman_mag = "7Rnd_408_Mag";
+_rifleMarksman_mag_tr = "ACE_7Rnd_408_305gr_Mag";
