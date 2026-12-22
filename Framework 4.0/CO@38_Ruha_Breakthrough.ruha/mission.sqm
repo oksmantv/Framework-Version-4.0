@@ -20,7 +20,7 @@ class EditorData
 	};
 	class LayerIndexProvider
 	{
-		nextID=7019;
+		nextID=7078;
 	};
 	class Camera
 	{
@@ -25782,7 +25782,7 @@ class Mission
 						};
 					};
 					id=1661;
-					atlOffset=0.29097652;
+					atlOffset=-2.647789;
 				};
 				class Item1
 				{
@@ -25927,7 +25927,7 @@ class Mission
 						{
 							dataType="Trigger";
 							position[]={5331.8066,15.274492,3946.3674};
-							angle=3.9864876;
+							angle=3.9864874;
 							class Attributes
 							{
 								text="HideTrigger";
@@ -32390,7 +32390,7 @@ class Mission
 						};
 					};
 					id=434;
-					atlOffset=4.0815215;
+					atlOffset=3.5935402;
 				};
 				class Item5
 				{
@@ -32854,7 +32854,7 @@ class Mission
 				};
 			};
 			id=11936;
-			atlOffset=8.017355;
+			atlOffset=8.4870958;
 		};
 		class Item1
 		{
@@ -54377,7 +54377,7 @@ class Mission
 									};
 									id=11914;
 									type="vtf_kf_B_Rifleman_F";
-									atlOffset=-0.00028133392;
+									atlOffset=-0.00030326843;
 								};
 								class Item1
 								{
@@ -54388,13 +54388,13 @@ class Mission
 										angles[]={6.2731848,0.65257376,6.278194};
 									};
 									side="West";
-									flags=6;
+									flags=2;
 									class Attributes
 									{
 									};
 									id=11915;
 									type="vtf_kf_B_Rifleman_F";
-									atlOffset=-0.00028133392;
+									atlOffset=2.6517467;
 								};
 							};
 							class Attributes
@@ -54457,7 +54457,7 @@ class Mission
 									};
 									id=11917;
 									type="vtf_kf_B_Rifleman_F";
-									atlOffset=0.0043168068;
+									atlOffset=-0.00062179565;
 								};
 								class Item1
 								{
@@ -54468,13 +54468,13 @@ class Mission
 										angles[]={6.270689,0.72286117,0};
 									};
 									side="West";
-									flags=6;
+									flags=2;
 									class Attributes
 									{
 									};
 									id=11918;
 									type="vtf_kf_B_Rifleman_F";
-									atlOffset=0.0043168068;
+									atlOffset=2.6544428;
 								};
 							};
 							class Attributes
@@ -54537,7 +54537,7 @@ class Mission
 									};
 									id=11920;
 									type="vtf_kf_B_Rifleman_F";
-									atlOffset=0.0040187836;
+									atlOffset=3.9100647e-05;
 								};
 								class Item1
 								{
@@ -54548,13 +54548,13 @@ class Mission
 										angles[]={6.2681909,0.81372178,0};
 									};
 									side="West";
-									flags=6;
+									flags=2;
 									class Attributes
 									{
 									};
 									id=11921;
 									type="vtf_kf_B_Rifleman_F";
-									atlOffset=0.0040187836;
+									atlOffset=2.6523952;
 								};
 							};
 							class Attributes
@@ -54617,7 +54617,7 @@ class Mission
 									};
 									id=11923;
 									type="vtf_kf_B_Rifleman_F";
-									atlOffset=0.029400826;
+									atlOffset=-0.0042476654;
 								};
 								class Item1
 								{
@@ -54628,13 +54628,13 @@ class Mission
 										angles[]={6.2581916,1.2597433,0.010000871};
 									};
 									side="West";
-									flags=6;
+									flags=2;
 									class Attributes
 									{
 									};
 									id=11924;
 									type="vtf_kf_B_Rifleman_F";
-									atlOffset=0.029400826;
+									atlOffset=2.6485291;
 								};
 							};
 							class Attributes
@@ -74387,7 +74387,7 @@ class Mission
 							};
 							id=9960;
 							type="Wire";
-							atlOffset=-0.13240409;
+							atlOffset=-0.13240421;
 						};
 						class Item444
 						{
@@ -76325,6 +76325,7 @@ class Mission
 							};
 							id=10279;
 							type="Land_SharpRock_apart";
+							atlOffset=-1.1920929e-07;
 						};
 						class Item63
 						{
@@ -79071,7 +79072,7 @@ class Mission
 									};
 									id=10375;
 									type="Wire";
-									atlOffset=3.5762787e-07;
+									atlOffset=2.3841858e-07;
 								};
 								class Item5
 								{
@@ -79088,7 +79089,6 @@ class Mission
 									};
 									id=10376;
 									type="Wire";
-									atlOffset=1.1920929e-07;
 								};
 								class Item6
 								{
@@ -79105,6 +79105,7 @@ class Mission
 									};
 									id=10377;
 									type="Wire";
+									atlOffset=-1.1920929e-07;
 								};
 								class Item7
 								{
@@ -79121,7 +79122,7 @@ class Mission
 									};
 									id=10378;
 									type="Wire";
-									atlOffset=3.5762787e-07;
+									atlOffset=2.3841858e-07;
 								};
 								class Item8
 								{
@@ -79155,7 +79156,7 @@ class Mission
 									};
 									id=10380;
 									type="Wire";
-									atlOffset=0.21287416;
+									atlOffset=0.21287417;
 								};
 								class Item10
 								{
@@ -79206,7 +79207,7 @@ class Mission
 									};
 									id=10383;
 									type="Wire";
-									atlOffset=0.19050781;
+									atlOffset=0.19050783;
 								};
 								class Item13
 								{
@@ -80348,7 +80349,6 @@ class Mission
 									};
 									id=10564;
 									type="B_Sharpshooter_F";
-									atlOffset=4.7683716e-07;
 								};
 							};
 							class Attributes
@@ -80574,6 +80574,7 @@ class Mission
 									};
 									id=10574;
 									type="B_Sharpshooter_F";
+									atlOffset=0.0017614365;
 								};
 							};
 							class Attributes
@@ -90422,7 +90423,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=171.74629;
-					angle=226.84729;
+					angle=226.84727;
 					id=10817;
 				};
 				class Item21
@@ -90436,7 +90437,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=171.74629;
-					angle=226.84729;
+					angle=226.84727;
 					id=10818;
 				};
 				class Item22
@@ -91375,7 +91376,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=134.21442;
-					angle=109.92126;
+					angle=109.92125;
 					id=10936;
 				};
 				class Item89
@@ -91389,7 +91390,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=134.21442;
-					angle=109.92126;
+					angle=109.92125;
 					id=10937;
 				};
 				class Item90
@@ -91571,7 +91572,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=36.205658;
-					angle=111.96715;
+					angle=111.96714;
 					id=10950;
 				};
 				class Item103
@@ -91585,7 +91586,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=36.205658;
-					angle=111.96715;
+					angle=111.96714;
 					id=10951;
 				};
 				class Item104
@@ -92805,7 +92806,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=36.977001;
-					angle=110.02614;
+					angle=110.02613;
 					id=11038;
 				};
 				class Item191
@@ -92819,7 +92820,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=36.977001;
-					angle=110.02614;
+					angle=110.02613;
 					id=11039;
 				};
 				class Item192
@@ -93141,7 +93142,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=109.04305;
-					angle=113.27883;
+					angle=113.27882;
 					id=11080;
 				};
 				class Item215
@@ -93155,7 +93156,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=109.04305;
-					angle=113.27883;
+					angle=113.27882;
 					id=11081;
 				};
 				class Item216
@@ -94489,7 +94490,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=37.493301;
-					angle=112.31763;
+					angle=112.31762;
 					id=11189;
 				};
 				class Item311
@@ -94503,7 +94504,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=37.493301;
-					angle=112.31763;
+					angle=112.31762;
 					id=11190;
 				};
 				class Item312
@@ -94881,7 +94882,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=63.146908;
-					angle=57.144226;
+					angle=57.144222;
 					id=11231;
 				};
 				class Item339
@@ -94895,7 +94896,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=63.146908;
-					angle=57.144226;
+					angle=57.144222;
 					id=11232;
 				};
 				class Item340
@@ -95245,7 +95246,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=34.450439;
-					angle=225.06703;
+					angle=225.06702;
 					id=11257;
 				};
 				class Item365
@@ -95259,7 +95260,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=34.450439;
-					angle=225.06703;
+					angle=225.06702;
 					id=11258;
 				};
 				class Item366
@@ -96169,7 +96170,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=37.497635;
-					angle=111.43806;
+					angle=111.43805;
 					id=11354;
 				};
 				class Item431
@@ -96183,7 +96184,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=37.497635;
-					angle=111.43806;
+					angle=111.43805;
 					id=11355;
 				};
 				class Item432
@@ -96197,7 +96198,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=150.28125;
-					angle=112.07712;
+					angle=112.07711;
 					id=11356;
 				};
 				class Item433
@@ -96211,7 +96212,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=150.28125;
-					angle=112.07712;
+					angle=112.07711;
 					id=11357;
 				};
 				class Item434
@@ -96421,7 +96422,7 @@ class Mission
 					fillName="DiagGrid";
 					a=30;
 					b=99.77784;
-					angle=113.33383;
+					angle=113.33382;
 					id=11372;
 				};
 				class Item449
@@ -96435,7 +96436,7 @@ class Mission
 					fillName="SolidFull";
 					a=7.5;
 					b=99.77784;
-					angle=113.33383;
+					angle=113.33382;
 					id=11373;
 				};
 				class Item450

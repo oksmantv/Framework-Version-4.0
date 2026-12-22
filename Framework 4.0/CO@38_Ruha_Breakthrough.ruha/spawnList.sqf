@@ -221,8 +221,8 @@ switch (_case) do {
 		["BATTALION HQ","side","1-1, be advised, lead elements of the 1st Armored Brigade are inbound from the south-west. Hold until relieved, clear the roads and let them advance past your positions, HQ out."] spawn OKS_fnc_ChatGlobal;
 		
 		// Spawn Friendly Relief Convoy
-		[cspawn_2,cwaypoint_2,cend_2,west,[4,["rhsusf_m1a2sep1tuskiiwd_usarmy"], 14, 40],[false,0],[],true] spawn OKS_fnc_Convoy_Spawn; 
-  		[cspawn_3,cwaypoint_3,cend_3,west,[4,["rhsusf_m1a2sep1tuskiiwd_usarmy"], 14, 40],[false,0],[],true] spawn OKS_fnc_Convoy_Spawn;
+		[cspawn_2,cwaypoint_2,cend_2,west,[4,["rhsusf_m1a2sep1tuskiiwd_usarmy"], 35, 40],[false,0],[],true] spawn OKS_fnc_Convoy_Spawn; 
+  		[cspawn_3,cwaypoint_3,cend_3,west,[4,["rhsusf_m1a2sep1tuskiiwd_usarmy"], 35, 40],[false,0],[],true] spawn OKS_fnc_Convoy_Spawn;
 	};
 
 	case 10:{
