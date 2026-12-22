@@ -1,6 +1,0 @@
-﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
-"2026-12-18 19:03:47","Apply","CO@38_Preachers_Son.Altis","mission.sqm","23266","REPLACE","'Vehicle_1' (id 4162)  ACV -> Peral_ACV","Vehicle_1","4162","ACV","Peral_ACV","BLUFOR PLAYER > MHQ / Vehicles / Base > Vehicles","[15202, 17291]",""
-"2026-12-18 19:03:47","Apply","CO@38_Preachers_Son.Altis","mission.sqm","23461","REPLACE","'Vehicle_2' (id 4163)  ACV -> Peral_ACV","Vehicle_2","4163","ACV","Peral_ACV","BLUFOR PLAYER > MHQ / Vehicles / Base > Vehicles","[15198, 17287]",""
-"2026-12-18 19:03:47","Apply","CO@38_Preachers_Son.Altis","mission.sqm","23656","REPLACE","'Vehicle_3' (id 4164)  ACV -> Peral_ACV","Vehicle_3","4164","ACV","Peral_ACV","BLUFOR PLAYER > MHQ / Vehicles / Base > Vehicles","[15194, 17283]",""
-"2026-12-18 19:03:47","Apply","CO@38_Preachers_Son.Altis","mission.sqm","74","ADDON","dependency 'ACV' renamed to 'Peral_ACV' in addons[]","","","ACV","Peral_ACV","","",""
-"2026-12-18 19:03:47","Apply","CO@38_Preachers_Son.Altis","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261218_190347\CO@38_Preachers_Son.Altis\mission.sqm"

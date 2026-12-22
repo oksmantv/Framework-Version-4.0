@@ -1,4 +1,0 @@
-﻿"Time","Mode","Mission","File","Line","Action","Summary","ObjectName","ObjectId","OldClass","NewClass","Location","Position","Details"
-"2026-12-16 00:06:48","Apply","CO@15_Fallujah_Danger.fallujah","mission.sqm","67","ADDON","dependency 'Chemlight_WeightReduction' removed from addons[]","","","Chemlight_WeightReduction","","","",""
-"2026-12-16 00:06:48","Apply","CO@15_Fallujah_Danger.fallujah","mission.sqm","98","ADDON","dependency 'AltMun_AL6Pelican' removed from addons[]","","","AltMun_AL6Pelican","","","",""
-"2026-12-16 00:06:49","Apply","CO@15_Fallujah_Danger.fallujah","mission.sqm","","SAVED","file updated","","","","","","","original backed up to Backups\20261216_000648\CO@15_Fallujah_Danger.fallujah\mission.sqm"
