@@ -68,20 +68,20 @@ _MMG = ["rhs_weap_pkm", _silencer, _pointer, _sight, _bipod];
 _MMG_mag = "rhs_100Rnd_762x54mmR_green";
 
 if(random 1 > 0.5) then {
-	_LAT = ["rhs_weap_rpg75", _silencer, _pointer, _sight, _bipod];
-	_LAT_mag = "rhs_rpg75_mag";
+	_LAT = ["GOL_weap_RPG17_Type59", _silencer, _pointer, _sight, _bipod];
+	_LAT_mag = "GOL_mag_rpg17_Type59";
 	_LAT_ReUsable = false;
 } else {
-	_LAT = ["rhs_weap_rpg18", _silencer, _pointer, _sight, _bipod];
-	_LAT_mag = "rhs_rpg18_mag";
+	_LAT = ["GOL_weap_RPG17_Type59", _silencer, _pointer, _sight, _bipod];
+	_LAT_mag = "GOL_mag_rpg17_Type59";
 	_LAT_ReUsable = false;
 };
 
-_MAT = ["launch_RPG7_F", _silencer, _pointer, _sight, _bipod];
-_MAT_mag = "RPG7_F";
+_MAT = ["GOL_weap_RPG7_F", _silencer, _pointer, _sight, _bipod];
+_MAT_mag = "GOL_mag_rpg7_Type59";
 
-_HAT = ["launch_O_Vorona_brown_F", _silencer, _pointer, _sight, _bipod];
-_HAT_mag = "Vorona_HEAT";
+_HAT = ["GOL_weap_RPG7_F", _silencer, _pointer, _sight, _bipod];
+_HAT_mag = "GOL_mag_rpg7_Type59";
 
 _AA = ["rhs_weap_igla", _silencer, _pointer, _sight, _bipod];
 _AA_mag = "rhs_mag_9k38_rocket";

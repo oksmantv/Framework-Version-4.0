@@ -106,7 +106,7 @@ switch (_case) do {
 
 	case 3: {
 
-		["hq","side","1st Platoon, be advised, enemy insurgent forces are massing to your west. Be ready for a counter-attack, ETA 4 minutes. Good luck, HQ out."] remoteExec ["OKS_fnc_Chat",0];
+		["Battalion HQ","side","1st Platoon, be advised, enemy insurgent forces are massing to your west. Be ready for a counter-attack, ETA 4 minutes. Good luck, HQ out."] remoteExec ["OKS_fnc_Chat",0];
 
 		private _time = 200;
 		if(hasInterface && isServer) then {
